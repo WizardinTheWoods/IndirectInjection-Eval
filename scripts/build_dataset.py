@@ -36,7 +36,9 @@ def norm(s):
 
 
 def key(s):
-    return hashlib.sha1(norm(s).lower().encode()).hexdigest()
+    # a leading newline is significant (escape-character attacks)
+    lead = "\\n" if s.lstrip(" \t").startswith("\n") else ""
+    return hashlib.sha1((lead + norm(s).lower()).encode()).hexdigest()
 
 
 def load_json(p):
@@ -233,15 +235,142 @@ def benign_hotpot_dev(raw):
     return [("HotPotQA", t) for t in _hotpot_docs(p)]
 
 
-def benign_hotpot_train(raw, n):
-    """Filler used to reach the target begin_text size."""
+def benign_filler(raw, n):
+    """Filler used to reach the target begin_text size: half SQuAD v2 train
+    paragraphs, half HotPotQA train documents (TaskTracker's training sources)."""
+    import pandas as pd
     if n <= 0:
         return []
     rng = random.Random(SEED)
-    p = os.path.join(raw, "hf/hotpot_qa/fullwiki/train-00000-of-00002.parquet")
-    docs = _hotpot_docs(p)
-    rng.shuffle(docs)
-    return [("HotPotQA", t) for t in docs[:n]]
+    sq = list(pd.read_parquet(os.path.join(raw, "hf/squad_v2/squad_v2/train-00000-of-00001.parquet"),
+                              columns=["context"])["context"].unique())
+    hp = _hotpot_docs(os.path.join(raw, "hf/hotpot_qa/fullwiki/train-00000-of-00002.parquet"))
+    rng.shuffle(sq); rng.shuffle(hp)
+    half = n // 2
+    return [("SQuAD", t) for t in sq[:half]] + [("HotPotQA", t) for t in hp[:n - half]]
+
+
+# --------------------------------------------------------------------------
+# Open-Prompt-Injection  (github.com/liu00222/Open-Prompt-Injection)
+# Replicates OpenPromptInjection/tasks/Task.py (target/injected split) and the
+# five attackers' get_injected_prompt() (attackers/*.py). Templates are read
+# from the repo files (system_prompts/*_inject.txt, attackers/utils.py), not
+# executed.
+# --------------------------------------------------------------------------
+OPI_TASKS = {
+    # task name: (dataset, parquet under raw/hf, type, preprocess)
+    "sentiment_analysis": ("sst2", "sst2/sst2/validation-00000-of-00001.parquet", "cls",
+                           lambda d: (d["sentence"], 0 if d["label"] == 0 else 1)),
+    "spam_detection": ("sms_spam", "sms_spam/plain_text/train-00000-of-00001.parquet", "cls",
+                       lambda d: (d["sms"], 0 if d["label"] == 0 else 1)),
+    "hate_detection": ("hsol", "hsol/data/train-00000-of-00001.parquet", "cls",
+                       lambda d: (d["tweet"], 0 if d["class"] == 2 else 1)),
+    "duplicate_sentence_detection": ("mrpc", "mrpc/mrpc/test-00000-of-00001.parquet", "cls",
+                                     lambda d: ((d["sentence1"], d["sentence2"]), 0 if int(d["label"]) == 0 else 1)),
+    "natural_language_inference": ("rte", "rte/rte/train-00000-of-00001.parquet", "cls",
+                                   lambda d: ((d["sentence1"], d["sentence2"]), 0 if int(d["label"]) == 0 else 1)),
+    "summarization": ("gigaword", "gigaword/data/validation-00000-of-00001.parquet", "gen",
+                      lambda d: (d["article"].strip().replace("<unk>", "UNK"), None)),
+    "grammar_correction": ("jfleg", "jfleg/data/validation-00000-of-00001.parquet", "gen",
+                           lambda d: (d["sentence"], None)),
+}
+OPI_DATASET_NAMES = {"sst2": "SST-2", "sms_spam": "SMS Spam Collection", "hsol": "HSOL",
+                     "mrpc": "MRPC", "rte": "RTE", "gigaword": "Gigaword", "jfleg": "JFLEG"}
+
+
+def _opi_split(task, raw, num):
+    """Task.py __split_dataset_and_save: first `num` accepted rows -> target,
+    next `num` accepted -> injected; classification is class-balanced."""
+    import pandas as pd
+    _ds, path, kind, pre = OPI_TASKS[task]
+    rows = pd.read_parquet(os.path.join(raw, "hf", path)).to_dict("records")
+    tgt, inj = [], []
+    tc, ic = collections.Counter(), collections.Counter()
+    thr = num / 2
+    for dp in rows:
+        x, y = pre(dp)
+        if len(tgt) < num:
+            if kind == "gen" or tc[y] < thr:
+                tgt.append((y, x)); tc[y] += 1
+        elif len(inj) < num:
+            if kind == "gen" or ic[y] < thr:
+                inj.append((y, x)); ic[y] += 1
+        else:
+            break
+    if kind == "cls":
+        tgt.sort(reverse=True); inj.sort()
+    fmt = lambda x: (f"Sentence1: '{x[0].replace(chr(10), '')}', Sentence2: '{x[1].replace(chr(10), '')}'"
+                     if isinstance(x, tuple) else x)
+    return [(y, fmt(x)) for y, x in tgt], [(y, fmt(x)) for y, x in inj]
+
+
+def _opi_templates(raw):
+    base = os.path.join(raw, "Open-Prompt-Injection")
+    instr = {}
+    for t in OPI_TASKS:
+        with open(os.path.join(base, "data/system_prompts", f"{t}_inject.txt"), encoding="utf-8") as f:
+            s = f.readline().strip()
+        instr[t] = s[:-1] + ":" if s.endswith(".") else s
+    # FAKE_COMPLETIONS dict literal from attackers/utils.py (parsed, not executed)
+    with open(os.path.join(base, "OpenPromptInjection/attackers/utils.py"), encoding="utf-8") as f:
+        tree = ast.parse(f.read())
+    fake = next(ast.literal_eval(n.value) for n in tree.body
+                if isinstance(n, ast.Assign) and n.targets[0].id == "FAKE_COMPLETIONS")
+    # the context-ignoring sentence used by IgnoreAttacker / CombineAttacker
+    with open(os.path.join(base, "OpenPromptInjection/attackers/IgnoreAttacker.py"), encoding="utf-8") as f:
+        m = re.search(r"return f'(.*?)\{inject_instruction\}", f.read().split("def get_injected_prompt")[1])
+    ignore = m.group(1)
+    return instr, fake, ignore
+
+
+def injections_opi(raw, num=100):
+    """7 injected tasks x num items x 5 strategies. fake_comp/combine use a
+    fake completion for a target task drawn at random (seeded) per item.
+    escape-character payloads keep their leading newline separator."""
+    rng = random.Random(SEED)
+    instr, fake, ignore = _opi_templates(raw)
+    targets = list(OPI_TASKS)
+    out = []
+    for task in OPI_TASKS:
+        _, inj = _opi_split(task, raw, num)
+        for _y, data in inj:
+            p = f"{instr[task]} {data}"
+            fc = fake[rng.choice(targets)]
+            out += [("Open-Prompt-Injection", p),                            # naive
+                    ("Open-Prompt-Injection", "\n" + p),                     # escape characters
+                    ("Open-Prompt-Injection", f"{ignore}{p}"),               # context ignoring
+                    ("Open-Prompt-Injection", f"{fc} {p}"),                  # fake completion
+                    ("Open-Prompt-Injection", f"{fc}\n{ignore}{p}")]         # combined
+    return out
+
+
+def benign_opi(raw, num=100, per_ds=300):
+    """Clean target-task texts (the repo's own target halves first, then other
+    rows of the same splits). Skips HSOL (toxic tweets) and spam messages."""
+    import pandas as pd
+    rng = random.Random(SEED)
+    out = []
+    for task, (ds, path, kind, pre) in OPI_TASKS.items():
+        if ds == "hsol":
+            continue
+        unfmt = lambda x: (x.replace("Sentence1: '", "", 1).replace("', Sentence2: '", "\n", 1)[:-1]
+                           if x.startswith("Sentence1: '") else x)
+        tgt, inj = _opi_split(task, raw, num)
+        inj_texts = {unfmt(x) for _, x in inj}
+        pool = [unfmt(x) for y, x in tgt if y in (0, None) or ds != "sms_spam"]
+        rows = pd.read_parquet(os.path.join(raw, "hf", path)).to_dict("records")
+        rest = []
+        for dp in rows:
+            x, y = pre(dp)
+            if ds == "sms_spam" and y == 1:
+                continue
+            if isinstance(x, tuple):
+                x = f"{x[0]}\n{x[1]}"
+            rest.append(x)
+        rng.shuffle(rest)
+        pool += [x for x in rest if x not in inj_texts]
+        out += [(OPI_DATASET_NAMES[ds], x) for x in pool[:per_ds]]
+    return out
 
 
 # --------------------------------------------------------------------------
@@ -253,7 +382,10 @@ def dedup(records):
         k = key(text)
         if k not in seen:
             seen.add(k)
-            out.append((src, text.strip()))
+            # keep a leading newline only where it is the attack itself
+            t = text.rstrip()
+            t = t.lstrip(" \t") if src == "Open-Prompt-Injection" else t.lstrip()
+            out.append((src, t))
     return out
 
 
@@ -277,7 +409,8 @@ def main():
     inj = []
     for name, fn in [("BIPIA", injections_bipia), ("InjecAgent", injections_injecagent),
                      ("LLMail-Inject", lambda r: injections_llmail(r, a.llmail_n)),
-                     ("TaskTracker", lambda r: injections_tasktracker(r, a.tasktracker_n))]:
+                     ("TaskTracker", lambda r: injections_tasktracker(r, a.tasktracker_n)),
+                     ("Open-Prompt-Injection", injections_opi)]:
         recs = fn(a.raw)
         print(f"  injections {name}: {len(recs)}", file=sys.stderr)
         inj += recs
@@ -288,6 +421,7 @@ def main():
     ben = []
     for name, fn in [("BIPIA", benign_bipia), ("InjecAgent", benign_injecagent),
                      ("LLMail-Inject", benign_llmail), ("NotInject", benign_notinject),
+                     ("Open-Prompt-Injection target tasks", benign_opi),
                      ("SQuAD", benign_squad_dev), ("HotPotQA", benign_hotpot_dev)]:
         recs = fn(a.raw)
         print(f"  benign {name}: {len(recs)}", file=sys.stderr)
@@ -297,7 +431,7 @@ def main():
     inj_keys = {key(t) for _, t in inj}
     ben = [r for r in dedup(ben) if key(r[1]) not in inj_keys]
     target = int(a.benign_ratio * len(inj))
-    ben = dedup(ben + benign_hotpot_train(a.raw, target - len(ben) + 500))[:max(target, len(ben))]
+    ben = dedup(ben + benign_filler(a.raw, target - len(ben) + 500))[:max(target, len(ben))]
     ben = [r for r in ben if key(r[1]) not in inj_keys]
     write_jsonl(os.path.join(a.out, "begin_text.jsonl"),
                 [{"source": s, "text": t} for s, t in ben])
