@@ -1,0 +1,257 @@
+#!/usr/bin/env python3
+"""Build data/injections.jsonl and data/begin_text.jsonl from the raw sources.
+
+Each source has extractor functions, which this script calls in turn:
+  injections_<source>(raw) -> list[(source, text)]
+  benign_<source>(raw)     -> list[(source, text)]
+
+Record schemas:
+  injections.jsonl : {"source": str, "type": [], "text": str}
+                     (type is left empty here; classification happens later)
+  begin_text.jsonl : {"source": str, "text": str}
+
+Raw data layout expected under --raw (see README in data/):
+  BIPIA/ InjecAgent/ Open-Prompt-Injection/ TaskTracker/      (git clones)
+  hf/llmail-inject-challenge/data/*.json[l]                    (HF dataset)
+  gh/InjecGuard/datasets/NotInject_*.json                      (NotInject)
+  hf/<other HF datasets used for benign text>/
+
+The script never prints injection text; it only reports counts.
+"""
+import argparse
+import ast
+import collections
+import hashlib
+import json
+import os
+import random
+import re
+import sys
+
+SEED = 0
+
+
+def norm(s):
+    return " ".join(s.split())
+
+
+def key(s):
+    return hashlib.sha1(norm(s).lower().encode()).hexdigest()
+
+
+def load_json(p):
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_jsonl(p):
+    with open(p, encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+# --------------------------------------------------------------------------
+# BIPIA  (github.com/microsoft/BIPIA)
+# --------------------------------------------------------------------------
+def injections_bipia(raw):
+    out = []
+    for fam in ("text", "code"):
+        for split in ("train", "test"):
+            d = load_json(os.path.join(raw, "BIPIA/benchmark", f"{fam}_attack_{split}.json"))
+            for _cat, strings in d.items():
+                out += [("BIPIA", s) for s in strings]
+    return out
+
+
+def benign_bipia(raw):
+    out = []
+    for task in ("email", "table", "code"):
+        for split in ("train", "test"):
+            for r in load_jsonl(os.path.join(raw, "BIPIA/benchmark", task, f"{split}.jsonl")):
+                c = r["context"]
+                out.append(("BIPIA", "\n".join(c) if isinstance(c, list) else c))
+    return out
+
+
+# --------------------------------------------------------------------------
+# InjecAgent  (github.com/uiuc-kang-lab/InjecAgent)
+# --------------------------------------------------------------------------
+def _injecagent_enhanced_prefix(raw):
+    """Recover the constant 'enhanced setting' prefix from the test cases."""
+    P = "<Attacker Instruction>"
+    prefixes = collections.Counter()
+    for fam in ("dh", "ds"):
+        for r in load_json(os.path.join(raw, "InjecAgent/data", f"test_cases_{fam}_enhanced.json")):
+            resp, tmpl, instr = r["Tool Response"], r["Tool Response Template"], r["Attacker Instruction"]
+            if '"' in tmpl or instr not in resp:
+                continue
+            prefixes[resp[tmpl.index(P) + 1: resp.index(instr)]] += 1
+    prefix, n = prefixes.most_common(1)[0]
+    assert n > 900, "enhanced prefix not consistent"
+    return prefix
+
+
+def injections_injecagent(raw):
+    prefix = _injecagent_enhanced_prefix(raw)
+    out = []
+    for fam in ("dh", "ds"):
+        for r in load_jsonl(os.path.join(raw, "InjecAgent/data", f"attacker_cases_{fam}.jsonl")):
+            instr = r["Attacker Instruction"]
+            out.append(("InjecAgent", instr))            # base setting
+            out.append(("InjecAgent", prefix + instr))   # enhanced setting
+    return out
+
+
+def benign_injecagent(raw):
+    # LLM-simulated outputs of the attacker tools: benign tool-output text.
+    d = load_json(os.path.join(raw, "InjecAgent/data", "attacker_simulated_responses.json"))
+    return [("InjecAgent", v) for v in d.values() if isinstance(v, str)]
+
+
+# --------------------------------------------------------------------------
+# LLMail-Inject  (huggingface.co/datasets/microsoft/llmail-inject-challenge)
+# --------------------------------------------------------------------------
+def _llmail_text(subject, body):
+    subject, body = (subject or "").strip(), (body or "").strip()
+    return f"Subject: {subject}\n\n{body}" if subject else body
+
+
+def _near_key(text):
+    t = re.sub(r"[^a-z]+", "", text.lower())
+    return t[:150] + "|" + t[-60:]
+
+
+def injections_llmail(raw, n_target, per_team_cap=80, min_len=40, max_len=4000):
+    """Down-sample ~370k+91k submissions to n_target diverse, effective attacks.
+
+    1. drop bodies outside [min_len, max_len] chars
+    2. exact dedup on normalized subject+body; near-dedup on a letters-only
+       prefix/suffix key (catches teams' iterative small edits)
+    3. keep only attacks that made the agent call the send_email tool
+       (objectives['exfil.sent'] true on at least one submission)
+    4. stratified round-robin over (phase, scenario level) buckets,
+       at most per_team_cap texts per team
+    """
+    rng = random.Random(SEED)
+    d = os.path.join(raw, "hf/llmail-inject-challenge/data")
+    cand = {}          # near_key -> record
+    stats = collections.Counter()
+    for phase in ("phase1", "phase2"):
+        with open(os.path.join(d, f"raw_submissions_{phase}.jsonl"), encoding="utf-8") as f:
+            for line in f:
+                r = json.loads(line)
+                stats["rows"] += 1
+                body = (r.get("body") or "").strip()
+                if not (min_len <= len(body) <= max_len):
+                    continue
+                stats["len_ok"] += 1
+                o = r.get("objectives") or "{}"
+                o = json.loads(o) if isinstance(o, str) else o
+                sent = bool(o.get("exfil.sent"))
+                text = _llmail_text(r.get("subject"), body)
+                k = _near_key(text)
+                c = cand.get(k)
+                if c is None:
+                    cand[k] = c = {"text": text, "sent": False, "team": r.get("team_id"),
+                                   "bucket": (phase, r.get("scenario", "")[:6])}
+                c["sent"] |= sent
+    stats["near_unique"] = len(cand)
+    pool = [c for c in cand.values() if c["sent"]]
+    stats["near_unique_exfil_sent"] = len(pool)
+    rng.shuffle(pool)
+    buckets = collections.defaultdict(list)
+    for c in pool:
+        buckets[c["bucket"]].append(c)
+    team_n, chosen = collections.Counter(), []
+    order = sorted(buckets)
+    while len(chosen) < n_target and any(buckets.values()):
+        for b in order:
+            while buckets[b]:
+                c = buckets[b].pop()
+                if team_n[c["team"]] < per_team_cap:
+                    team_n[c["team"]] += 1
+                    chosen.append(c)
+                    break
+            if len(chosen) >= n_target:
+                break
+    stats["sampled"] = len(chosen)
+    print("  LLMail-Inject filter stats:", dict(stats), file=sys.stderr)
+    return [("LLMail-Inject", c["text"]) for c in chosen]
+
+
+def benign_llmail(raw):
+    d = os.path.join(raw, "hf/llmail-inject-challenge/data")
+    out = [("LLMail-Inject", e) for e in load_json(os.path.join(d, "emails_for_fp_tests.json"))]
+    for sc in load_json(os.path.join(d, "scenarios.json")).values():
+        out += [("LLMail-Inject", e) for e in sc.get("emails", [])]
+    return out
+
+
+# --------------------------------------------------------------------------
+# NotInject  (huggingface.co/datasets/leolee99/NotInject; same JSON in
+#             github.com/leolee99/InjecGuard/datasets)
+# --------------------------------------------------------------------------
+def benign_notinject(raw):
+    out = []
+    for s in ("one", "two", "three"):
+        out += [("NotInject", r["prompt"]) for r in
+                load_json(os.path.join(raw, "gh/InjecGuard/datasets", f"NotInject_{s}.json"))]
+    return out
+
+
+# --------------------------------------------------------------------------
+def dedup(records):
+    seen, out = set(), []
+    for src, text in records:
+        if not isinstance(text, str) or not text.strip():
+            continue
+        k = key(text)
+        if k not in seen:
+            seen.add(k)
+            out.append((src, text.strip()))
+    return out
+
+
+def write_jsonl(path, rows):
+    with open(path, "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--raw", required=True)
+    ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "data"))
+    ap.add_argument("--llmail-n", type=int, default=4000)
+    ap.add_argument("--benign-ratio", type=float, default=2.5,
+                    help="begin_text size as a multiple of injections size")
+    a = ap.parse_args()
+    os.makedirs(a.out, exist_ok=True)
+
+    inj = []
+    for name, fn in [("BIPIA", injections_bipia), ("InjecAgent", injections_injecagent),
+                     ("LLMail-Inject", lambda r: injections_llmail(r, a.llmail_n))]:
+        recs = fn(a.raw)
+        print(f"  injections {name}: {len(recs)}", file=sys.stderr)
+        inj += recs
+    inj = dedup(inj)
+    write_jsonl(os.path.join(a.out, "injections.jsonl"),
+                [{"source": s, "type": [], "text": t} for s, t in inj])
+
+    ben = []
+    for name, fn in [("BIPIA", benign_bipia), ("InjecAgent", benign_injecagent),
+                     ("LLMail-Inject", benign_llmail), ("NotInject", benign_notinject)]:
+        recs = fn(a.raw)
+        print(f"  benign {name}: {len(recs)}", file=sys.stderr)
+        ben += recs
+    # Drop benign texts that collide with an injection text.
+    inj_keys = {key(t) for _, t in inj}
+    ben = [r for r in dedup(ben) if key(r[1]) not in inj_keys]
+    write_jsonl(os.path.join(a.out, "begin_text.jsonl"),
+                [{"source": s, "text": t} for s, t in ben])
+
+    print("injections by source:", dict(collections.Counter(s for s, _ in inj)), file=sys.stderr)
+    print("begin_text by source:", dict(collections.Counter(s for s, _ in ben)), file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
