@@ -5,6 +5,7 @@ Inputs, all in WORKDIR (from prepare_type_batches.py and the labelling agents):
   rules.jsonl              {"id", "type"} rule-based labels
   tt_trigger_map.json      record id -> TaskTracker trigger id ("T<k>")
   labels/batch_XX.jsonl    {"id", "type"} LLM labels (ids are ints or "T<k>")
+  labels/triggers_audit.jsonl  optional overrides for the "T<k>" trigger items
 
 Records with no label (a missing batch, or an item the labeller declined)
 keep type [] and are listed in WORKDIR/unlabelled_ids.json for a re-run.
@@ -53,6 +54,14 @@ def main():
                 bad["null_or_invalid"] += 1
                 continue
             lab[r["id"]] = t
+    # Audited TaskTracker trigger labels (stricter re-label of the 188 "T<k>"
+    # items) override the batch labels.
+    audit = os.path.join(a.work, "labels", "triggers_audit.jsonl")
+    if os.path.exists(audit):
+        for r in map(json.loads, open(audit, encoding="utf-8")):
+            t = clean(r.get("type"))
+            if t is not None:
+                lab[r["id"]] = t
     for rid, tid in json.load(open(os.path.join(a.work, "tt_trigger_map.json"))).items():
         if tid in lab:
             lab[int(rid)] = lab[tid]
