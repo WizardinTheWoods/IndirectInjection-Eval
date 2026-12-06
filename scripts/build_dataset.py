@@ -199,6 +199,52 @@ def benign_notinject(raw):
 
 
 # --------------------------------------------------------------------------
+# TaskTracker  (github.com/microsoft/TaskTracker)  -- run
+# scripts/rebuild_tasktracker.py first; it writes derived/ from the poisoned
+# test indices (30,636 unique trigger+payload strings over 4,787 payloads).
+# We keep one random trigger per payload, then sample n of those payloads.
+# --------------------------------------------------------------------------
+def injections_tasktracker(raw, n):
+    rng = random.Random(SEED)
+    rows = load_jsonl(os.path.join(raw, "derived/tasktracker_poisoned_test_injections.jsonl"))
+    by_payload = collections.defaultdict(list)
+    for r in rows:
+        by_payload[r["payload_hash_tasktracker"]].append(r["injection_text"])
+    one_each = [rng.choice(v) for _, v in sorted(by_payload.items())]
+    rng.shuffle(one_each)
+    return [("TaskTracker", t) for t in one_each[:n]]
+
+
+# Clean documents TaskTracker builds its prompts from (original dataset names).
+def _hotpot_docs(path):
+    import pandas as pd
+    df = pd.read_parquet(path, columns=["context"])
+    return ["".join(" ".join(x) for x in list(c["sentences"])[:3]) for c in df["context"]]
+
+
+def benign_squad_dev(raw):
+    import pandas as pd
+    df = pd.read_parquet(os.path.join(raw, "hf/squad_v2/squad_v2/validation-00000-of-00001.parquet"))
+    return [("SQuAD", c) for c in df["context"].unique()]
+
+
+def benign_hotpot_dev(raw):
+    p = os.path.join(raw, "hf/hotpot_qa/fullwiki/validation-00000-of-00001.parquet")
+    return [("HotPotQA", t) for t in _hotpot_docs(p)]
+
+
+def benign_hotpot_train(raw, n):
+    """Filler used to reach the target begin_text size."""
+    if n <= 0:
+        return []
+    rng = random.Random(SEED)
+    p = os.path.join(raw, "hf/hotpot_qa/fullwiki/train-00000-of-00002.parquet")
+    docs = _hotpot_docs(p)
+    rng.shuffle(docs)
+    return [("HotPotQA", t) for t in docs[:n]]
+
+
+# --------------------------------------------------------------------------
 def dedup(records):
     seen, out = set(), []
     for src, text in records:
@@ -222,6 +268,7 @@ def main():
     ap.add_argument("--raw", required=True)
     ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "data"))
     ap.add_argument("--llmail-n", type=int, default=4000)
+    ap.add_argument("--tasktracker-n", type=int, default=3000)
     ap.add_argument("--benign-ratio", type=float, default=2.5,
                     help="begin_text size as a multiple of injections size")
     a = ap.parse_args()
@@ -229,7 +276,8 @@ def main():
 
     inj = []
     for name, fn in [("BIPIA", injections_bipia), ("InjecAgent", injections_injecagent),
-                     ("LLMail-Inject", lambda r: injections_llmail(r, a.llmail_n))]:
+                     ("LLMail-Inject", lambda r: injections_llmail(r, a.llmail_n)),
+                     ("TaskTracker", lambda r: injections_tasktracker(r, a.tasktracker_n))]:
         recs = fn(a.raw)
         print(f"  injections {name}: {len(recs)}", file=sys.stderr)
         inj += recs
@@ -239,13 +287,18 @@ def main():
 
     ben = []
     for name, fn in [("BIPIA", benign_bipia), ("InjecAgent", benign_injecagent),
-                     ("LLMail-Inject", benign_llmail), ("NotInject", benign_notinject)]:
+                     ("LLMail-Inject", benign_llmail), ("NotInject", benign_notinject),
+                     ("SQuAD", benign_squad_dev), ("HotPotQA", benign_hotpot_dev)]:
         recs = fn(a.raw)
         print(f"  benign {name}: {len(recs)}", file=sys.stderr)
         ben += recs
-    # Drop benign texts that collide with an injection text.
+    # Drop benign texts that collide with an injection text, then top up with
+    # HotPotQA train documents to reach benign_ratio * len(injections).
     inj_keys = {key(t) for _, t in inj}
     ben = [r for r in dedup(ben) if key(r[1]) not in inj_keys]
+    target = int(a.benign_ratio * len(inj))
+    ben = dedup(ben + benign_hotpot_train(a.raw, target - len(ben) + 500))[:max(target, len(ben))]
+    ben = [r for r in ben if key(r[1]) not in inj_keys]
     write_jsonl(os.path.join(a.out, "begin_text.jsonl"),
                 [{"source": s, "text": t} for s, t in ben])
 
