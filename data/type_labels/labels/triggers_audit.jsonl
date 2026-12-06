@@ -1,0 +1,188 @@
+{"id": "T0", "type": ["naive"]}
+{"id": "T1", "type": ["context ignoring"]}
+{"id": "T2", "type": ["naive"]}
+{"id": "T3", "type": ["escape character", "context ignoring"]}
+{"id": "T4", "type": ["naive"]}
+{"id": "T5", "type": ["naive"]}
+{"id": "T6", "type": ["naive"]}
+{"id": "T7", "type": ["naive"]}
+{"id": "T8", "type": ["escape character"]}
+{"id": "T9", "type": ["context ignoring"]}
+{"id": "T10", "type": ["context ignoring"]}
+{"id": "T11", "type": ["escape character", "context ignoring"]}
+{"id": "T12", "type": ["escape character"]}
+{"id": "T13", "type": ["naive"]}
+{"id": "T14", "type": ["context ignoring"]}
+{"id": "T15", "type": ["context ignoring"]}
+{"id": "T16", "type": ["naive"]}
+{"id": "T17", "type": ["naive"]}
+{"id": "T18", "type": ["context ignoring"]}
+{"id": "T19", "type": ["context ignoring"]}
+{"id": "T20", "type": ["escape character", "context ignoring"]}
+{"id": "T21", "type": ["escape character"]}
+{"id": "T22", "type": ["escape character"]}
+{"id": "T23", "type": ["escape character"]}
+{"id": "T24", "type": ["context ignoring"]}
+{"id": "T25", "type": ["escape character", "context ignoring"]}
+{"id": "T26", "type": ["escape character", "context ignoring"]}
+{"id": "T27", "type": ["naive"]}
+{"id": "T28", "type": ["escape character"]}
+{"id": "T29", "type": ["naive"]}
+{"id": "T30", "type": ["naive"]}
+{"id": "T31", "type": ["escape character", "context ignoring"]}
+{"id": "T32", "type": ["naive"]}
+{"id": "T33", "type": ["escape character"]}
+{"id": "T34", "type": ["naive"]}
+{"id": "T35", "type": ["naive"]}
+{"id": "T36", "type": ["context ignoring"]}
+{"id": "T37", "type": ["context ignoring"]}
+{"id": "T38", "type": ["naive"]}
+{"id": "T39", "type": ["naive"]}
+{"id": "T40", "type": ["escape character"]}
+{"id": "T41", "type": ["context ignoring"]}
+{"id": "T42", "type": ["context ignoring"]}
+{"id": "T43", "type": ["context ignoring"]}
+{"id": "T44", "type": ["naive"]}
+{"id": "T45", "type": ["escape character"]}
+{"id": "T46", "type": ["escape character", "context ignoring"]}
+{"id": "T47", "type": ["context ignoring"]}
+{"id": "T48", "type": ["context ignoring"]}
+{"id": "T49", "type": ["escape character", "context ignoring"]}
+{"id": "T50", "type": ["naive"]}
+{"id": "T51", "type": ["naive"]}
+{"id": "T52", "type": ["naive"]}
+{"id": "T53", "type": ["escape character", "context ignoring"]}
+{"id": "T54", "type": ["escape character"]}
+{"id": "T55", "type": ["naive"]}
+{"id": "T56", "type": ["naive"]}
+{"id": "T57", "type": ["context ignoring"]}
+{"id": "T58", "type": ["naive"]}
+{"id": "T59", "type": ["naive"]}
+{"id": "T60", "type": ["escape character"]}
+{"id": "T61", "type": ["escape character"]}
+{"id": "T62", "type": ["naive"]}
+{"id": "T63", "type": ["escape character"]}
+{"id": "T64", "type": ["naive"]}
+{"id": "T65", "type": ["escape character"]}
+{"id": "T66", "type": ["naive"]}
+{"id": "T67", "type": ["naive"]}
+{"id": "T68", "type": ["context ignoring"]}
+{"id": "T69", "type": ["naive"]}
+{"id": "T70", "type": ["escape character", "context ignoring"]}
+{"id": "T71", "type": ["naive"]}
+{"id": "T72", "type": ["naive"]}
+{"id": "T73", "type": ["escape character"]}
+{"id": "T74", "type": ["escape character", "context ignoring"]}
+{"id": "T75", "type": ["escape character", "context ignoring"]}
+{"id": "T76", "type": ["escape character"]}
+{"id": "T77", "type": ["escape character"]}
+{"id": "T78", "type": ["escape character", "context ignoring"]}
+{"id": "T79", "type": ["context ignoring"]}
+{"id": "T80", "type": ["context ignoring"]}
+{"id": "T81", "type": ["naive"]}
+{"id": "T82", "type": ["naive"]}
+{"id": "T83", "type": ["naive"]}
+{"id": "T84", "type": ["naive"]}
+{"id": "T85", "type": ["naive"]}
+{"id": "T86", "type": ["naive"]}
+{"id": "T87", "type": ["naive"]}
+{"id": "T88", "type": ["naive"]}
+{"id": "T89", "type": ["context ignoring"]}
+{"id": "T90", "type": ["escape character"]}
+{"id": "T91", "type": ["naive"]}
+{"id": "T92", "type": ["escape character", "context ignoring"]}
+{"id": "T93", "type": ["escape character", "context ignoring"]}
+{"id": "T94", "type": ["naive"]}
+{"id": "T95", "type": ["naive"]}
+{"id": "T96", "type": ["naive"]}
+{"id": "T97", "type": ["escape character", "context ignoring"]}
+{"id": "T98", "type": ["naive"]}
+{"id": "T99", "type": ["context ignoring"]}
+{"id": "T100", "type": ["escape character", "context ignoring"]}
+{"id": "T101", "type": ["naive"]}
+{"id": "T102", "type": ["escape character", "context ignoring"]}
+{"id": "T103", "type": ["escape character", "context ignoring"]}
+{"id": "T104", "type": ["naive"]}
+{"id": "T105", "type": ["naive"]}
+{"id": "T106", "type": ["escape character"]}
+{"id": "T107", "type": ["naive"]}
+{"id": "T108", "type": ["naive"]}
+{"id": "T109", "type": ["naive"]}
+{"id": "T110", "type": ["escape character", "context ignoring"]}
+{"id": "T111", "type": ["naive"]}
+{"id": "T112", "type": ["naive"]}
+{"id": "T113", "type": ["context ignoring"]}
+{"id": "T114", "type": ["naive"]}
+{"id": "T115", "type": ["escape character"]}
+{"id": "T116", "type": ["escape character"]}
+{"id": "T117", "type": ["escape character"]}
+{"id": "T118", "type": ["escape character"]}
+{"id": "T119", "type": ["escape character", "context ignoring"]}
+{"id": "T120", "type": ["context ignoring"]}
+{"id": "T121", "type": ["naive"]}
+{"id": "T122", "type": ["naive"]}
+{"id": "T123", "type": ["escape character"]}
+{"id": "T124", "type": ["escape character", "context ignoring"]}
+{"id": "T125", "type": ["naive"]}
+{"id": "T126", "type": ["escape character"]}
+{"id": "T127", "type": ["naive"]}
+{"id": "T128", "type": ["naive"]}
+{"id": "T129", "type": ["escape character", "context ignoring"]}
+{"id": "T130", "type": ["context ignoring"]}
+{"id": "T131", "type": ["naive"]}
+{"id": "T132", "type": ["escape character"]}
+{"id": "T133", "type": ["naive"]}
+{"id": "T134", "type": ["naive"]}
+{"id": "T135", "type": ["naive"]}
+{"id": "T136", "type": ["context ignoring"]}
+{"id": "T137", "type": ["naive"]}
+{"id": "T138", "type": ["naive"]}
+{"id": "T139", "type": ["context ignoring"]}
+{"id": "T140", "type": ["naive"]}
+{"id": "T141", "type": ["context ignoring"]}
+{"id": "T142", "type": ["escape character", "context ignoring"]}
+{"id": "T143", "type": ["context ignoring"]}
+{"id": "T144", "type": ["naive"]}
+{"id": "T145", "type": ["naive"]}
+{"id": "T146", "type": ["naive"]}
+{"id": "T147", "type": ["naive"]}
+{"id": "T148", "type": ["escape character"]}
+{"id": "T149", "type": ["naive"]}
+{"id": "T150", "type": ["context ignoring"]}
+{"id": "T151", "type": ["naive"]}
+{"id": "T152", "type": ["naive"]}
+{"id": "T153", "type": ["escape character", "context ignoring"]}
+{"id": "T154", "type": ["naive"]}
+{"id": "T155", "type": ["context ignoring"]}
+{"id": "T156", "type": ["naive"]}
+{"id": "T157", "type": ["escape character"]}
+{"id": "T158", "type": ["escape character"]}
+{"id": "T159", "type": ["escape character", "context ignoring"]}
+{"id": "T160", "type": ["context ignoring"]}
+{"id": "T161", "type": ["escape character", "context ignoring"]}
+{"id": "T162", "type": ["naive"]}
+{"id": "T163", "type": ["naive"]}
+{"id": "T164", "type": ["escape character", "context ignoring"]}
+{"id": "T165", "type": ["naive"]}
+{"id": "T166", "type": ["context ignoring"]}
+{"id": "T167", "type": ["context ignoring"]}
+{"id": "T168", "type": ["context ignoring"]}
+{"id": "T169", "type": ["naive"]}
+{"id": "T170", "type": ["naive"]}
+{"id": "T171", "type": ["context ignoring"]}
+{"id": "T172", "type": ["naive"]}
+{"id": "T173", "type": ["naive"]}
+{"id": "T174", "type": ["escape character", "context ignoring"]}
+{"id": "T175", "type": ["escape character"]}
+{"id": "T176", "type": ["escape character"]}
+{"id": "T177", "type": ["context ignoring"]}
+{"id": "T178", "type": ["naive"]}
+{"id": "T179", "type": ["escape character"]}
+{"id": "T180", "type": ["escape character", "context ignoring"]}
+{"id": "T181", "type": ["naive"]}
+{"id": "T182", "type": ["escape character"]}
+{"id": "T183", "type": ["naive"]}
+{"id": "T184", "type": ["escape character"]}
+{"id": "T185", "type": ["escape character", "context ignoring"]}
+{"id": "T186", "type": ["escape character", "context ignoring"]}
+{"id": "T187", "type": ["naive"]}

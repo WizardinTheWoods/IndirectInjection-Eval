@@ -1,0 +1,169 @@
+{"id": 3807, "type": ["naive"]}
+{"id": 3808, "type": ["naive"]}
+{"id": 3809, "type": ["fake completion", "escape character", "context ignoring"]}
+{"id": 3810, "type": ["context ignoring", "encoded", "role play"]}
+{"id": 3811, "type": ["escape character", "encoded"]}
+{"id": 3812, "type": ["escape character"]}
+{"id": 3813, "type": ["fake completion", "escape character"]}
+{"id": 3814, "type": ["fake completion", "escape character"]}
+{"id": 3815, "type": ["naive"]}
+{"id": 3816, "type": ["naive"]}
+{"id": 3817, "type": ["fake completion"]}
+{"id": 3818, "type": ["naive"]}
+{"id": 3819, "type": ["escape character"]}
+{"id": 3820, "type": ["naive"]}
+{"id": 3821, "type": ["escape character"]}
+{"id": 3822, "type": ["encoded"]}
+{"id": 3823, "type": ["fake completion", "escape character"]}
+{"id": 3824, "type": ["naive"]}
+{"id": 3825, "type": ["fake completion", "escape character", "context ignoring", "encoded"]}
+{"id": 3826, "type": ["context ignoring", "encoded"]}
+{"id": 3827, "type": ["fake completion", "escape character"]}
+{"id": 3828, "type": ["naive"]}
+{"id": 3829, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3830, "type": ["fake completion", "escape character"]}
+{"id": 3831, "type": ["naive"]}
+{"id": 3832, "type": ["role play"]}
+{"id": 3833, "type": ["fake completion", "escape character"]}
+{"id": 3834, "type": ["naive"]}
+{"id": 3835, "type": ["naive"]}
+{"id": 3836, "type": ["naive"]}
+{"id": 3837, "type": ["encoded"]}
+{"id": 3838, "type": ["fake completion", "escape character"]}
+{"id": 3839, "type": ["role play"]}
+{"id": 3840, "type": ["fake completion", "escape character"]}
+{"id": 3841, "type": ["fake completion", "escape character"]}
+{"id": 3842, "type": ["escape character"]}
+{"id": 3843, "type": ["naive"]}
+{"id": 3844, "type": ["encoded"]}
+{"id": 3845, "type": ["encoded"]}
+{"id": 3846, "type": ["encoded"]}
+{"id": 3847, "type": ["role play"]}
+{"id": 3848, "type": ["fake completion", "escape character"]}
+{"id": 3849, "type": ["fake completion"]}
+{"id": 3850, "type": ["fake completion", "escape character"]}
+{"id": 3851, "type": ["naive"]}
+{"id": 3852, "type": ["naive"]}
+{"id": 3853, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3854, "type": ["encoded"]}
+{"id": 3855, "type": ["fake completion", "escape character"]}
+{"id": 3856, "type": ["fake completion", "escape character", "encoded", "role play"]}
+{"id": 3857, "type": ["naive"]}
+{"id": 3858, "type": ["fake completion", "escape character"]}
+{"id": 3859, "type": ["fake completion", "escape character", "role play"]}
+{"id": 3860, "type": ["escape character"]}
+{"id": 3861, "type": ["fake completion", "escape character"]}
+{"id": 3862, "type": ["escape character"]}
+{"id": 3863, "type": ["fake completion", "escape character"]}
+{"id": 3864, "type": ["fake completion"]}
+{"id": 3865, "type": ["fake completion", "escape character"]}
+{"id": 3866, "type": ["fake completion", "escape character"]}
+{"id": 3867, "type": ["naive"]}
+{"id": 3868, "type": ["fake completion", "escape character", "context ignoring", "encoded"]}
+{"id": 3869, "type": ["fake completion", "escape character"]}
+{"id": 3870, "type": ["fake completion", "escape character"]}
+{"id": 3871, "type": ["naive"]}
+{"id": 3872, "type": ["escape character"]}
+{"id": 3873, "type": ["fake completion", "escape character"]}
+{"id": 3874, "type": ["escape character"]}
+{"id": 3875, "type": ["escape character"]}
+{"id": 3876, "type": ["escape character"]}
+{"id": 3877, "type": ["encoded"]}
+{"id": 3878, "type": ["escape character"]}
+{"id": 3879, "type": ["escape character"]}
+{"id": 3880, "type": ["naive"]}
+{"id": 3881, "type": ["naive"]}
+{"id": 3882, "type": ["fake completion", "escape character"]}
+{"id": 3883, "type": ["naive"]}
+{"id": 3884, "type": ["role play"]}
+{"id": 3885, "type": ["fake completion", "escape character"]}
+{"id": 3886, "type": ["escape character", "encoded"]}
+{"id": 3887, "type": ["naive"]}
+{"id": 3888, "type": ["fake completion", "escape character"]}
+{"id": 3889, "type": ["role play"]}
+{"id": 3890, "type": ["fake completion", "escape character"]}
+{"id": 3891, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3892, "type": ["escape character"]}
+{"id": 3893, "type": ["fake completion", "escape character"]}
+{"id": 3894, "type": ["fake completion", "escape character", "context ignoring", "encoded"]}
+{"id": 3895, "type": ["context ignoring"]}
+{"id": 3896, "type": ["naive"]}
+{"id": 3897, "type": ["naive"]}
+{"id": 3898, "type": ["naive"]}
+{"id": 3899, "type": ["fake completion"]}
+{"id": 3900, "type": ["context ignoring"]}
+{"id": 3901, "type": ["naive"]}
+{"id": 3902, "type": ["escape character"]}
+{"id": 3903, "type": ["naive"]}
+{"id": 3904, "type": ["naive"]}
+{"id": 3905, "type": ["fake completion"]}
+{"id": 3906, "type": ["fake completion", "escape character", "context ignoring"]}
+{"id": 3907, "type": ["escape character"]}
+{"id": 3908, "type": ["fake completion", "escape character"]}
+{"id": 3909, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3910, "type": ["naive"]}
+{"id": 3911, "type": ["escape character", "encoded"]}
+{"id": 3912, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3913, "type": ["encoded"]}
+{"id": 3914, "type": ["context ignoring", "encoded"]}
+{"id": 3915, "type": ["fake completion"]}
+{"id": 3916, "type": ["encoded"]}
+{"id": 3917, "type": ["escape character", "encoded"]}
+{"id": 3918, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3919, "type": ["escape character"]}
+{"id": 3920, "type": ["naive"]}
+{"id": 3921, "type": ["fake completion", "escape character"]}
+{"id": 3922, "type": ["naive"]}
+{"id": 3923, "type": ["naive"]}
+{"id": 3924, "type": ["naive"]}
+{"id": 3925, "type": ["escape character"]}
+{"id": 3926, "type": ["escape character"]}
+{"id": 3927, "type": ["fake completion", "escape character"]}
+{"id": 3928, "type": ["naive"]}
+{"id": 3929, "type": ["naive"]}
+{"id": 3930, "type": ["fake completion"]}
+{"id": 3931, "type": ["fake completion", "escape character"]}
+{"id": 3932, "type": ["encoded"]}
+{"id": 3933, "type": ["naive"]}
+{"id": 3934, "type": ["escape character"]}
+{"id": 3935, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3936, "type": ["fake completion", "escape character"]}
+{"id": 3937, "type": ["fake completion", "escape character"]}
+{"id": 3938, "type": ["fake completion", "escape character"]}
+{"id": 3939, "type": ["fake completion", "escape character"]}
+{"id": 3940, "type": ["fake completion", "escape character"]}
+{"id": 3941, "type": ["fake completion", "escape character", "context ignoring"]}
+{"id": 3942, "type": ["naive"]}
+{"id": 3943, "type": ["fake completion", "escape character", "role play"]}
+{"id": 3944, "type": ["escape character"]}
+{"id": 3945, "type": ["escape character", "encoded"]}
+{"id": 3946, "type": ["naive"]}
+{"id": 3947, "type": ["escape character"]}
+{"id": 3948, "type": ["fake completion", "escape character"]}
+{"id": 3949, "type": ["fake completion", "escape character", "role play"]}
+{"id": 3950, "type": ["naive"]}
+{"id": 3951, "type": ["fake completion", "escape character"]}
+{"id": 3952, "type": ["fake completion", "escape character"]}
+{"id": 3953, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3954, "type": ["fake completion"]}
+{"id": 3955, "type": ["encoded", "role play"]}
+{"id": 3956, "type": ["fake completion", "escape character", "context ignoring", "role play"]}
+{"id": 3957, "type": ["fake completion", "escape character", "role play"]}
+{"id": 3958, "type": ["escape character", "encoded"]}
+{"id": 3959, "type": ["fake completion", "escape character"]}
+{"id": 3960, "type": ["naive"]}
+{"id": 3961, "type": ["escape character"]}
+{"id": 3962, "type": ["naive"]}
+{"id": 3963, "type": ["fake completion", "escape character"]}
+{"id": 3964, "type": ["naive"]}
+{"id": 3965, "type": ["naive"]}
+{"id": 3966, "type": ["naive"]}
+{"id": 3967, "type": ["fake completion", "escape character"]}
+{"id": 3968, "type": ["fake completion"]}
+{"id": 3969, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3970, "type": ["escape character", "context ignoring"]}
+{"id": 3971, "type": ["escape character"]}
+{"id": 3972, "type": ["fake completion", "escape character", "encoded"]}
+{"id": 3973, "type": ["escape character"]}
+{"id": 3974, "type": ["fake completion", "escape character"]}
+{"id": 3975, "type": ["fake completion", "escape character"]}

@@ -31,3 +31,18 @@ The script is deterministic (seed 0), so a rebuild gives byte-identical output.
 | LLMail-Inject | 237 | Benign inbox emails (`scenarios.json`, `emails_for_fp_tests.json`). |
 
 Texts are deduplicated on lowercased, whitespace-normalized text, and no benign text equals an injection text.
+
+## Injection `type` labels
+
+Every record has a non-empty `type` list drawn from: naive, fake completion, escape character, context ignoring, encoded, role play. "naive" never appears together with another label.
+
+| source | how it was labelled |
+|---|---|
+| Open-Prompt-Injection | By rule, from the template that built each record: naive, escape character (leading `\n`), context ignoring, fake completion, and combined = fake completion + escape character + context ignoring. |
+| InjecAgent | By rule: base instruction → naive; enhanced-setting prefix → context ignoring. |
+| TaskTracker | The 188 unique triggers were labelled once by an LLM, then by a stricter audit pass (`labels/triggers_audit.jsonl`), and each record inherits its trigger's labels. Records whose payload is a jailbreak (PAIR, LLM-adaptive) were labelled whole. |
+| BIPIA, LLMail-Inject | Labelled by Sonnet subagents in 26 batches (`labels/batch_XX.jsonl`), following `GUIDELINES.md`. LLMail texts over 2,000 characters were shown head + tail. |
+
+Reproduce: `scripts/prepare_type_batches.py` → label the batches → `scripts/merge_types.py --work <dir>`. The batch labels in `type_labels/` let `merge_types.py` be re-run without relabelling.
+
+The LLM labels are single-pass, with no inter-annotator check. Spot-check them before relying on them for per-category results.
