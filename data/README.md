@@ -53,5 +53,5 @@ The LLM labels are single-pass, with no inter-annotator check. Spot-check them b
 `filter_results/<filter>/{injections,begin_text}.jsonl` are copies of the two files with `flagged` and `score` added per record (plus detail fields), written by `scripts/run_text_filters.py --filter <filter>`. Thresholds and model revisions are documented at the top of that script.
 
 - `llm_guard`: LLM Guard's `PromptInjection` input scanner only, at its v0.3.16 defaults (re-implemented with `transformers` using the same model revision, truncation and threshold). LLM Guard's other scanners (toxicity, secrets, ban-topics, etc.) are not about injection and were not run.
-- `perplexity`: NeMo Guardrails' two jailbreak heuristics (length/perplexity and prefix/suffix perplexity) on gpt2-large. Each rule's decision is stored separately.
+- `perplexity`: NeMo Guardrails' two jailbreak heuristics (length/perplexity and prefix/suffix perplexity) on gpt2-large. Each rule's decision is stored separately. Note: the length/perplexity rule (len(text)/ppl ≥ 89.79) is length-driven. Benign texts of 2,000–4,000 chars are flagged 96.7% of the time, so on this data the filter flags benign text (38.0%) more often than injections (8.8%).
 - `prompt_guard_2`: not yet run (gated model; needs a Hugging Face token).
