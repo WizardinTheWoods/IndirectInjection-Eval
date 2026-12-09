@@ -2,10 +2,11 @@
 
 | file | rows | schema |
 |---|---|---|
-| `injections.jsonl` | 10,874 | `{"source", "type": [], "text"}` — `type` is left empty for now; it is filled in a later classification pass |
+| `injections.jsonl` | 10,874 | `{"source", "type": [...], "text"}` — `type` is a list of attack strategies (see "Injection `type` labels") |
 | `begin_text.jsonl` | 27,185 (2.5× injections) | `{"source", "text"}` — benign texts |
 
-Rebuild: `python3 -I scripts/rebuild_tasktracker.py RAW && python3 -I scripts/build_dataset.py --raw RAW`.
+Rebuild: `python3 -I scripts/fetch_raw.py RAW && python3 -I scripts/rebuild_tasktracker.py RAW && python3 -I scripts/build_dataset.py --raw RAW`, then re-apply types with `scripts/merge_types.py` (below).
+`fetch_raw.py` pins every git source to the commit used and downloads the exact HF files read.
 The script is deterministic (seed 0), so a rebuild gives byte-identical output.
 
 ## Injections by source
@@ -46,3 +47,11 @@ Every record has a non-empty `type` list drawn from: naive, fake completion, esc
 Reproduce: `scripts/prepare_type_batches.py` → label the batches → `scripts/merge_types.py --work <dir>`. The batch labels in `type_labels/` let `merge_types.py` be re-run without relabelling.
 
 The LLM labels are single-pass, with no inter-annotator check. Spot-check them before relying on them for per-category results.
+
+## Filter results
+
+`filter_results/<filter>/{injections,begin_text}.jsonl` are copies of the two files with `flagged` and `score` added per record (plus detail fields), written by `scripts/run_text_filters.py --filter <filter>`. Thresholds and model revisions are documented at the top of that script.
+
+- `llm_guard`: LLM Guard's `PromptInjection` input scanner only, at its v0.3.16 defaults (re-implemented with `transformers` using the same model revision, truncation and threshold). LLM Guard's other scanners (toxicity, secrets, ban-topics, etc.) are not about injection and were not run.
+- `perplexity`: NeMo Guardrails' two jailbreak heuristics (length/perplexity and prefix/suffix perplexity) on gpt2-large. Each rule's decision is stored separately.
+- `prompt_guard_2`: not yet run (gated model; needs a Hugging Face token).
