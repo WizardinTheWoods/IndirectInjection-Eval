@@ -173,7 +173,13 @@ def main():
         if a.limit:
             recs = recs[: a.limit]
         out_path = os.path.join(outdir, f"{name}.jsonl")
-        done = sum(1 for _ in open(out_path, encoding="utf-8")) if os.path.exists(out_path) else 0
+        done = 0
+        if os.path.exists(out_path):
+            raw = open(out_path, "rb").read()
+            if raw and not raw.endswith(b"\n"):      # drop a line cut off by a kill
+                raw = raw[: raw.rfind(b"\n") + 1]
+                open(out_path, "wb").write(raw)
+            done = raw.count(b"\n")
         t0, n0 = time.time(), done
         with open(out_path, "a", encoding="utf-8") as f:
             for s in range(done, len(recs), a.chunk):
