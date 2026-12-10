@@ -56,7 +56,8 @@ def _run(job_id, script, args, ref):
     """Clone the repo at ref and run scripts/<script> with args; log to the Volume."""
     os.makedirs(f"{VOL_PATH}/logs", exist_ok=True)
     log_path = f"{VOL_PATH}/logs/{job_id}.log"
-    repo = "/tmp/repo"
+    import tempfile
+    repo = tempfile.mkdtemp(prefix="repo-")  # warm containers are reused: never clone into a fixed path
     subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", ref, REPO, repo], check=True)
     commit = subprocess.run(["git", "-C", repo, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     done = threading.Event()
