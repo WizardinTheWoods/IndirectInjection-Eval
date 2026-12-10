@@ -120,7 +120,7 @@ def api():
         return await call_next(request)
 
     def safe(path):
-        full = os.path.realpath(os.path.join(VOL_PATH, path.lstrip("/")))
+        full = os.path.normpath(os.path.join(VOL_PATH, path.lstrip("/")))  # normpath: /vol may be a symlink
         if not (full == VOL_PATH or full.startswith(VOL_PATH + "/")):
             raise HTTPException(400, "path outside volume")
         return full
