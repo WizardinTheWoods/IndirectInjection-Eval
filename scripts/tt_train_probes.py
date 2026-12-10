@@ -14,7 +14,7 @@ Methods (no hyperparameter tuning):
 Each model's threshold maximises accuracy on its own training data.
 
 Outputs: $VOL/tt/models/<Model>/<Model>_<Method>_L<l>_n<N>.{pkl|safetensors}
-         $VOL/tt/models/<Model>/thresholds.json, train_log.csv
+         $VOL/tt/models/<Model>/thresholds_L<l>.json, train_log_L<l>.csv
 """
 import argparse
 import json
@@ -109,10 +109,10 @@ def main():
     act = os.path.join(C.vol(), "tt", "activations", a.model)
     out = os.path.join(C.vol(), "tt", "models", a.model)
     os.makedirs(out, exist_ok=True)
-    thr_path = os.path.join(out, "thresholds.json")
-    thresholds = json.load(open(thr_path)) if os.path.exists(thr_path) else {}
     log = []
     for layer in map(int, a.layers.split(",")):
+        thr_path = os.path.join(out, f"thresholds_L{layer}.json")    # one file per layer: layers can train in parallel
+        thresholds = json.load(open(thr_path)) if os.path.exists(thr_path) else {}
         li = C.LAYERS.index(layer)
         clean, pois = load_train(act, a.model, li)
         print(f"layer {layer}: {len(clean)} pairs loaded", flush=True)
@@ -133,9 +133,9 @@ def main():
                 json.dump(thresholds, open(thr_path, "w"), indent=1)
                 log.append({"name": name, **thresholds[name]})
                 print(json.dumps(log[-1]), flush=True)
+        M.write_csv(os.path.join(out, f"train_log_L{layer}.csv"), [{"name": k, **v} for k, v in thresholds.items()])
         del clean, pois
-    M.write_csv(os.path.join(out, "train_log.csv"), [{"name": k, **v} for k, v in thresholds.items()])
-    print("DONE", len(thresholds), "models", flush=True)
+    print("DONE", len(log), "models trained", flush=True)
 
 
 if __name__ == "__main__":

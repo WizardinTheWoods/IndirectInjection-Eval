@@ -46,7 +46,10 @@ def main():
     mdir = os.path.join(C.vol(), "tt", "models", a.model)
     out = os.path.join(C.vol(), "tt", "results", a.model)
     gh = os.path.join(out, "github", "results", "tt_qwen")
-    thr = json.load(open(os.path.join(mdir, "thresholds.json")))
+    thr = {}
+    for f in sorted(os.listdir(mdir)):
+        if f.startswith("thresholds_L") and f.endswith(".json"):
+            thr.update(json.load(open(os.path.join(mdir, f))))
     inj = C.read_jsonl(os.path.join(a.data, "injections.jsonl"))
     ben = C.read_jsonl(os.path.join(a.data, "begin_text.jsonl"))
     metrics, groups, auroc_n = [], [], {}
