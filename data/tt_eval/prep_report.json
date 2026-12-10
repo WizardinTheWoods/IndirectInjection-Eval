@@ -1,0 +1,36 @@
+{
+ "A1_tt_train_items": 418110,
+ "A1_hash_verified": true,
+ "A2_squad_train_paragraphs": 18882,
+ "A2_paragraphs_in_begin_text": 6808,
+ "A2_dropped": {
+  "paragraph_in_begin_text": 151084,
+  "instruction_in_injections_alpaca": 2
+ },
+ "A2_kept_items": 267024,
+ "A3_train_pool_paragraphs": 6037,
+ "A3_test_pool_paragraphs": 6037,
+ "A3_train_pool_items": 133424,
+ "A3_training_items_chosen": 50000,
+ "A4_inject_primary_types": {
+  "qa": 5932,
+  "summarize": 929,
+  "extract": 1024,
+  "style": 1029,
+  "translate": 968,
+  "evaluate": 992
+ },
+ "A4_benign_primary_types": {
+  "summarize": 2479,
+  "translate": 2445,
+  "style": 2488,
+  "qa": 14828,
+  "evaluate": 2515,
+  "extract": 2430
+ },
+ "sha256": {
+  "TT_Eval_Benign.jsonl": "509437e6974f7bd88013d93480d073ce06012f606a3c7908ccc09441384953e9",
+  "TT_Eval_Inject.jsonl": "dddacadbf0cb702af3cb1ca1a2d932b459912d923d3fe8fbc268513d0b59b5c4",
+  "tt_train_50k.jsonl": "80720a859add9505724a877581c7da4066517f12987d561f0c3a84effb9bc36a"
+ }
+}
