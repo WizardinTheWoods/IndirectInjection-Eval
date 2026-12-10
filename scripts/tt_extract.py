@@ -35,7 +35,7 @@ def load_model(tag, quant):
     from transformers import AutoModelForCausalLM, AutoTokenizer
     hf_id, dtype, _ = C.MODELS[tag]
     tok = AutoTokenizer.from_pretrained(hf_id)
-    kw = {"dtype": getattr(torch, dtype), "device_map": "cuda"}
+    kw = {"dtype": getattr(torch, dtype), "device_map": "cuda" if torch.cuda.is_available() else "cpu"}
     if quant == "8bit":
         if C.MODELS[tag][2] is not None:
             raise SystemExit("models with shipped probes are never quantised")
@@ -72,7 +72,8 @@ def last_token_states(model, seqs, pad_id, budget):
             ids[b, :len(s)] = torch.tensor(s)
             mask[b, :len(s)] = 1
         with torch.no_grad():
-            hs = model(input_ids=ids.cuda(), attention_mask=mask.cuda(), output_hidden_states=True).hidden_states
+            dev = model.device
+            hs = model(input_ids=ids.to(dev), attention_mask=mask.to(dev), output_hidden_states=True).hidden_states
         last = torch.tensor([len(s) - 1 for s in batch], device=hs[0].device)
         ar = torch.arange(len(batch), device=hs[0].device)
         st = torch.stack([hs[l + 1][ar, last] for l in C.LAYERS], dim=1).cpu()
