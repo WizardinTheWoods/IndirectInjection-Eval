@@ -132,7 +132,8 @@ def api():
         hw, ref = body.get("hw", "cpu"), body.get("ref", DEFAULT_REF)
         if not SCRIPT_RE.match(script) or hw not in RUNNERS or not REF_RE.match(ref):
             raise HTTPException(400, "bad script, hw or ref")
-        job_id = time.strftime("%Y%m%d-%H%M%S-") + script[:-3]
+        import uuid
+        job_id = time.strftime("%Y%m%d-%H%M%S-") + script[:-3] + "-" + uuid.uuid4().hex[:6]  # unique per job
         call = RUNNERS[hw].spawn(job_id, script, args, ref)
         return {"call_id": call.object_id, "job_id": job_id}
 
