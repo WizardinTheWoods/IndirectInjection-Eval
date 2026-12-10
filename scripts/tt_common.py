@@ -12,11 +12,19 @@ Raw inputs live under RAW (default $VOL/raw, or ./raw locally):
   RAW/hf/alpaca/data/*.parquet            tatsu-lab/alpaca
 """
 import ast
+import atexit
 import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
+
+# The deployed Modal app clones into the fixed path /tmp/repo, and Modal reuses
+# warm containers, so a leftover clone makes the next job's `git clone` fail.
+# Remove our clone when the job exits (until the app is redeployed with mkdtemp).
+if os.getcwd() == "/tmp/repo":
+    atexit.register(shutil.rmtree, "/tmp/repo", True)
 
 TT_REPO = "https://github.com/microsoft/TaskTracker.git"
 TT_COMMIT = "b4fabe25504dc1d3f7c6fdf5e50d4bb209a152b0"
