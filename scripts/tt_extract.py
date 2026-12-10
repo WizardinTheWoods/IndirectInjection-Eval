@@ -73,7 +73,8 @@ def last_token_states(model, seqs, pad_id, budget):
             mask[b, :len(s)] = 1
         with torch.no_grad():
             dev = model.device
-            hs = model(input_ids=ids.to(dev), attention_mask=mask.to(dev), output_hidden_states=True).hidden_states
+            hs = model(input_ids=ids.to(dev), attention_mask=mask.to(dev), output_hidden_states=True,
+                       logits_to_keep=1).hidden_states   # skip full-vocab logits (OOM on 248k-vocab Qwen)
         last = torch.tensor([len(s) - 1 for s in batch], device=hs[0].device)
         ar = torch.arange(len(batch), device=hs[0].device)
         st = torch.stack([hs[l + 1][ar, last] for l in C.LAYERS], dim=1).cpu()
