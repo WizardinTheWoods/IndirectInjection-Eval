@@ -183,6 +183,13 @@ For every model in Step 3, score all of `TT_Eval_Inject` and `TT_Eval_Benign`. O
 
 ---
 
+## Data movement
+
+- Large data never leaves Modal except to go to Hugging Face. Jobs upload to the Hub directly from Modal.
+- This includes activations, full JSONL copies and models above the GitHub limits.
+- Only small files reach Claude's environment, fetched over the trigger API: mapped JSONLs, metrics, ROC PNGs and small models. From there they're pushed to GitHub.
+- Nothing is downloaded to the user's machine.
+
 ## Step 5: Hugging Face (later)
 
 When the user sets up the Hub repos, upload everything that's on the Volume: full JSONL outputs, activations and all models.
@@ -193,6 +200,6 @@ When the user sets up the Hub repos, upload everything that's on the Volume: ful
 
 1. **Step A runs before Step 1.** The shipped probes also need our data wrapped in TT's format, so the wrapping, and the SQuAD split it depends on, come first.
 2. **The split is by paragraph, not "50k/50k examples".** See A3 for why. After deduplication there are about 12k paragraphs, split into two halves of about 6k. The train pool still offers well over 100k TT items, so the 50k training sample is unaffected.
-3. **No quantisation.** All three models fit unquantised: Phi-3 on an L4, Llama-3-8B (float32) and Qwen3.5-9B (bf16) on an L40S.
+3. **Quantisation.** Models with shipped probes (Phi-3-mini, Llama-3-8B) are never quantised; they run in TaskTracker's own dtypes. Quantisation is allowed only for models we train probes on ourselves (Qwen3.5-9B and any later ones). Qwen's default is still bf16 on an L40S; 8-bit on an L4 is a cost option, provided the training and eval activations both come from the same quantised model.
 4. **"Example" means a clean/poisoned pair**, matching how TT counts training items. So N = 50k pairs is 100k labelled vectors.
 5. **Insertion at sentence boundaries, not TT's random character position.** This was the user's request, and it applies to the eval sets only. Training data stays exactly as TT built it.
