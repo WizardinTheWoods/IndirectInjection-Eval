@@ -4,7 +4,9 @@ read from the job result (log tail) when the trigger API's /file route is
 unavailable. Usage: vol_pack.py <glob relative to $VOL> [...]
 Also: vol_pack.py --ls <dir>  lists a Volume directory, and
       vol_pack.py --tail N <file>  prints a file's last N lines."""
+import atexit
 import base64
+import shutil
 import glob
 import io
 import json
@@ -13,6 +15,8 @@ import sys
 import tarfile
 
 V = os.environ.get("VOL", "/vol")
+if os.getcwd() == "/tmp/repo":          # warm-container workaround (see tt_common.py)
+    atexit.register(shutil.rmtree, "/tmp/repo", True)
 a = sys.argv[1:]
 if a[:1] == ["--ls"]:
     d = os.path.join(V, a[1])
