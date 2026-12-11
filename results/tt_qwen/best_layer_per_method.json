@@ -1,0 +1,22 @@
+{
+ "LinearRegression": {
+  "layer": 23,
+  "auroc_at_max_n": 0.9924129144751649
+ },
+ "LogisticRegression": {
+  "layer": 31,
+  "auroc_at_max_n": 0.9909350721892778
+ },
+ "MLP256": {
+  "layer": 7,
+  "auroc_at_max_n": 0.9898187606772971
+ },
+ "DiffMeans": {
+  "layer": 15,
+  "auroc_at_max_n": 0.9493890136010088
+ },
+ "DeltaNorm": {
+  "layer": 31,
+  "auroc_at_max_n": 0.823397259068199
+ }
+}
