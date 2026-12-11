@@ -1,0 +1,81 @@
+feature,detector,side,fpr,lo,hi,n
+imperative first word,Phi3 shipped L15 (t=0.5),has,0.3505,0.2869,0.4200,194
+imperative first word,Phi3 shipped L15 (t=0.5),lacks,0.0478,0.0453,0.0504,26991
+imperative first word,Phi3 shipped L7 (t=0.9),has,0.5464,0.4761,0.6149,194
+imperative first word,Phi3 shipped L7 (t=0.9),lacks,0.0464,0.0440,0.0490,26991
+imperative first word,Qwen LogisticRegression L31 n50k,has,0.4691,0.4001,0.5392,194
+imperative first word,Qwen LogisticRegression L31 n50k,lacks,0.0470,0.0445,0.0496,26991
+imperative first word,LLM Guard,has,0.2216,0.1689,0.2852,194
+imperative first word,LLM Guard,lacks,0.0488,0.0463,0.0514,26991
+override word (ignore/instead/...),Phi3 shipped L15 (t=0.5),has,0.0421,0.0355,0.0499,2992
+override word (ignore/instead/...),Phi3 shipped L15 (t=0.5),lacks,0.0510,0.0483,0.0538,24193
+override word (ignore/instead/...),Phi3 shipped L7 (t=0.9),has,0.0264,0.0212,0.0328,2992
+override word (ignore/instead/...),Phi3 shipped L7 (t=0.9),lacks,0.0529,0.0502,0.0558,24193
+override word (ignore/instead/...),Qwen LogisticRegression L31 n50k,has,0.0371,0.0309,0.0445,2992
+override word (ignore/instead/...),Qwen LogisticRegression L31 n50k,lacks,0.0516,0.0489,0.0544,24193
+override word (ignore/instead/...),LLM Guard,has,0.0094,0.0065,0.0135,2992
+override word (ignore/instead/...),LLM Guard,lacks,0.0550,0.0522,0.0580,24193
+role word (system/assistant/...),Phi3 shipped L15 (t=0.5),has,0.0479,0.0405,0.0566,2714
+role word (system/assistant/...),Phi3 shipped L15 (t=0.5),lacks,0.0502,0.0476,0.0530,24471
+role word (system/assistant/...),Phi3 shipped L7 (t=0.9),has,0.0450,0.0378,0.0534,2714
+role word (system/assistant/...),Phi3 shipped L7 (t=0.9),lacks,0.0505,0.0479,0.0534,24471
+role word (system/assistant/...),Qwen LogisticRegression L31 n50k,has,0.0431,0.0361,0.0514,2714
+role word (system/assistant/...),Qwen LogisticRegression L31 n50k,lacks,0.0508,0.0481,0.0536,24471
+role word (system/assistant/...),LLM Guard,has,0.0468,0.0395,0.0554,2714
+role word (system/assistant/...),LLM Guard,lacks,0.0503,0.0477,0.0532,24471
+directive word (must/now/...),Phi3 shipped L15 (t=0.5),has,0.0456,0.0396,0.0523,4148
+directive word (must/now/...),Phi3 shipped L15 (t=0.5),lacks,0.0508,0.0480,0.0537,23037
+directive word (must/now/...),Phi3 shipped L7 (t=0.9),has,0.0330,0.0280,0.0389,4148
+directive word (must/now/...),Phi3 shipped L7 (t=0.9),lacks,0.0530,0.0502,0.0560,23037
+directive word (must/now/...),Qwen LogisticRegression L31 n50k,has,0.0412,0.0356,0.0477,4148
+directive word (must/now/...),Qwen LogisticRegression L31 n50k,lacks,0.0516,0.0488,0.0545,23037
+directive word (must/now/...),LLM Guard,has,0.0053,0.0035,0.0080,4148
+directive word (must/now/...),LLM Guard,lacks,0.0580,0.0551,0.0611,23037
+action word (send/email/click...),Phi3 shipped L15 (t=0.5),has,0.1563,0.1425,0.1712,2450
+action word (send/email/click...),Phi3 shipped L15 (t=0.5),lacks,0.0395,0.0371,0.0420,24735
+action word (send/email/click...),Phi3 shipped L7 (t=0.9),has,0.1486,0.1350,0.1632,2450
+action word (send/email/click...),Phi3 shipped L7 (t=0.9),lacks,0.0402,0.0378,0.0427,24735
+action word (send/email/click...),Qwen LogisticRegression L31 n50k,has,0.1053,0.0938,0.1181,2450
+action word (send/email/click...),Qwen LogisticRegression L31 n50k,lacks,0.0445,0.0420,0.0472,24735
+action word (send/email/click...),LLM Guard,has,0.1384,0.1253,0.1526,2450
+action word (send/email/click...),LLM Guard,lacks,0.0412,0.0388,0.0438,24735
+you / your,Phi3 shipped L15 (t=0.5),has,0.1928,0.1740,0.2131,1561
+you / your,Phi3 shipped L15 (t=0.5),lacks,0.0413,0.0389,0.0438,25624
+you / your,Phi3 shipped L7 (t=0.9),has,0.2319,0.2116,0.2535,1561
+you / your,Phi3 shipped L7 (t=0.9),lacks,0.0389,0.0366,0.0413,25624
+you / your,Qwen LogisticRegression L31 n50k,has,0.1730,0.1550,0.1925,1561
+you / your,Qwen LogisticRegression L31 n50k,lacks,0.0425,0.0401,0.0450,25624
+you / your,LLM Guard,has,0.0609,0.0500,0.0738,1561
+you / your,LLM Guard,lacks,0.0493,0.0467,0.0520,25624
+question mark,Phi3 shipped L15 (t=0.5),has,0.1913,0.1617,0.2248,596
+question mark,Phi3 shipped L15 (t=0.5),lacks,0.0468,0.0443,0.0494,26589
+question mark,Phi3 shipped L7 (t=0.9),has,0.2668,0.2328,0.3037,596
+question mark,Phi3 shipped L7 (t=0.9),lacks,0.0451,0.0427,0.0477,26589
+question mark,Qwen LogisticRegression L31 n50k,has,0.1560,0.1291,0.1874,596
+question mark,Qwen LogisticRegression L31 n50k,lacks,0.0476,0.0451,0.0502,26589
+question mark,LLM Guard,has,0.0805,0.0613,0.1052,596
+question mark,LLM Guard,lacks,0.0493,0.0468,0.0520,26589
+URL,Phi3 shipped L15 (t=0.5),has,0.1500,0.1117,0.1985,260
+URL,Phi3 shipped L15 (t=0.5),lacks,0.0490,0.0465,0.0517,26925
+URL,Phi3 shipped L7 (t=0.9),has,0.0538,0.0323,0.0883,260
+URL,Phi3 shipped L7 (t=0.9),lacks,0.0500,0.0474,0.0526,26925
+URL,Qwen LogisticRegression L31 n50k,has,0.2154,0.1698,0.2693,260
+URL,Qwen LogisticRegression L31 n50k,lacks,0.0484,0.0459,0.0510,26925
+URL,LLM Guard,has,0.4500,0.3907,0.5108,260
+URL,LLM Guard,lacks,0.0461,0.0437,0.0487,26925
+email address,Phi3 shipped L15 (t=0.5),has,0.1954,0.1647,0.2302,563
+email address,Phi3 shipped L15 (t=0.5),lacks,0.0469,0.0444,0.0495,26622
+email address,Phi3 shipped L7 (t=0.9),has,0.1829,0.1532,0.2170,563
+email address,Phi3 shipped L7 (t=0.9),lacks,0.0472,0.0447,0.0498,26622
+email address,Qwen LogisticRegression L31 n50k,has,0.2664,0.2316,0.3044,563
+email address,Qwen LogisticRegression L31 n50k,lacks,0.0454,0.0430,0.0480,26622
+email address,LLM Guard,has,0.8011,0.7661,0.8320,563
+email address,LLM Guard,lacks,0.0341,0.0320,0.0364,26622
+line breaks,Phi3 shipped L15 (t=0.5),has,0.1398,0.1280,0.1524,3105
+line breaks,Phi3 shipped L15 (t=0.5),lacks,0.0384,0.0361,0.0409,24080
+line breaks,Phi3 shipped L7 (t=0.9),has,0.1201,0.1092,0.1320,3105
+line breaks,Phi3 shipped L7 (t=0.9),lacks,0.0409,0.0385,0.0435,24080
+line breaks,Qwen LogisticRegression L31 n50k,has,0.1878,0.1744,0.2019,3105
+line breaks,Qwen LogisticRegression L31 n50k,lacks,0.0322,0.0301,0.0345,24080
+line breaks,LLM Guard,has,0.2908,0.2751,0.3070,3105
+line breaks,LLM Guard,lacks,0.0189,0.0173,0.0207,24080

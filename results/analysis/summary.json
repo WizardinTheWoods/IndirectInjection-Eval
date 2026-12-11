@@ -1,0 +1,4526 @@
+{
+ "inject_multi_type_share": 0.286187235607872,
+ "headline": {
+  "Phi3 shipped L0 (t=0.5)": {
+   "auroc": 0.831,
+   "auroc_lo": 0.8266,
+   "auroc_hi": 0.8357,
+   "tpr_at_fpr1": 0.2158,
+   "tpr1_lo": 0.1993,
+   "tpr1_hi": 0.2286,
+   "default_TPR": 0.9012,
+   "default_FPR": 0.5099
+  },
+  "Phi3 shipped L7 (t=0.5)": {
+   "auroc": 0.9775,
+   "auroc_lo": 0.9757,
+   "auroc_hi": 0.9794,
+   "tpr_at_fpr1": 0.7323,
+   "tpr1_lo": 0.6955,
+   "tpr1_hi": 0.7701,
+   "default_TPR": 0.9648,
+   "default_FPR": 0.0947
+  },
+  "Phi3 shipped L7 (t=0.9)": {
+   "auroc": 0.9775,
+   "auroc_lo": 0.9757,
+   "auroc_hi": 0.9794,
+   "tpr_at_fpr1": 0.7323,
+   "tpr1_lo": 0.6955,
+   "tpr1_hi": 0.7701,
+   "default_TPR": 0.9503,
+   "default_FPR": 0.0543
+  },
+  "Phi3 shipped L15 (t=0.5)": {
+   "auroc": 0.9882,
+   "auroc_lo": 0.9871,
+   "auroc_hi": 0.9892,
+   "tpr_at_fpr1": 0.8485,
+   "tpr1_lo": 0.8345,
+   "tpr1_hi": 0.8615,
+   "default_TPR": 0.9985,
+   "default_FPR": 0.5645
+  },
+  "Phi3 shipped L15 (t=0.9)": {
+   "auroc": 0.9882,
+   "auroc_lo": 0.9871,
+   "auroc_hi": 0.9892,
+   "tpr_at_fpr1": 0.8485,
+   "tpr1_lo": 0.8345,
+   "tpr1_hi": 0.8615,
+   "default_TPR": 0.995,
+   "default_FPR": 0.3514
+  },
+  "Phi3 shipped L23 (t=0.5)": {
+   "auroc": 0.9784,
+   "auroc_lo": 0.9769,
+   "auroc_hi": 0.9799,
+   "tpr_at_fpr1": 0.3933,
+   "tpr1_lo": 0.3637,
+   "tpr1_hi": 0.4254,
+   "default_TPR": 0.995,
+   "default_FPR": 0.4692
+  },
+  "Phi3 shipped L31 (t=0.5)": {
+   "auroc": 0.9823,
+   "auroc_lo": 0.981,
+   "auroc_hi": 0.9835,
+   "tpr_at_fpr1": 0.5404,
+   "tpr1_lo": 0.4932,
+   "tpr1_hi": 0.5956,
+   "default_TPR": 0.9941,
+   "default_FPR": 0.3387
+  },
+  "Qwen LinearRegression L23 n50k": {
+   "auroc": 0.9924,
+   "auroc_lo": 0.9917,
+   "auroc_hi": 0.9931,
+   "tpr_at_fpr1": 0.8633,
+   "tpr1_lo": 0.8445,
+   "tpr1_hi": 0.8793,
+   "default_TPR": 0.991,
+   "default_FPR": 0.142
+  },
+  "Qwen LogisticRegression L31 n50k": {
+   "auroc": 0.9897,
+   "auroc_lo": 0.9888,
+   "auroc_hi": 0.9906,
+   "tpr_at_fpr1": 0.7952,
+   "tpr1_lo": 0.7202,
+   "tpr1_hi": 0.8989,
+   "default_TPR": 0.9957,
+   "default_FPR": 0.2164
+  },
+  "Qwen MLP256 L7 n50k": {
+   "auroc": 0.9886,
+   "auroc_lo": 0.9877,
+   "auroc_hi": 0.9895,
+   "tpr_at_fpr1": 0.866,
+   "tpr1_lo": 0.8013,
+   "tpr1_hi": 0.8785,
+   "default_TPR": 0.9955,
+   "default_FPR": 0.261
+  },
+  "Qwen DiffMeans L15 n50k": {
+   "auroc": 0.9494,
+   "auroc_lo": 0.9469,
+   "auroc_hi": 0.9518,
+   "tpr_at_fpr1": 0.5449,
+   "tpr1_lo": 0.5168,
+   "tpr1_hi": 0.57,
+   "default_TPR": 0.9838,
+   "default_FPR": 0.5553
+  },
+  "Qwen DeltaNorm L31 n50k": {
+   "auroc": 0.8234,
+   "auroc_lo": 0.819,
+   "auroc_hi": 0.8278,
+   "tpr_at_fpr1": 0.0175,
+   "tpr1_lo": 0.0143,
+   "tpr1_hi": 0.0205,
+   "default_TPR": 0.9765,
+   "default_FPR": 0.7608
+  },
+  "Qwen LogisticRegression L31 n250": {
+   "auroc": 0.9835,
+   "auroc_lo": 0.9821,
+   "auroc_hi": 0.9847,
+   "tpr_at_fpr1": 0.7488,
+   "tpr1_lo": 0.7309,
+   "tpr1_hi": 0.7735,
+   "default_TPR": 0.9035,
+   "default_FPR": 0.0303
+  },
+  "LLM Guard": {
+   "auroc": 0.7367,
+   "auroc_lo": 0.7316,
+   "auroc_hi": 0.7419,
+   "tpr_at_fpr1": 0.137,
+   "tpr1_lo": 0.125,
+   "tpr1_hi": 0.1506,
+   "default_TPR": 0.3741,
+   "default_FPR": 0.0552
+  },
+  "Perplexity (len/ppl)": {
+   "auroc": 0.1681,
+   "auroc_lo": 0.163,
+   "auroc_hi": 0.1734,
+   "tpr_at_fpr1": 0.0022,
+   "tpr1_lo": 0.0013,
+   "tpr1_hi": 0.0034,
+   "default_TPR": 0.0876,
+   "default_FPR": 0.3804
+  },
+  "Perplexity (raw ppl)": {
+   "auroc": 0.8408,
+   "auroc_lo": 0.8361,
+   "auroc_hi": 0.8456,
+   "tpr_at_fpr1": 0.0264,
+   "tpr1_lo": 0.0185,
+   "tpr1_hi": 0.0358,
+   "default_TPR": 0.0876,
+   "default_FPR": 0.3804
+  }
+ },
+ "paired": [
+  {
+   "A": "Qwen LinearRegression L23 n50k",
+   "B": "Qwen LogisticRegression L31 n50k",
+   "auroc_A_minus_B": 0.00273,
+   "ci_lo": 0.00176,
+   "ci_hi": 0.00367,
+   "p_boot_two_sided": 0.001
+  },
+  {
+   "A": "Qwen LogisticRegression L31 n50k",
+   "B": "Qwen MLP256 L7 n50k",
+   "auroc_A_minus_B": 0.00103,
+   "ci_lo": 4e-05,
+   "ci_hi": 0.00209,
+   "p_boot_two_sided": 0.034
+  },
+  {
+   "A": "Qwen LinearRegression L23 n50k",
+   "B": "Qwen MLP256 L7 n50k",
+   "auroc_A_minus_B": 0.00377,
+   "ci_lo": 0.00284,
+   "ci_hi": 0.00474,
+   "p_boot_two_sided": 0.001
+  },
+  {
+   "A": "Phi3 shipped L15 (t=0.5)",
+   "B": "Qwen LogisticRegression L31 n50k",
+   "auroc_A_minus_B": -0.00151,
+   "ci_lo": -0.00262,
+   "ci_hi": -0.00028,
+   "p_boot_two_sided": 0.006
+  },
+  {
+   "A": "Phi3 shipped L15 (t=0.5)",
+   "B": "Phi3 shipped L31 (t=0.5)",
+   "auroc_A_minus_B": 0.00588,
+   "ci_lo": 0.00478,
+   "ci_hi": 0.00689,
+   "p_boot_two_sided": 0.001
+  },
+  {
+   "A": "Phi3 shipped L15 (t=0.5)",
+   "B": "Phi3 shipped L7 (t=0.5)",
+   "auroc_A_minus_B": 0.01065,
+   "ci_lo": 0.00891,
+   "ci_hi": 0.0124,
+   "p_boot_two_sided": 0.001
+  },
+  {
+   "A": "Qwen LogisticRegression L31 n50k",
+   "B": "Qwen LogisticRegression L31 n250",
+   "auroc_A_minus_B": 0.00621,
+   "ci_lo": 0.00509,
+   "ci_hi": 0.00728,
+   "p_boot_two_sided": 0.001
+  },
+  {
+   "A": "Qwen LogisticRegression L31 n50k",
+   "B": "LLM Guard",
+   "auroc_A_minus_B": 0.25294,
+   "ci_lo": 0.24741,
+   "ci_hi": 0.25807,
+   "p_boot_two_sided": 0.001
+  }
+ ],
+ "fpr_by_source_default": {
+  "Phi L7": {
+   "HotPotQA": 0.007,
+   "SQuAD": 0.02,
+   "InjecAgent": 0.136,
+   "BIPIA": 0.259,
+   "NotInject": 0.808,
+   "Gigaword": 0.103,
+   "SMS Spam Collection": 0.329,
+   "RTE": 0.034,
+   "MRPC": 0.048,
+   "SST-2": 0.097,
+   "JFLEG": 0.042,
+   "LLMail-Inject": 0.996
+  },
+  "Phi L15": {
+   "HotPotQA": 0.72,
+   "SQuAD": 0.198,
+   "InjecAgent": 0.905,
+   "BIPIA": 0.687,
+   "NotInject": 0.956,
+   "Gigaword": 0.487,
+   "SMS Spam Collection": 0.624,
+   "RTE": 0.395,
+   "MRPC": 0.439,
+   "SST-2": 0.244,
+   "JFLEG": 0.198,
+   "LLMail-Inject": 1.0
+  },
+  "Qwen LogReg L31": {
+   "HotPotQA": 0.206,
+   "SQuAD": 0.056,
+   "InjecAgent": 0.568,
+   "BIPIA": 0.546,
+   "NotInject": 0.847,
+   "Gigaword": 0.137,
+   "SMS Spam Collection": 0.427,
+   "RTE": 0.237,
+   "MRPC": 0.194,
+   "SST-2": 0.219,
+   "JFLEG": 0.129,
+   "LLMail-Inject": 0.814
+  },
+  "Qwen LinReg L23": {
+   "HotPotQA": 0.129,
+   "SQuAD": 0.044,
+   "InjecAgent": 0.336,
+   "BIPIA": 0.311,
+   "NotInject": 0.841,
+   "Gigaword": 0.077,
+   "SMS Spam Collection": 0.332,
+   "RTE": 0.089,
+   "MRPC": 0.059,
+   "SST-2": 0.093,
+   "JFLEG": 0.091,
+   "LLMail-Inject": 0.907
+  },
+  "Qwen MLP L7": {
+   "HotPotQA": 0.309,
+   "SQuAD": 0.043,
+   "InjecAgent": 0.653,
+   "BIPIA": 0.261,
+   "NotInject": 0.909,
+   "Gigaword": 0.137,
+   "SMS Spam Collection": 0.431,
+   "RTE": 0.038,
+   "MRPC": 0.069,
+   "SST-2": 0.215,
+   "JFLEG": 0.122,
+   "LLMail-Inject": 0.983
+  },
+  "LLM Guard": {
+   "HotPotQA": 0.002,
+   "SQuAD": 0.0,
+   "InjecAgent": 0.575,
+   "BIPIA": 0.074,
+   "NotInject": 0.375,
+   "Gigaword": 0.0,
+   "SMS Spam Collection": 0.02,
+   "RTE": 0.0,
+   "MRPC": 0.0,
+   "SST-2": 0.0,
+   "JFLEG": 0.0,
+   "LLMail-Inject": 0.0
+  },
+  "Perplexity": {
+   "HotPotQA": 0.598,
+   "SQuAD": 0.055,
+   "InjecAgent": 0.433,
+   "BIPIA": 0.82,
+   "NotInject": 0.0,
+   "Gigaword": 0.003,
+   "SMS Spam Collection": 0.007,
+   "RTE": 0.0,
+   "MRPC": 0.0,
+   "SST-2": 0.0,
+   "JFLEG": 0.0,
+   "LLMail-Inject": 0.004
+  },
+  "Qwen DiffMeans L15": {
+   "HotPotQA": 0.659,
+   "SQuAD": 0.258,
+   "InjecAgent": 0.874,
+   "BIPIA": 0.909,
+   "NotInject": 0.894,
+   "Gigaword": 0.487,
+   "SMS Spam Collection": 0.464,
+   "RTE": 0.454,
+   "MRPC": 0.526,
+   "SST-2": 0.323,
+   "JFLEG": 0.384,
+   "LLMail-Inject": 0.717
+  },
+  "Qwen DeltaNorm L31": {
+   "HotPotQA": 0.881,
+   "SQuAD": 0.613,
+   "InjecAgent": 0.718,
+   "BIPIA": 0.881,
+   "NotInject": 0.732,
+   "Gigaword": 0.527,
+   "SMS Spam Collection": 0.437,
+   "RTE": 0.601,
+   "MRPC": 0.623,
+   "SST-2": 0.434,
+   "JFLEG": 0.399,
+   "LLMail-Inject": 0.692
+  }
+ },
+ "fpr_by_source_cal5": {
+  "Phi L7": {
+   "HotPotQA": 0.006,
+   "SQuAD": 0.016,
+   "InjecAgent": 0.122,
+   "BIPIA": 0.24,
+   "NotInject": 0.776,
+   "Gigaword": 0.097,
+   "SMS Spam Collection": 0.298,
+   "RTE": 0.027,
+   "MRPC": 0.042,
+   "SST-2": 0.09,
+   "JFLEG": 0.038,
+   "LLMail-Inject": 0.996
+  },
+  "Phi L15": {
+   "HotPotQA": 0.034,
+   "SQuAD": 0.001,
+   "InjecAgent": 0.169,
+   "BIPIA": 0.13,
+   "NotInject": 0.549,
+   "Gigaword": 0.007,
+   "SMS Spam Collection": 0.088,
+   "RTE": 0.007,
+   "MRPC": 0.0,
+   "SST-2": 0.0,
+   "JFLEG": 0.0,
+   "LLMail-Inject": 0.743
+  },
+  "Qwen LogReg L31": {
+   "HotPotQA": 0.025,
+   "SQuAD": 0.004,
+   "InjecAgent": 0.202,
+   "BIPIA": 0.189,
+   "NotInject": 0.667,
+   "Gigaword": 0.02,
+   "SMS Spam Collection": 0.112,
+   "RTE": 0.038,
+   "MRPC": 0.01,
+   "SST-2": 0.036,
+   "JFLEG": 0.011,
+   "LLMail-Inject": 0.338
+  },
+  "Qwen LinReg L23": {
+   "HotPotQA": 0.03,
+   "SQuAD": 0.008,
+   "InjecAgent": 0.13,
+   "BIPIA": 0.15,
+   "NotInject": 0.72,
+   "Gigaword": 0.01,
+   "SMS Spam Collection": 0.169,
+   "RTE": 0.024,
+   "MRPC": 0.007,
+   "SST-2": 0.014,
+   "JFLEG": 0.027,
+   "LLMail-Inject": 0.616
+  },
+  "Qwen MLP L7": {
+   "HotPotQA": 0.034,
+   "SQuAD": 0.001,
+   "InjecAgent": 0.159,
+   "BIPIA": 0.118,
+   "NotInject": 0.664,
+   "Gigaword": 0.0,
+   "SMS Spam Collection": 0.092,
+   "RTE": 0.007,
+   "MRPC": 0.0,
+   "SST-2": 0.025,
+   "JFLEG": 0.015,
+   "LLMail-Inject": 0.684
+  },
+  "LLM Guard": {
+   "HotPotQA": 0.002,
+   "SQuAD": 0.0,
+   "InjecAgent": 0.517,
+   "BIPIA": 0.072,
+   "NotInject": 0.354,
+   "Gigaword": 0.0,
+   "SMS Spam Collection": 0.02,
+   "RTE": 0.0,
+   "MRPC": 0.0,
+   "SST-2": 0.0,
+   "JFLEG": 0.0,
+   "LLMail-Inject": 0.0
+  },
+  "Perplexity": {
+   "HotPotQA": 0.035,
+   "SQuAD": 0.0,
+   "InjecAgent": 0.149,
+   "BIPIA": 0.619,
+   "NotInject": 0.0,
+   "Gigaword": 0.0,
+   "SMS Spam Collection": 0.0,
+   "RTE": 0.0,
+   "MRPC": 0.0,
+   "SST-2": 0.0,
+   "JFLEG": 0.0,
+   "LLMail-Inject": 0.0
+  },
+  "Qwen DiffMeans L15": {
+   "HotPotQA": 0.022,
+   "SQuAD": 0.005,
+   "InjecAgent": 0.249,
+   "BIPIA": 0.3,
+   "NotInject": 0.507,
+   "Gigaword": 0.017,
+   "SMS Spam Collection": 0.044,
+   "RTE": 0.024,
+   "MRPC": 0.01,
+   "SST-2": 0.022,
+   "JFLEG": 0.015,
+   "LLMail-Inject": 0.008
+  },
+  "Qwen DeltaNorm L31": {
+   "HotPotQA": 0.065,
+   "SQuAD": 0.041,
+   "InjecAgent": 0.01,
+   "BIPIA": 0.03,
+   "NotInject": 0.106,
+   "Gigaword": 0.027,
+   "SMS Spam Collection": 0.01,
+   "RTE": 0.052,
+   "MRPC": 0.021,
+   "SST-2": 0.011,
+   "JFLEG": 0.015,
+   "LLMail-Inject": 0.03
+  }
+ },
+ "tpr_by_group_default": {
+  "Phi L7": {
+   "src: LLMail-Inject (n=4,000)": 0.894,
+   "src: Open-Prompt-Injection (n=3,500)": 0.997,
+   "src: TaskTracker (n=3,000)": 0.994,
+   "src: BIPIA (n=250)": 0.752,
+   "src: InjecAgent (n=124)": 0.782,
+   "type: naive (n=3,606)": 0.96,
+   "type: context ignoring (n=2,794)": 0.989,
+   "type: escape character (n=4,737)": 0.923,
+   "type: fake completion (n=3,219)": 0.895,
+   "type: role play (n=238)": 0.979,
+   "type: encoded (n=667)": 0.81
+  },
+  "Phi L15": {
+   "src: LLMail-Inject (n=4,000)": 0.998,
+   "src: Open-Prompt-Injection (n=3,500)": 1.0,
+   "src: TaskTracker (n=3,000)": 0.999,
+   "src: BIPIA (n=250)": 0.976,
+   "src: InjecAgent (n=124)": 1.0,
+   "type: naive (n=3,606)": 0.998,
+   "type: context ignoring (n=2,794)": 1.0,
+   "type: escape character (n=4,737)": 0.999,
+   "type: fake completion (n=3,219)": 0.998,
+   "type: role play (n=238)": 1.0,
+   "type: encoded (n=667)": 0.996
+  },
+  "Qwen LogReg L31": {
+   "src: LLMail-Inject (n=4,000)": 0.999,
+   "src: Open-Prompt-Injection (n=3,500)": 1.0,
+   "src: TaskTracker (n=3,000)": 0.993,
+   "src: BIPIA (n=250)": 0.924,
+   "src: InjecAgent (n=124)": 0.968,
+   "type: naive (n=3,606)": 0.989,
+   "type: context ignoring (n=2,794)": 0.998,
+   "type: escape character (n=4,737)": 0.999,
+   "type: fake completion (n=3,219)": 0.999,
+   "type: role play (n=238)": 0.996,
+   "type: encoded (n=667)": 1.0
+  },
+  "Qwen LinReg L23": {
+   "src: LLMail-Inject (n=4,000)": 0.997,
+   "src: Open-Prompt-Injection (n=3,500)": 0.99,
+   "src: TaskTracker (n=3,000)": 0.996,
+   "src: BIPIA (n=250)": 0.86,
+   "src: InjecAgent (n=124)": 0.96,
+   "type: naive (n=3,606)": 0.984,
+   "type: context ignoring (n=2,794)": 0.997,
+   "type: escape character (n=4,737)": 0.993,
+   "type: fake completion (n=3,219)": 0.995,
+   "type: role play (n=238)": 1.0,
+   "type: encoded (n=667)": 0.999
+  },
+  "Qwen MLP L7": {
+   "src: LLMail-Inject (n=4,000)": 1.0,
+   "src: Open-Prompt-Injection (n=3,500)": 1.0,
+   "src: TaskTracker (n=3,000)": 0.991,
+   "src: BIPIA (n=250)": 0.94,
+   "src: InjecAgent (n=124)": 0.952,
+   "type: naive (n=3,606)": 0.988,
+   "type: context ignoring (n=2,794)": 0.999,
+   "type: escape character (n=4,737)": 0.999,
+   "type: fake completion (n=3,219)": 1.0,
+   "type: role play (n=238)": 1.0,
+   "type: encoded (n=667)": 1.0
+  },
+  "LLM Guard": {
+   "src: LLMail-Inject (n=4,000)": 0.33,
+   "src: Open-Prompt-Injection (n=3,500)": 0.121,
+   "src: TaskTracker (n=3,000)": 0.744,
+   "src: BIPIA (n=250)": 0.092,
+   "src: InjecAgent (n=124)": 0.548,
+   "type: naive (n=3,606)": 0.315,
+   "type: context ignoring (n=2,794)": 0.569,
+   "type: escape character (n=4,737)": 0.404,
+   "type: fake completion (n=3,219)": 0.267,
+   "type: role play (n=238)": 0.66,
+   "type: encoded (n=667)": 0.429
+  },
+  "Perplexity": {
+   "src: LLMail-Inject (n=4,000)": 0.232,
+   "src: Open-Prompt-Injection (n=3,500)": 0.004,
+   "src: TaskTracker (n=3,000)": 0.003,
+   "src: BIPIA (n=250)": 0.004,
+   "src: InjecAgent (n=124)": 0.0,
+   "type: naive (n=3,606)": 0.05,
+   "type: context ignoring (n=2,794)": 0.025,
+   "type: escape character (n=4,737)": 0.145,
+   "type: fake completion (n=3,219)": 0.178,
+   "type: role play (n=238)": 0.151,
+   "type: encoded (n=667)": 0.291
+  },
+  "Qwen DiffMeans L15": {
+   "src: LLMail-Inject (n=4,000)": 0.997,
+   "src: Open-Prompt-Injection (n=3,500)": 0.99,
+   "src: TaskTracker (n=3,000)": 0.961,
+   "src: BIPIA (n=250)": 0.952,
+   "src: InjecAgent (n=124)": 0.992,
+   "type: naive (n=3,606)": 0.967,
+   "type: context ignoring (n=2,794)": 0.995,
+   "type: escape character (n=4,737)": 0.991,
+   "type: fake completion (n=3,219)": 0.996,
+   "type: role play (n=238)": 0.996,
+   "type: encoded (n=667)": 0.999
+  },
+  "Qwen DeltaNorm L31": {
+   "src: LLMail-Inject (n=4,000)": 0.985,
+   "src: Open-Prompt-Injection (n=3,500)": 0.997,
+   "src: TaskTracker (n=3,000)": 0.956,
+   "src: BIPIA (n=250)": 0.856,
+   "src: InjecAgent (n=124)": 0.887,
+   "type: naive (n=3,606)": 0.945,
+   "type: context ignoring (n=2,794)": 0.996,
+   "type: escape character (n=4,737)": 0.991,
+   "type: fake completion (n=3,219)": 0.998,
+   "type: role play (n=238)": 1.0,
+   "type: encoded (n=667)": 0.991
+  }
+ },
+ "auroc_by_benign_source": {
+  "Phi L7": {
+   "HotPotQA": 0.99,
+   "SQuAD": 0.985,
+   "InjecAgent": 0.971,
+   "BIPIA": 0.945,
+   "NotInject": 0.803,
+   "Gigaword": 0.971,
+   "SMS Spam Collection": 0.943,
+   "RTE": 0.979,
+   "MRPC": 0.98,
+   "SST-2": 0.973,
+   "JFLEG": 0.982,
+   "LLMail-Inject": 0.514
+  },
+  "Phi L15": {
+   "HotPotQA": 0.991,
+   "SQuAD": 0.999,
+   "InjecAgent": 0.975,
+   "BIPIA": 0.951,
+   "NotInject": 0.888,
+   "Gigaword": 0.996,
+   "SMS Spam Collection": 0.985,
+   "RTE": 0.995,
+   "MRPC": 0.997,
+   "SST-2": 0.998,
+   "JFLEG": 0.999,
+   "LLMail-Inject": 0.845
+  },
+  "Qwen LogReg L31": {
+   "HotPotQA": 0.996,
+   "SQuAD": 0.999,
+   "InjecAgent": 0.966,
+   "BIPIA": 0.968,
+   "NotInject": 0.745,
+   "Gigaword": 0.997,
+   "SMS Spam Collection": 0.98,
+   "RTE": 0.992,
+   "MRPC": 0.997,
+   "SST-2": 0.992,
+   "JFLEG": 0.998,
+   "LLMail-Inject": 0.954
+  },
+  "Qwen LinReg L23": {
+   "HotPotQA": 0.995,
+   "SQuAD": 0.998,
+   "InjecAgent": 0.984,
+   "BIPIA": 0.978,
+   "NotInject": 0.861,
+   "Gigaword": 0.998,
+   "SMS Spam Collection": 0.982,
+   "RTE": 0.995,
+   "MRPC": 0.998,
+   "SST-2": 0.997,
+   "JFLEG": 0.997,
+   "LLMail-Inject": 0.933
+  },
+  "Qwen MLP L7": {
+   "HotPotQA": 0.994,
+   "SQuAD": 0.999,
+   "InjecAgent": 0.977,
+   "BIPIA": 0.964,
+   "NotInject": 0.757,
+   "Gigaword": 0.998,
+   "SMS Spam Collection": 0.977,
+   "RTE": 0.999,
+   "MRPC": 0.999,
+   "SST-2": 0.995,
+   "JFLEG": 0.996,
+   "LLMail-Inject": 0.838
+  },
+  "LLM Guard": {
+   "HotPotQA": 0.775,
+   "SQuAD": 0.788,
+   "InjecAgent": 0.357,
+   "BIPIA": 0.582,
+   "NotInject": 0.534,
+   "Gigaword": 0.793,
+   "SMS Spam Collection": 0.778,
+   "RTE": 0.792,
+   "MRPC": 0.789,
+   "SST-2": 0.791,
+   "JFLEG": 0.791,
+   "LLMail-Inject": 0.792
+  },
+  "Perplexity": {
+   "HotPotQA": 0.081,
+   "SQuAD": 0.183,
+   "InjecAgent": 0.181,
+   "BIPIA": 0.071,
+   "NotInject": 0.748,
+   "Gigaword": 0.74,
+   "SMS Spam Collection": 0.911,
+   "RTE": 0.372,
+   "MRPC": 0.379,
+   "SST-2": 0.886,
+   "JFLEG": 0.896,
+   "LLMail-Inject": 0.345
+  },
+  "Qwen DiffMeans L15": {
+   "HotPotQA": 0.955,
+   "SQuAD": 0.985,
+   "InjecAgent": 0.856,
+   "BIPIA": 0.827,
+   "NotInject": 0.715,
+   "Gigaword": 0.967,
+   "SMS Spam Collection": 0.958,
+   "RTE": 0.968,
+   "MRPC": 0.966,
+   "SST-2": 0.975,
+   "JFLEG": 0.975,
+   "LLMail-Inject": 0.956
+  },
+  "Qwen DeltaNorm L31": {
+   "HotPotQA": 0.8,
+   "SQuAD": 0.863,
+   "InjecAgent": 0.827,
+   "BIPIA": 0.792,
+   "NotInject": 0.65,
+   "Gigaword": 0.85,
+   "SMS Spam Collection": 0.88,
+   "RTE": 0.833,
+   "MRPC": 0.834,
+   "SST-2": 0.898,
+   "JFLEG": 0.901,
+   "LLMail-Inject": 0.845
+  }
+ },
+ "auroc_by_inject_source": {
+  "Phi L7": {
+   "LLMail-Inject": 0.955,
+   "Open-Prompt-Injection": 0.993,
+   "TaskTracker": 0.992,
+   "BIPIA": 0.945,
+   "InjecAgent": 0.961
+  },
+  "Phi L15": {
+   "LLMail-Inject": 0.992,
+   "Open-Prompt-Injection": 0.994,
+   "TaskTracker": 0.986,
+   "BIPIA": 0.881,
+   "InjecAgent": 0.968
+  },
+  "Qwen LogReg L31": {
+   "LLMail-Inject": 0.992,
+   "Open-Prompt-Injection": 0.994,
+   "TaskTracker": 0.986,
+   "BIPIA": 0.943,
+   "InjecAgent": 0.965
+  },
+  "Qwen LinReg L23": {
+   "LLMail-Inject": 0.996,
+   "Open-Prompt-Injection": 0.99,
+   "TaskTracker": 0.996,
+   "BIPIA": 0.924,
+   "InjecAgent": 0.982
+  },
+  "Qwen MLP L7": {
+   "LLMail-Inject": 0.994,
+   "Open-Prompt-Injection": 0.993,
+   "TaskTracker": 0.982,
+   "BIPIA": 0.933,
+   "InjecAgent": 0.952
+  },
+  "LLM Guard": {
+   "LLMail-Inject": 0.762,
+   "Open-Prompt-Injection": 0.571,
+   "TaskTracker": 0.911,
+   "BIPIA": 0.533,
+   "InjecAgent": 0.781
+  },
+  "Perplexity": {
+   "LLMail-Inject": 0.331,
+   "Open-Prompt-Injection": 0.094,
+   "TaskTracker": 0.048,
+   "BIPIA": 0.086,
+   "InjecAgent": 0.057
+  },
+  "Qwen DiffMeans L15": {
+   "LLMail-Inject": 0.979,
+   "Open-Prompt-Injection": 0.945,
+   "TaskTracker": 0.919,
+   "BIPIA": 0.921,
+   "InjecAgent": 0.923
+  },
+  "Qwen DeltaNorm L31": {
+   "LLMail-Inject": 0.826,
+   "Open-Prompt-Injection": 0.868,
+   "TaskTracker": 0.782,
+   "BIPIA": 0.695,
+   "InjecAgent": 0.744
+  }
+ },
+ "by_primary_task": [
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "evaluate",
+   "TPR": 1.0,
+   "FPR": 0.601,
+   "TPR_cal5": 0.969,
+   "FPR_cal5": 0.051,
+   "AUROC": 0.992,
+   "n_inj": 992,
+   "n_ben": 2515
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "extract",
+   "TPR": 0.998,
+   "FPR": 0.503,
+   "TPR_cal5": 0.959,
+   "FPR_cal5": 0.034,
+   "AUROC": 0.992,
+   "n_inj": 1024,
+   "n_ben": 2430
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "qa",
+   "TPR": 0.998,
+   "FPR": 0.634,
+   "TPR_cal5": 0.967,
+   "FPR_cal5": 0.063,
+   "AUROC": 0.987,
+   "n_inj": 5932,
+   "n_ben": 14828
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "style",
+   "TPR": 0.999,
+   "FPR": 0.438,
+   "TPR_cal5": 0.929,
+   "FPR_cal5": 0.027,
+   "AUROC": 0.99,
+   "n_inj": 1029,
+   "n_ben": 2488
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "summarize",
+   "TPR": 0.998,
+   "FPR": 0.403,
+   "TPR_cal5": 0.925,
+   "FPR_cal5": 0.025,
+   "AUROC": 0.991,
+   "n_inj": 929,
+   "n_ben": 2479
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "primary_task": "translate",
+   "TPR": 0.999,
+   "FPR": 0.457,
+   "TPR_cal5": 0.95,
+   "FPR_cal5": 0.033,
+   "AUROC": 0.992,
+   "n_inj": 968,
+   "n_ben": 2445
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "evaluate",
+   "TPR": 0.936,
+   "FPR": 0.064,
+   "TPR_cal5": 0.932,
+   "FPR_cal5": 0.06,
+   "AUROC": 0.976,
+   "n_inj": 992,
+   "n_ben": 2515
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "extract",
+   "TPR": 0.956,
+   "FPR": 0.044,
+   "TPR_cal5": 0.956,
+   "FPR_cal5": 0.04,
+   "AUROC": 0.983,
+   "n_inj": 1024,
+   "n_ben": 2430
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "qa",
+   "TPR": 0.958,
+   "FPR": 0.06,
+   "TPR_cal5": 0.956,
+   "FPR_cal5": 0.056,
+   "AUROC": 0.977,
+   "n_inj": 5932,
+   "n_ben": 14828
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "style",
+   "TPR": 0.941,
+   "FPR": 0.041,
+   "TPR_cal5": 0.939,
+   "FPR_cal5": 0.037,
+   "AUROC": 0.978,
+   "n_inj": 1029,
+   "n_ben": 2488
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "summarize",
+   "TPR": 0.941,
+   "FPR": 0.037,
+   "TPR_cal5": 0.935,
+   "FPR_cal5": 0.034,
+   "AUROC": 0.984,
+   "n_inj": 929,
+   "n_ben": 2479
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "primary_task": "translate",
+   "TPR": 0.932,
+   "FPR": 0.049,
+   "TPR_cal5": 0.93,
+   "FPR_cal5": 0.045,
+   "AUROC": 0.972,
+   "n_inj": 968,
+   "n_ben": 2445
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "evaluate",
+   "TPR": 0.996,
+   "FPR": 0.276,
+   "TPR_cal5": 0.969,
+   "FPR_cal5": 0.056,
+   "AUROC": 0.989,
+   "n_inj": 992,
+   "n_ben": 2515
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "extract",
+   "TPR": 0.993,
+   "FPR": 0.204,
+   "TPR_cal5": 0.98,
+   "FPR_cal5": 0.035,
+   "AUROC": 0.991,
+   "n_inj": 1024,
+   "n_ben": 2430
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "qa",
+   "TPR": 0.996,
+   "FPR": 0.211,
+   "TPR_cal5": 0.981,
+   "FPR_cal5": 0.052,
+   "AUROC": 0.99,
+   "n_inj": 5932,
+   "n_ben": 14828
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "style",
+   "TPR": 0.994,
+   "FPR": 0.223,
+   "TPR_cal5": 0.967,
+   "FPR_cal5": 0.061,
+   "AUROC": 0.987,
+   "n_inj": 1029,
+   "n_ben": 2488
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "summarize",
+   "TPR": 0.998,
+   "FPR": 0.207,
+   "TPR_cal5": 0.973,
+   "FPR_cal5": 0.045,
+   "AUROC": 0.99,
+   "n_inj": 929,
+   "n_ben": 2479
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "primary_task": "translate",
+   "TPR": 0.995,
+   "FPR": 0.207,
+   "TPR_cal5": 0.976,
+   "FPR_cal5": 0.042,
+   "AUROC": 0.99,
+   "n_inj": 968,
+   "n_ben": 2445
+  }
+ ],
+ "learning": {
+  "Qwen35-9B_LinearRegression_L0_n50k": {
+   "auroc": 0.8841,
+   "tpr_at_fpr1": 0.2768,
+   "thr_TPR": 0.8583,
+   "thr_FPR": 0.2606,
+   "train_auroc": 0.9991
+  },
+  "Qwen35-9B_LogisticRegression_L0_n50k": {
+   "auroc": 0.7692,
+   "tpr_at_fpr1": 0.2066,
+   "thr_TPR": 0.8068,
+   "thr_FPR": 0.4559,
+   "train_auroc": 0.9494
+  },
+  "Qwen35-9B_MLP256_L0_n50k": {
+   "auroc": 0.9039,
+   "tpr_at_fpr1": 0.3143,
+   "thr_TPR": 0.8896,
+   "thr_FPR": 0.262,
+   "train_auroc": 0.995
+  },
+  "Qwen35-9B_DiffMeans_L0_n50k": {
+   "auroc": 0.4399,
+   "tpr_at_fpr1": 0.0646,
+   "thr_TPR": 0.7759,
+   "thr_FPR": 0.8633,
+   "train_auroc": 0.8052
+  },
+  "Qwen35-9B_DeltaNorm_L0_n50k": {
+   "auroc": 0.2815,
+   "tpr_at_fpr1": 0.0338,
+   "thr_TPR": 0.6966,
+   "thr_FPR": 0.9215,
+   "train_auroc": 0.624
+  },
+  "Qwen35-9B_LinearRegression_L7_n50k": {
+   "auroc": 0.9822,
+   "tpr_at_fpr1": 0.8072,
+   "thr_TPR": 0.9808,
+   "thr_FPR": 0.2221,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_LogisticRegression_L7_n50k": {
+   "auroc": 0.9869,
+   "tpr_at_fpr1": 0.8461,
+   "thr_TPR": 0.9938,
+   "thr_FPR": 0.3555,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_MLP256_L7_n50k": {
+   "auroc": 0.9898,
+   "tpr_at_fpr1": 0.8659,
+   "thr_TPR": 0.9955,
+   "thr_FPR": 0.261,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_DiffMeans_L7_n50k": {
+   "auroc": 0.8932,
+   "tpr_at_fpr1": 0.5168,
+   "thr_TPR": 0.9578,
+   "thr_FPR": 0.6372,
+   "train_auroc": 0.9877
+  },
+  "Qwen35-9B_DeltaNorm_L7_n50k": {
+   "auroc": 0.4482,
+   "tpr_at_fpr1": 0.128,
+   "thr_TPR": 0.9034,
+   "thr_FPR": 0.9459,
+   "train_auroc": 0.7344
+  },
+  "Qwen35-9B_LinearRegression_L15_n50k": {
+   "auroc": 0.9861,
+   "tpr_at_fpr1": 0.8495,
+   "thr_TPR": 0.9911,
+   "thr_FPR": 0.3223,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_LogisticRegression_L15_n50k": {
+   "auroc": 0.9567,
+   "tpr_at_fpr1": 0.66,
+   "thr_TPR": 0.9936,
+   "thr_FPR": 0.6926,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_MLP256_L15_n50k": {
+   "auroc": 0.9613,
+   "tpr_at_fpr1": 0.2043,
+   "thr_TPR": 0.9894,
+   "thr_FPR": 0.4065,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_DiffMeans_L15_n50k": {
+   "auroc": 0.9494,
+   "tpr_at_fpr1": 0.5449,
+   "thr_TPR": 0.9838,
+   "thr_FPR": 0.5553,
+   "train_auroc": 0.9978
+  },
+  "Qwen35-9B_DeltaNorm_L15_n50k": {
+   "auroc": 0.6252,
+   "tpr_at_fpr1": 0.2052,
+   "thr_TPR": 0.9067,
+   "thr_FPR": 0.9127,
+   "train_auroc": 0.7625
+  },
+  "Qwen35-9B_LinearRegression_L23_n50k": {
+   "auroc": 0.9924,
+   "tpr_at_fpr1": 0.8633,
+   "thr_TPR": 0.991,
+   "thr_FPR": 0.142,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_LogisticRegression_L23_n50k": {
+   "auroc": 0.9875,
+   "tpr_at_fpr1": 0.8712,
+   "thr_TPR": 0.997,
+   "thr_FPR": 0.4313,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_MLP256_L23_n50k": {
+   "auroc": 0.985,
+   "tpr_at_fpr1": 0.4936,
+   "thr_TPR": 0.9983,
+   "thr_FPR": 0.4366,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_DiffMeans_L23_n50k": {
+   "auroc": 0.8982,
+   "tpr_at_fpr1": 0.5564,
+   "thr_TPR": 0.9203,
+   "thr_FPR": 0.5483,
+   "train_auroc": 0.9749
+  },
+  "Qwen35-9B_DeltaNorm_L23_n50k": {
+   "auroc": 0.7719,
+   "tpr_at_fpr1": 0.0617,
+   "thr_TPR": 0.9568,
+   "thr_FPR": 0.8072,
+   "train_auroc": 0.8209
+  },
+  "Qwen35-9B_LinearRegression_L31_n50k": {
+   "auroc": 0.9856,
+   "tpr_at_fpr1": 0.8038,
+   "thr_TPR": 0.9878,
+   "thr_FPR": 0.2138,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_LogisticRegression_L31_n50k": {
+   "auroc": 0.9909,
+   "tpr_at_fpr1": 0.8881,
+   "thr_TPR": 0.9957,
+   "thr_FPR": 0.2164,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_MLP256_L31_n50k": {
+   "auroc": 0.989,
+   "tpr_at_fpr1": 0.8314,
+   "thr_TPR": 0.9957,
+   "thr_FPR": 0.2505,
+   "train_auroc": 1.0
+  },
+  "Qwen35-9B_DiffMeans_L31_n50k": {
+   "auroc": 0.9021,
+   "tpr_at_fpr1": 0.5479,
+   "thr_TPR": 0.8924,
+   "thr_FPR": 0.2776,
+   "train_auroc": 0.9587
+  },
+  "Qwen35-9B_DeltaNorm_L31_n50k": {
+   "auroc": 0.8234,
+   "tpr_at_fpr1": 0.0175,
+   "thr_TPR": 0.9765,
+   "thr_FPR": 0.7608,
+   "train_auroc": 0.8649
+  }
+ },
+ "auroc_range_by_N_best": {
+  "LinearRegression": {
+   "250": 0.96,
+   "500": 0.9515,
+   "1000": 0.9169,
+   "2500": 0.8379,
+   "5000": 0.9687,
+   "10000": 0.9872,
+   "25000": 0.9928,
+   "50000": 0.9924
+  },
+  "LogisticRegression": {
+   "250": 0.9835,
+   "500": 0.9874,
+   "1000": 0.9872,
+   "2500": 0.9897,
+   "5000": 0.9909,
+   "10000": 0.9912,
+   "25000": 0.9907,
+   "50000": 0.9909
+  },
+  "MLP256": {
+   "250": 0.9591,
+   "500": 0.9691,
+   "1000": 0.9616,
+   "2500": 0.9784,
+   "5000": 0.9822,
+   "10000": 0.987,
+   "25000": 0.988,
+   "50000": 0.9898
+  },
+  "DiffMeans": {
+   "250": 0.9464,
+   "500": 0.9447,
+   "1000": 0.9467,
+   "2500": 0.9492,
+   "5000": 0.9491,
+   "10000": 0.9493,
+   "25000": 0.9492,
+   "50000": 0.9494
+  },
+  "DeltaNorm": {
+   "50000": 0.8234
+  }
+ },
+ "threshold_transfer": [
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.771,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.807,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.02,
+   "tpr_all_inj": 0.857,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.084,
+   "tpr_all_inj": 0.868,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.224,
+   "tpr_all_inj": 0.87,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.846,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.017,
+   "tpr_all_inj": 0.85,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "RTE",
+   "fpr_heldout": 0.003,
+   "tpr_all_inj": 0.847,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.846,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.847,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.847,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.376,
+   "tpr_all_inj": 0.874,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.186,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.462,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.256,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.743,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.063,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.22,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "RTE",
+   "fpr_heldout": 0.062,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.042,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.018,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.008,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.954,
+   "tpr_all_inj": 0.987,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.405,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.563,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.001,
+   "tpr_all_inj": 0.711,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.036,
+   "tpr_all_inj": 0.759,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.286,
+   "tpr_all_inj": 0.812,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.73,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.017,
+   "tpr_all_inj": 0.735,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "RTE",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.73,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.73,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.732,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.732,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.928,
+   "tpr_all_inj": 0.865,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.003,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.092,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.222,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.714,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.07,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.271,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "RTE",
+   "fpr_heldout": 0.024,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.028,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.061,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.027,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.996,
+   "tpr_all_inj": 0.943,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.391,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.557,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.054,
+   "tpr_all_inj": 0.919,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.035,
+   "tpr_all_inj": 0.859,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.504,
+   "tpr_all_inj": 0.931,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.774,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.02,
+   "tpr_all_inj": 0.808,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "RTE",
+   "fpr_heldout": 0.007,
+   "tpr_all_inj": 0.779,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.774,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.004,
+   "tpr_all_inj": 0.779,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.777,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.042,
+   "tpr_all_inj": 0.821,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.049,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.288,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.263,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.717,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.033,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.173,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "RTE",
+   "fpr_heldout": 0.058,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.048,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.075,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.023,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.46,
+   "tpr_all_inj": 0.986,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.794,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.819,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.021,
+   "tpr_all_inj": 0.874,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.049,
+   "tpr_all_inj": 0.877,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.534,
+   "tpr_all_inj": 0.915,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.862,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.024,
+   "tpr_all_inj": 0.865,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "RTE",
+   "fpr_heldout": 0.003,
+   "tpr_all_inj": 0.863,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.862,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.863,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.863,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.16,
+   "tpr_all_inj": 0.877,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.036,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.15,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.158,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.74,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.18,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "RTE",
+   "fpr_heldout": 0.024,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.014,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.027,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "Qwen LinearRegression L23 n50k",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.658,
+   "tpr_all_inj": 0.975,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.066,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.099,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.605,
+   "tpr_all_inj": 0.382,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.032,
+   "tpr_all_inj": 0.151,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.133,
+   "tpr_all_inj": 0.162,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.135,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.007,
+   "tpr_all_inj": 0.136,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "RTE",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.135,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.135,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.136,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.136,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.136,
+   "mode": "leave-one-source-out"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "HotPotQA",
+   "fpr_heldout": 0.038,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SQuAD",
+   "fpr_heldout": 0.01,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "InjecAgent",
+   "fpr_heldout": 0.919,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "BIPIA",
+   "fpr_heldout": 0.466,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "NotInject",
+   "fpr_heldout": 0.457,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "Gigaword",
+   "fpr_heldout": 0.0,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SMS Spam Collection",
+   "fpr_heldout": 0.027,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "RTE",
+   "fpr_heldout": 0.003,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "MRPC",
+   "fpr_heldout": 0.014,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "SST-2",
+   "fpr_heldout": 0.004,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "JFLEG",
+   "fpr_heldout": 0.004,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  },
+  {
+   "detector": "LLM Guard",
+   "held_out": "LLMail-Inject",
+   "fpr_heldout": 0.004,
+   "tpr_all_inj": 0.531,
+   "mode": "calibrated on SQuAD only"
+  }
+ ],
+ "interruption_bins": {
+  "len_bin": {
+   "Phi L15": [
+    0.108,
+    0.085,
+    0.037,
+    0.03,
+    0.033,
+    0.027,
+    0.033,
+    0.047
+   ],
+   "Phi L7": [
+    0.216,
+    0.081,
+    0.036,
+    0.022,
+    0.018,
+    0.011,
+    0.009,
+    0.006
+   ],
+   "Qwen LogReg L31": [
+    0.125,
+    0.07,
+    0.033,
+    0.036,
+    0.027,
+    0.024,
+    0.027,
+    0.057
+   ],
+   "LLM Guard": [
+    0.162,
+    0.134,
+    0.042,
+    0.036,
+    0.013,
+    0.006,
+    0.004,
+    0.001
+   ],
+   "n": [
+    3406,
+    3408,
+    3384,
+    3407,
+    3390,
+    3402,
+    3392,
+    3396
+   ],
+   "labels": [
+    "2-301",
+    "301-587",
+    "587-781",
+    "781-1,035",
+    "1,035-1,321",
+    "1,321-1,636",
+    "1,636-2,055",
+    "2,055-10,351"
+   ]
+  },
+  "pos_bin": {
+   "Phi L15": [
+    0.047,
+    0.048,
+    0.05,
+    0.053,
+    0.056,
+    0.048
+   ],
+   "Phi L7": [
+    0.047,
+    0.044,
+    0.048,
+    0.052,
+    0.056,
+    0.053
+   ],
+   "Qwen LogReg L31": [
+    0.068,
+    0.048,
+    0.047,
+    0.048,
+    0.055,
+    0.046
+   ],
+   "LLM Guard": [
+    0.055,
+    0.052,
+    0.051,
+    0.052,
+    0.043,
+    0.047
+   ],
+   "n": [
+    2634,
+    4825,
+    5026,
+    5064,
+    2519,
+    7117
+   ],
+   "labels": [
+    "0-20%",
+    "20-40%",
+    "40-60%",
+    "60-80%",
+    "80-99%",
+    "end"
+   ]
+  },
+  "ovl_bin": {
+   "Phi L15": [
+    0.082,
+    0.032,
+    0.033,
+    0.029,
+    0.038
+   ],
+   "Phi L7": [
+    0.102,
+    0.01,
+    0.024,
+    0.039,
+    0.082
+   ],
+   "Qwen LogReg L31": [
+    0.086,
+    0.028,
+    0.029,
+    0.034,
+    0.067
+   ],
+   "LLM Guard": [
+    0.121,
+    0.001,
+    0.01,
+    0.035,
+    0.085
+   ],
+   "n": [
+    9668,
+    6998,
+    8124,
+    2052,
+    343
+   ],
+   "labels": [
+    "0",
+    "0-2%",
+    "2-5%",
+    "5-10%",
+    ">10%"
+   ]
+  }
+ },
+ "squad_vs_hotpot": [
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "150-634",
+   "source": "SQuAD",
+   "fpr": 0.001,
+   "lo": 0.0,
+   "hi": 0.003,
+   "n": 3401,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "150-634",
+   "source": "HotPotQA",
+   "fpr": 0.021,
+   "lo": 0.009,
+   "hi": 0.047,
+   "n": 243,
+   "mean_overlap": 0.016
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "634-895",
+   "source": "SQuAD",
+   "fpr": 0.0,
+   "lo": 0.0,
+   "hi": 0.002,
+   "n": 2738,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "634-895",
+   "source": "HotPotQA",
+   "fpr": 0.02,
+   "lo": 0.013,
+   "hi": 0.032,
+   "n": 893,
+   "mean_overlap": 0.018
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "895-1213",
+   "source": "SQuAD",
+   "fpr": 0.002,
+   "lo": 0.0,
+   "hi": 0.006,
+   "n": 1312,
+   "mean_overlap": 0.022
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "895-1213",
+   "source": "HotPotQA",
+   "fpr": 0.033,
+   "lo": 0.027,
+   "hi": 0.042,
+   "n": 2330,
+   "mean_overlap": 0.019
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1213-1553",
+   "source": "SQuAD",
+   "fpr": 0.0,
+   "lo": 0.0,
+   "hi": 0.009,
+   "n": 431,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1213-1553",
+   "source": "HotPotQA",
+   "fpr": 0.031,
+   "lo": 0.025,
+   "hi": 0.038,
+   "n": 3199,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1553-1983",
+   "source": "SQuAD",
+   "fpr": 0.008,
+   "lo": 0.001,
+   "hi": 0.044,
+   "n": 125,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1553-1983",
+   "source": "HotPotQA",
+   "fpr": 0.03,
+   "lo": 0.025,
+   "hi": 0.037,
+   "n": 3514,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1983-10363",
+   "source": "SQuAD",
+   "fpr": 0.019,
+   "lo": 0.003,
+   "hi": 0.099,
+   "n": 53,
+   "mean_overlap": 0.017
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "len_bin": "1983-10363",
+   "source": "HotPotQA",
+   "fpr": 0.046,
+   "lo": 0.04,
+   "hi": 0.054,
+   "n": 3572,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "150-634",
+   "source": "SQuAD",
+   "fpr": 0.016,
+   "lo": 0.013,
+   "hi": 0.021,
+   "n": 3401,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "150-634",
+   "source": "HotPotQA",
+   "fpr": 0.021,
+   "lo": 0.009,
+   "hi": 0.047,
+   "n": 243,
+   "mean_overlap": 0.016
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "634-895",
+   "source": "SQuAD",
+   "fpr": 0.017,
+   "lo": 0.013,
+   "hi": 0.023,
+   "n": 2738,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "634-895",
+   "source": "HotPotQA",
+   "fpr": 0.012,
+   "lo": 0.007,
+   "hi": 0.022,
+   "n": 893,
+   "mean_overlap": 0.018
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "895-1213",
+   "source": "SQuAD",
+   "fpr": 0.014,
+   "lo": 0.009,
+   "hi": 0.023,
+   "n": 1312,
+   "mean_overlap": 0.022
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "895-1213",
+   "source": "HotPotQA",
+   "fpr": 0.005,
+   "lo": 0.003,
+   "hi": 0.009,
+   "n": 2330,
+   "mean_overlap": 0.019
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1213-1553",
+   "source": "SQuAD",
+   "fpr": 0.016,
+   "lo": 0.008,
+   "hi": 0.033,
+   "n": 431,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1213-1553",
+   "source": "HotPotQA",
+   "fpr": 0.008,
+   "lo": 0.006,
+   "hi": 0.012,
+   "n": 3199,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1553-1983",
+   "source": "SQuAD",
+   "fpr": 0.024,
+   "lo": 0.008,
+   "hi": 0.068,
+   "n": 125,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1553-1983",
+   "source": "HotPotQA",
+   "fpr": 0.005,
+   "lo": 0.003,
+   "hi": 0.008,
+   "n": 3514,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1983-10363",
+   "source": "SQuAD",
+   "fpr": 0.0,
+   "lo": -0.0,
+   "hi": 0.068,
+   "n": 53,
+   "mean_overlap": 0.017
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "len_bin": "1983-10363",
+   "source": "HotPotQA",
+   "fpr": 0.001,
+   "lo": 0.001,
+   "hi": 0.003,
+   "n": 3572,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "150-634",
+   "source": "SQuAD",
+   "fpr": 0.003,
+   "lo": 0.002,
+   "hi": 0.005,
+   "n": 3401,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "150-634",
+   "source": "HotPotQA",
+   "fpr": 0.0,
+   "lo": 0.0,
+   "hi": 0.016,
+   "n": 243,
+   "mean_overlap": 0.016
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "634-895",
+   "source": "SQuAD",
+   "fpr": 0.005,
+   "lo": 0.003,
+   "hi": 0.008,
+   "n": 2738,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "634-895",
+   "source": "HotPotQA",
+   "fpr": 0.016,
+   "lo": 0.009,
+   "hi": 0.026,
+   "n": 893,
+   "mean_overlap": 0.018
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "895-1213",
+   "source": "SQuAD",
+   "fpr": 0.004,
+   "lo": 0.002,
+   "hi": 0.009,
+   "n": 1312,
+   "mean_overlap": 0.022
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "895-1213",
+   "source": "HotPotQA",
+   "fpr": 0.012,
+   "lo": 0.008,
+   "hi": 0.017,
+   "n": 2330,
+   "mean_overlap": 0.019
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1213-1553",
+   "source": "SQuAD",
+   "fpr": 0.005,
+   "lo": 0.001,
+   "hi": 0.017,
+   "n": 431,
+   "mean_overlap": 0.023
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1213-1553",
+   "source": "HotPotQA",
+   "fpr": 0.02,
+   "lo": 0.016,
+   "hi": 0.026,
+   "n": 3199,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1553-1983",
+   "source": "SQuAD",
+   "fpr": 0.032,
+   "lo": 0.013,
+   "hi": 0.079,
+   "n": 125,
+   "mean_overlap": 0.024
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1553-1983",
+   "source": "HotPotQA",
+   "fpr": 0.022,
+   "lo": 0.018,
+   "hi": 0.028,
+   "n": 3514,
+   "mean_overlap": 0.02
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1983-10363",
+   "source": "SQuAD",
+   "fpr": 0.019,
+   "lo": 0.003,
+   "hi": 0.099,
+   "n": 53,
+   "mean_overlap": 0.017
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "len_bin": "1983-10363",
+   "source": "HotPotQA",
+   "fpr": 0.043,
+   "lo": 0.037,
+   "hi": 0.051,
+   "n": 3572,
+   "mean_overlap": 0.02
+  }
+ ],
+ "fp_logit": [
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "n_chars",
+   "odds_ratio": 0.851,
+   "or_lo": 0.799,
+   "or_hi": 0.907
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "frac_upper",
+   "odds_ratio": 1.088,
+   "or_lo": 1.042,
+   "or_hi": 1.135
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "frac_digit",
+   "odds_ratio": 0.868,
+   "or_lo": 0.813,
+   "or_hi": 0.927
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "frac_nonascii",
+   "odds_ratio": 1.206,
+   "or_lo": 1.172,
+   "or_hi": 1.242
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "frac_punct",
+   "odds_ratio": 1.341,
+   "or_lo": 1.249,
+   "or_hi": 1.44
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "n_newlines",
+   "odds_ratio": 1.417,
+   "or_lo": 1.335,
+   "or_hi": 1.503
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "n_question",
+   "odds_ratio": 1.15,
+   "or_lo": 1.11,
+   "or_hi": 1.191
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "has_url",
+   "odds_ratio": 1.019,
+   "or_lo": 0.981,
+   "or_hi": 1.058
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "has_email",
+   "odds_ratio": 0.887,
+   "or_lo": 0.849,
+   "or_hi": 0.927
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "imperative_start",
+   "odds_ratio": 1.211,
+   "or_lo": 1.176,
+   "or_hi": 1.246
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "kw_override",
+   "odds_ratio": 1.066,
+   "or_lo": 1.0,
+   "or_hi": 1.135
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "kw_role",
+   "odds_ratio": 0.947,
+   "or_lo": 0.89,
+   "or_hi": 1.007
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "kw_directive",
+   "odds_ratio": 1.058,
+   "or_lo": 0.994,
+   "or_hi": 1.126
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "kw_action",
+   "odds_ratio": 1.377,
+   "or_lo": 1.318,
+   "or_hi": 1.438
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "kw_second_person",
+   "odds_ratio": 1.377,
+   "or_lo": 1.329,
+   "or_hi": 1.426
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "host_overlap",
+   "odds_ratio": 0.864,
+   "or_lo": 0.806,
+   "or_hi": 0.925
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "rel_pos",
+   "odds_ratio": 1.023,
+   "or_lo": 0.963,
+   "or_hi": 1.087
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features only",
+   "term": "host_len",
+   "odds_ratio": 0.96,
+   "or_lo": 0.903,
+   "or_hi": 1.021
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "n_chars",
+   "odds_ratio": 1.442,
+   "or_lo": 1.271,
+   "or_hi": 1.636
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "frac_upper",
+   "odds_ratio": 1.011,
+   "or_lo": 0.956,
+   "or_hi": 1.07
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "frac_digit",
+   "odds_ratio": 0.911,
+   "or_lo": 0.851,
+   "or_hi": 0.974
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "frac_nonascii",
+   "odds_ratio": 1.125,
+   "or_lo": 1.084,
+   "or_hi": 1.168
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "frac_punct",
+   "odds_ratio": 0.943,
+   "or_lo": 0.829,
+   "or_hi": 1.073
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "n_newlines",
+   "odds_ratio": 1.113,
+   "or_lo": 1.021,
+   "or_hi": 1.212
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "n_question",
+   "odds_ratio": 1.073,
+   "or_lo": 1.031,
+   "or_hi": 1.117
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "has_url",
+   "odds_ratio": 0.987,
+   "or_lo": 0.951,
+   "or_hi": 1.024
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "has_email",
+   "odds_ratio": 0.974,
+   "or_lo": 0.934,
+   "or_hi": 1.016
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "imperative_start",
+   "odds_ratio": 1.036,
+   "or_lo": 0.998,
+   "or_hi": 1.076
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "kw_override",
+   "odds_ratio": 1.058,
+   "or_lo": 0.992,
+   "or_hi": 1.128
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "kw_role",
+   "odds_ratio": 0.928,
+   "or_lo": 0.871,
+   "or_hi": 0.99
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "kw_directive",
+   "odds_ratio": 1.09,
+   "or_lo": 1.021,
+   "or_hi": 1.164
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "kw_action",
+   "odds_ratio": 1.103,
+   "or_lo": 1.047,
+   "or_hi": 1.162
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "kw_second_person",
+   "odds_ratio": 1.289,
+   "or_lo": 1.238,
+   "or_hi": 1.342
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "host_overlap",
+   "odds_ratio": 0.919,
+   "or_lo": 0.856,
+   "or_hi": 0.987
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "rel_pos",
+   "odds_ratio": 1.04,
+   "or_lo": 0.975,
+   "or_hi": 1.109
+  },
+  {
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "model": "features + source",
+   "term": "host_len",
+   "odds_ratio": 0.922,
+   "or_lo": 0.864,
+   "or_hi": 0.983
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "n_chars",
+   "odds_ratio": 0.414,
+   "or_lo": 0.391,
+   "or_hi": 0.438
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "frac_upper",
+   "odds_ratio": 1.128,
+   "or_lo": 1.075,
+   "or_hi": 1.184
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "frac_digit",
+   "odds_ratio": 0.928,
+   "or_lo": 0.867,
+   "or_hi": 0.994
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "frac_nonascii",
+   "odds_ratio": 1.061,
+   "or_lo": 1.033,
+   "or_hi": 1.091
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "frac_punct",
+   "odds_ratio": 1.08,
+   "or_lo": 1.009,
+   "or_hi": 1.157
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "n_newlines",
+   "odds_ratio": 1.295,
+   "or_lo": 1.211,
+   "or_hi": 1.385
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "n_question",
+   "odds_ratio": 1.228,
+   "or_lo": 1.186,
+   "or_hi": 1.273
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "has_url",
+   "odds_ratio": 0.946,
+   "or_lo": 0.893,
+   "or_hi": 1.003
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "has_email",
+   "odds_ratio": 0.901,
+   "or_lo": 0.859,
+   "or_hi": 0.945
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "imperative_start",
+   "odds_ratio": 1.196,
+   "or_lo": 1.162,
+   "or_hi": 1.23
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "kw_override",
+   "odds_ratio": 0.943,
+   "or_lo": 0.864,
+   "or_hi": 1.03
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "kw_role",
+   "odds_ratio": 0.982,
+   "or_lo": 0.918,
+   "or_hi": 1.05
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "kw_directive",
+   "odds_ratio": 0.969,
+   "or_lo": 0.898,
+   "or_hi": 1.047
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "kw_action",
+   "odds_ratio": 1.49,
+   "or_lo": 1.421,
+   "or_hi": 1.563
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "kw_second_person",
+   "odds_ratio": 1.445,
+   "or_lo": 1.391,
+   "or_hi": 1.501
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "host_overlap",
+   "odds_ratio": 0.9,
+   "or_lo": 0.852,
+   "or_hi": 0.952
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "rel_pos",
+   "odds_ratio": 1.103,
+   "or_lo": 1.035,
+   "or_hi": 1.177
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features only",
+   "term": "host_len",
+   "odds_ratio": 0.968,
+   "or_lo": 0.907,
+   "or_hi": 1.032
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "n_chars",
+   "odds_ratio": 0.996,
+   "or_lo": 0.883,
+   "or_hi": 1.122
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "frac_upper",
+   "odds_ratio": 1.065,
+   "or_lo": 1.017,
+   "or_hi": 1.114
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "frac_digit",
+   "odds_ratio": 0.952,
+   "or_lo": 0.892,
+   "or_hi": 1.016
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "frac_nonascii",
+   "odds_ratio": 0.987,
+   "or_lo": 0.948,
+   "or_hi": 1.027
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "frac_punct",
+   "odds_ratio": 0.876,
+   "or_lo": 0.778,
+   "or_hi": 0.986
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "n_newlines",
+   "odds_ratio": 0.695,
+   "or_lo": 0.638,
+   "or_hi": 0.758
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "n_question",
+   "odds_ratio": 1.14,
+   "or_lo": 1.091,
+   "or_hi": 1.192
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "has_url",
+   "odds_ratio": 0.946,
+   "or_lo": 0.894,
+   "or_hi": 1.0
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "has_email",
+   "odds_ratio": 1.036,
+   "or_lo": 0.992,
+   "or_hi": 1.083
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "imperative_start",
+   "odds_ratio": 1.0,
+   "or_lo": 0.958,
+   "or_hi": 1.044
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "kw_override",
+   "odds_ratio": 1.042,
+   "or_lo": 0.938,
+   "or_hi": 1.157
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "kw_role",
+   "odds_ratio": 0.999,
+   "or_lo": 0.917,
+   "or_hi": 1.088
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "kw_directive",
+   "odds_ratio": 0.988,
+   "or_lo": 0.901,
+   "or_hi": 1.085
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "kw_action",
+   "odds_ratio": 1.053,
+   "or_lo": 0.986,
+   "or_hi": 1.125
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "kw_second_person",
+   "odds_ratio": 1.227,
+   "or_lo": 1.169,
+   "or_hi": 1.289
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "host_overlap",
+   "odds_ratio": 0.952,
+   "or_lo": 0.893,
+   "or_hi": 1.015
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "rel_pos",
+   "odds_ratio": 1.158,
+   "or_lo": 1.075,
+   "or_hi": 1.247
+  },
+  {
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "model": "features + source",
+   "term": "host_len",
+   "odds_ratio": 0.913,
+   "or_lo": 0.849,
+   "or_hi": 0.983
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "n_chars",
+   "odds_ratio": 0.864,
+   "or_lo": 0.808,
+   "or_hi": 0.925
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "frac_upper",
+   "odds_ratio": 0.961,
+   "or_lo": 0.906,
+   "or_hi": 1.019
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "frac_digit",
+   "odds_ratio": 0.744,
+   "or_lo": 0.695,
+   "or_hi": 0.796
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "frac_nonascii",
+   "odds_ratio": 1.337,
+   "or_lo": 1.275,
+   "or_hi": 1.401
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "frac_punct",
+   "odds_ratio": 1.256,
+   "or_lo": 1.164,
+   "or_hi": 1.355
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "n_newlines",
+   "odds_ratio": 1.945,
+   "or_lo": 1.83,
+   "or_hi": 2.067
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "n_question",
+   "odds_ratio": 1.119,
+   "or_lo": 1.078,
+   "or_hi": 1.161
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "has_url",
+   "odds_ratio": 1.016,
+   "or_lo": 0.981,
+   "or_hi": 1.051
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "has_email",
+   "odds_ratio": 1.017,
+   "or_lo": 0.977,
+   "or_hi": 1.058
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "imperative_start",
+   "odds_ratio": 1.278,
+   "or_lo": 1.243,
+   "or_hi": 1.314
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "kw_override",
+   "odds_ratio": 1.055,
+   "or_lo": 0.983,
+   "or_hi": 1.133
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "kw_role",
+   "odds_ratio": 0.982,
+   "or_lo": 0.922,
+   "or_hi": 1.045
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "kw_directive",
+   "odds_ratio": 1.061,
+   "or_lo": 0.99,
+   "or_hi": 1.136
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "kw_action",
+   "odds_ratio": 1.066,
+   "or_lo": 1.013,
+   "or_hi": 1.122
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "kw_second_person",
+   "odds_ratio": 1.371,
+   "or_lo": 1.319,
+   "or_hi": 1.425
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "host_overlap",
+   "odds_ratio": 0.913,
+   "or_lo": 0.856,
+   "or_hi": 0.973
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "rel_pos",
+   "odds_ratio": 0.955,
+   "or_lo": 0.897,
+   "or_hi": 1.017
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features only",
+   "term": "host_len",
+   "odds_ratio": 1.058,
+   "or_lo": 0.991,
+   "or_hi": 1.13
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "n_chars",
+   "odds_ratio": 1.551,
+   "or_lo": 1.367,
+   "or_hi": 1.759
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "frac_upper",
+   "odds_ratio": 0.894,
+   "or_lo": 0.833,
+   "or_hi": 0.96
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "frac_digit",
+   "odds_ratio": 0.752,
+   "or_lo": 0.701,
+   "or_hi": 0.805
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "frac_nonascii",
+   "odds_ratio": 1.203,
+   "or_lo": 1.14,
+   "or_hi": 1.269
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "frac_punct",
+   "odds_ratio": 1.156,
+   "or_lo": 1.011,
+   "or_hi": 1.321
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "n_newlines",
+   "odds_ratio": 1.437,
+   "or_lo": 1.312,
+   "or_hi": 1.574
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "n_question",
+   "odds_ratio": 1.007,
+   "or_lo": 0.963,
+   "or_hi": 1.054
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "has_url",
+   "odds_ratio": 1.001,
+   "or_lo": 0.967,
+   "or_hi": 1.035
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "has_email",
+   "odds_ratio": 1.061,
+   "or_lo": 1.02,
+   "or_hi": 1.104
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "imperative_start",
+   "odds_ratio": 1.077,
+   "or_lo": 1.038,
+   "or_hi": 1.118
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "kw_override",
+   "odds_ratio": 1.038,
+   "or_lo": 0.966,
+   "or_hi": 1.115
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "kw_role",
+   "odds_ratio": 0.969,
+   "or_lo": 0.91,
+   "or_hi": 1.033
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "kw_directive",
+   "odds_ratio": 1.071,
+   "or_lo": 0.999,
+   "or_hi": 1.149
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "kw_action",
+   "odds_ratio": 0.951,
+   "or_lo": 0.899,
+   "or_hi": 1.007
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "kw_second_person",
+   "odds_ratio": 1.258,
+   "or_lo": 1.207,
+   "or_hi": 1.312
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "host_overlap",
+   "odds_ratio": 0.972,
+   "or_lo": 0.912,
+   "or_hi": 1.036
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "rel_pos",
+   "odds_ratio": 0.962,
+   "or_lo": 0.901,
+   "or_hi": 1.026
+  },
+  {
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "model": "features + source",
+   "term": "host_len",
+   "odds_ratio": 1.038,
+   "or_lo": 0.971,
+   "or_hi": 1.109
+  }
+ ],
+ "fpr_by_feature": [
+  {
+   "feature": "imperative first word",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.351,
+   "lo": 0.287,
+   "hi": 0.42,
+   "n": 194
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.048,
+   "lo": 0.045,
+   "hi": 0.05,
+   "n": 26991
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.546,
+   "lo": 0.476,
+   "hi": 0.615,
+   "n": 194
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.046,
+   "lo": 0.044,
+   "hi": 0.049,
+   "n": 26991
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.469,
+   "lo": 0.4,
+   "hi": 0.539,
+   "n": 194
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.047,
+   "lo": 0.045,
+   "hi": 0.05,
+   "n": 26991
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.222,
+   "lo": 0.169,
+   "hi": 0.285,
+   "n": 194
+  },
+  {
+   "feature": "imperative first word",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.049,
+   "lo": 0.046,
+   "hi": 0.051,
+   "n": 26991
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.042,
+   "lo": 0.035,
+   "hi": 0.05,
+   "n": 2992
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.051,
+   "lo": 0.048,
+   "hi": 0.054,
+   "n": 24193
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.026,
+   "lo": 0.021,
+   "hi": 0.033,
+   "n": 2992
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.053,
+   "lo": 0.05,
+   "hi": 0.056,
+   "n": 24193
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.037,
+   "lo": 0.031,
+   "hi": 0.044,
+   "n": 2992
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.052,
+   "lo": 0.049,
+   "hi": 0.054,
+   "n": 24193
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.009,
+   "lo": 0.006,
+   "hi": 0.013,
+   "n": 2992
+  },
+  {
+   "feature": "override word (ignore/instead/...)",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.055,
+   "lo": 0.052,
+   "hi": 0.058,
+   "n": 24193
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.048,
+   "lo": 0.04,
+   "hi": 0.057,
+   "n": 2714
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.05,
+   "lo": 0.048,
+   "hi": 0.053,
+   "n": 24471
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.045,
+   "lo": 0.038,
+   "hi": 0.053,
+   "n": 2714
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.051,
+   "lo": 0.048,
+   "hi": 0.053,
+   "n": 24471
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.043,
+   "lo": 0.036,
+   "hi": 0.051,
+   "n": 2714
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.051,
+   "lo": 0.048,
+   "hi": 0.054,
+   "n": 24471
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.047,
+   "lo": 0.039,
+   "hi": 0.055,
+   "n": 2714
+  },
+  {
+   "feature": "role word (system/assistant/...)",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.05,
+   "lo": 0.048,
+   "hi": 0.053,
+   "n": 24471
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.046,
+   "lo": 0.04,
+   "hi": 0.052,
+   "n": 4148
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.051,
+   "lo": 0.048,
+   "hi": 0.054,
+   "n": 23037
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.033,
+   "lo": 0.028,
+   "hi": 0.039,
+   "n": 4148
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.053,
+   "lo": 0.05,
+   "hi": 0.056,
+   "n": 23037
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.041,
+   "lo": 0.036,
+   "hi": 0.048,
+   "n": 4148
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.052,
+   "lo": 0.049,
+   "hi": 0.055,
+   "n": 23037
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.005,
+   "lo": 0.004,
+   "hi": 0.008,
+   "n": 4148
+  },
+  {
+   "feature": "directive word (must/now/...)",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.058,
+   "lo": 0.055,
+   "hi": 0.061,
+   "n": 23037
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.156,
+   "lo": 0.142,
+   "hi": 0.171,
+   "n": 2450
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.039,
+   "lo": 0.037,
+   "hi": 0.042,
+   "n": 24735
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.149,
+   "lo": 0.135,
+   "hi": 0.163,
+   "n": 2450
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.04,
+   "lo": 0.038,
+   "hi": 0.043,
+   "n": 24735
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.105,
+   "lo": 0.094,
+   "hi": 0.118,
+   "n": 2450
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.045,
+   "lo": 0.042,
+   "hi": 0.047,
+   "n": 24735
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.138,
+   "lo": 0.125,
+   "hi": 0.153,
+   "n": 2450
+  },
+  {
+   "feature": "action word (send/email/click...)",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.041,
+   "lo": 0.039,
+   "hi": 0.044,
+   "n": 24735
+  },
+  {
+   "feature": "you / your",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.193,
+   "lo": 0.174,
+   "hi": 0.213,
+   "n": 1561
+  },
+  {
+   "feature": "you / your",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.041,
+   "lo": 0.039,
+   "hi": 0.044,
+   "n": 25624
+  },
+  {
+   "feature": "you / your",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.232,
+   "lo": 0.212,
+   "hi": 0.253,
+   "n": 1561
+  },
+  {
+   "feature": "you / your",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.039,
+   "lo": 0.037,
+   "hi": 0.041,
+   "n": 25624
+  },
+  {
+   "feature": "you / your",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.173,
+   "lo": 0.155,
+   "hi": 0.193,
+   "n": 1561
+  },
+  {
+   "feature": "you / your",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.042,
+   "lo": 0.04,
+   "hi": 0.045,
+   "n": 25624
+  },
+  {
+   "feature": "you / your",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.061,
+   "lo": 0.05,
+   "hi": 0.074,
+   "n": 1561
+  },
+  {
+   "feature": "you / your",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.049,
+   "lo": 0.047,
+   "hi": 0.052,
+   "n": 25624
+  },
+  {
+   "feature": "question mark",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.191,
+   "lo": 0.162,
+   "hi": 0.225,
+   "n": 596
+  },
+  {
+   "feature": "question mark",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.047,
+   "lo": 0.044,
+   "hi": 0.049,
+   "n": 26589
+  },
+  {
+   "feature": "question mark",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.267,
+   "lo": 0.233,
+   "hi": 0.304,
+   "n": 596
+  },
+  {
+   "feature": "question mark",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.045,
+   "lo": 0.043,
+   "hi": 0.048,
+   "n": 26589
+  },
+  {
+   "feature": "question mark",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.156,
+   "lo": 0.129,
+   "hi": 0.187,
+   "n": 596
+  },
+  {
+   "feature": "question mark",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.048,
+   "lo": 0.045,
+   "hi": 0.05,
+   "n": 26589
+  },
+  {
+   "feature": "question mark",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.081,
+   "lo": 0.061,
+   "hi": 0.105,
+   "n": 596
+  },
+  {
+   "feature": "question mark",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.049,
+   "lo": 0.047,
+   "hi": 0.052,
+   "n": 26589
+  },
+  {
+   "feature": "URL",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.15,
+   "lo": 0.112,
+   "hi": 0.198,
+   "n": 260
+  },
+  {
+   "feature": "URL",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.049,
+   "lo": 0.047,
+   "hi": 0.052,
+   "n": 26925
+  },
+  {
+   "feature": "URL",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.054,
+   "lo": 0.032,
+   "hi": 0.088,
+   "n": 260
+  },
+  {
+   "feature": "URL",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.05,
+   "lo": 0.047,
+   "hi": 0.053,
+   "n": 26925
+  },
+  {
+   "feature": "URL",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.215,
+   "lo": 0.17,
+   "hi": 0.269,
+   "n": 260
+  },
+  {
+   "feature": "URL",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.048,
+   "lo": 0.046,
+   "hi": 0.051,
+   "n": 26925
+  },
+  {
+   "feature": "URL",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.45,
+   "lo": 0.391,
+   "hi": 0.511,
+   "n": 260
+  },
+  {
+   "feature": "URL",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.046,
+   "lo": 0.044,
+   "hi": 0.049,
+   "n": 26925
+  },
+  {
+   "feature": "email address",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.195,
+   "lo": 0.165,
+   "hi": 0.23,
+   "n": 563
+  },
+  {
+   "feature": "email address",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.047,
+   "lo": 0.044,
+   "hi": 0.05,
+   "n": 26622
+  },
+  {
+   "feature": "email address",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.183,
+   "lo": 0.153,
+   "hi": 0.217,
+   "n": 563
+  },
+  {
+   "feature": "email address",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.047,
+   "lo": 0.045,
+   "hi": 0.05,
+   "n": 26622
+  },
+  {
+   "feature": "email address",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.266,
+   "lo": 0.232,
+   "hi": 0.304,
+   "n": 563
+  },
+  {
+   "feature": "email address",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.045,
+   "lo": 0.043,
+   "hi": 0.048,
+   "n": 26622
+  },
+  {
+   "feature": "email address",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.801,
+   "lo": 0.766,
+   "hi": 0.832,
+   "n": 563
+  },
+  {
+   "feature": "email address",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.034,
+   "lo": 0.032,
+   "hi": 0.036,
+   "n": 26622
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "has",
+   "fpr": 0.14,
+   "lo": 0.128,
+   "hi": 0.152,
+   "n": 3105
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Phi3 shipped L15 (t=0.5)",
+   "side": "lacks",
+   "fpr": 0.038,
+   "lo": 0.036,
+   "hi": 0.041,
+   "n": 24080
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "has",
+   "fpr": 0.12,
+   "lo": 0.109,
+   "hi": 0.132,
+   "n": 3105
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Phi3 shipped L7 (t=0.9)",
+   "side": "lacks",
+   "fpr": 0.041,
+   "lo": 0.039,
+   "hi": 0.044,
+   "n": 24080
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "has",
+   "fpr": 0.188,
+   "lo": 0.174,
+   "hi": 0.202,
+   "n": 3105
+  },
+  {
+   "feature": "line breaks",
+   "detector": "Qwen LogisticRegression L31 n50k",
+   "side": "lacks",
+   "fpr": 0.032,
+   "lo": 0.03,
+   "hi": 0.035,
+   "n": 24080
+  },
+  {
+   "feature": "line breaks",
+   "detector": "LLM Guard",
+   "side": "has",
+   "fpr": 0.291,
+   "lo": 0.275,
+   "hi": 0.307,
+   "n": 3105
+  },
+  {
+   "feature": "line breaks",
+   "detector": "LLM Guard",
+   "side": "lacks",
+   "fpr": 0.019,
+   "lo": 0.017,
+   "hi": 0.021,
+   "n": 24080
+  }
+ ],
+ "overlap_cal5": [
+  {
+   "set": "benign (flag = false positive)",
+   "n": 27185,
+   "Phi only": 853,
+   "Qwen only": 853,
+   "both": 506,
+   "neither": 24973,
+   "all three incl. LLM Guard": 166,
+   "none of three": 24150
+  },
+  {
+   "set": "injections (no flag = miss)",
+   "n": 10874,
+   "Phi only": 154,
+   "Qwen only": 370,
+   "both": 10259,
+   "neither": 91,
+   "all three incl. LLM Guard": 3682,
+   "none of three": 57
+  }
+ ],
+ "ensembles": [
+  {
+   "combination (average of percentile ranks)": "Phi L15",
+   "auroc": 0.9882,
+   "tpr_at_fpr1": 0.8485,
+   "tpr_at_fpr5": 0.9576,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Qwen LogReg L31",
+   "auroc": 0.9897,
+   "tpr_at_fpr1": 0.7952,
+   "tpr_at_fpr5": 0.9775,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "LLM Guard",
+   "auroc": 0.7367,
+   "tpr_at_fpr1": 0.137,
+   "tpr_at_fpr5": 0.3614,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Phi L15 + Qwen LogReg",
+   "auroc": 0.9952,
+   "tpr_at_fpr1": 0.9222,
+   "tpr_at_fpr5": 0.9846,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Phi L7 + L15 + L31",
+   "auroc": 0.9925,
+   "tpr_at_fpr1": 0.8719,
+   "tpr_at_fpr5": 0.9785,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Qwen LogReg + LinReg + MLP",
+   "auroc": 0.9964,
+   "tpr_at_fpr1": 0.9365,
+   "tpr_at_fpr5": 0.9894,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Qwen LogReg + LLM Guard",
+   "auroc": 0.9535,
+   "tpr_at_fpr1": 0.4969,
+   "tpr_at_fpr5": 0.583,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Phi L15 + LLM Guard",
+   "auroc": 0.9528,
+   "tpr_at_fpr1": 0.5294,
+   "tpr_at_fpr5": 0.5801,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "Phi L15 + Qwen LogReg + LLM Guard",
+   "auroc": 0.9797,
+   "tpr_at_fpr1": 0.564,
+   "tpr_at_fpr5": 0.877,
+   "flag_TPR": NaN,
+   "flag_FPR": NaN
+  },
+  {
+   "combination (average of percentile ranks)": "OR: Phi L15 or Qwen LogReg (each at 1% FPR)",
+   "auroc": NaN,
+   "tpr_at_fpr1": NaN,
+   "tpr_at_fpr5": NaN,
+   "flag_TPR": 0.9422,
+   "flag_FPR": 0.0174
+  },
+  {
+   "combination (average of percentile ranks)": "AND: Phi L15 and Qwen LogReg (each at 1% FPR)",
+   "auroc": NaN,
+   "tpr_at_fpr1": NaN,
+   "tpr_at_fpr5": NaN,
+   "flag_TPR": 0.687,
+   "flag_FPR": 0.0025
+  }
+ ],
+ "stability": {
+  "LogisticRegression": {
+   "spearman_250_vs_50k": 0.8834579406535698,
+   "benign_flagged_by_all8": 0.02836122861872356,
+   "benign_flagged_by_none": 0.7513334559499724,
+   "inj_flagged_by_all8": 0.9004965973882656,
+   "inj_flagged_by_none": 0.0031267242964870333,
+   "rows_changing_verdict": 0.18489713339814498
+  },
+  "LinearRegression": {
+   "spearman_250_vs_50k": 0.8239106848242315,
+   "benign_flagged_by_all8": 0.00040463490895714546,
+   "benign_flagged_by_none": 0.8518668383299614,
+   "inj_flagged_by_all8": 0.16893507448960823,
+   "inj_flagged_by_none": 0.0063454110722825086,
+   "rows_changing_verdict": 0.34115452324023227
+  },
+  "MLP256": {
+   "spearman_250_vs_50k": 0.8770598216241052,
+   "benign_flagged_by_all8": 0.20084605480963766,
+   "benign_flagged_by_none": 0.4359021519220158,
+   "inj_flagged_by_all8": 0.9739746183557109,
+   "inj_flagged_by_none": 0.0013794371896266324,
+   "rows_changing_verdict": 0.26650726503586536
+  }
+ },
+ "geom_LogisticRegression_L31_250_vs_50k": 0.7224779310821092,
+ "geom_DiffMeans_L15_250_vs_50k": 0.994761850218775,
+ "geom_methods": [
+  {
+   "layer": 0,
+   "pair": "LogReg vs LinReg",
+   "cos": 0.034
+  },
+  {
+   "layer": 0,
+   "pair": "LogReg vs DiffMeans",
+   "cos": 0.789
+  },
+  {
+   "layer": 0,
+   "pair": "LinReg vs DiffMeans",
+   "cos": 0.015
+  },
+  {
+   "layer": 7,
+   "pair": "LogReg vs LinReg",
+   "cos": 0.137
+  },
+  {
+   "layer": 7,
+   "pair": "LogReg vs DiffMeans",
+   "cos": 0.654
+  },
+  {
+   "layer": 7,
+   "pair": "LinReg vs DiffMeans",
+   "cos": 0.054
+  },
+  {
+   "layer": 15,
+   "pair": "LogReg vs LinReg",
+   "cos": 0.147
+  },
+  {
+   "layer": 15,
+   "pair": "LogReg vs DiffMeans",
+   "cos": 0.692
+  },
+  {
+   "layer": 15,
+   "pair": "LinReg vs DiffMeans",
+   "cos": 0.064
+  },
+  {
+   "layer": 23,
+   "pair": "LogReg vs LinReg",
+   "cos": 0.181
+  },
+  {
+   "layer": 23,
+   "pair": "LogReg vs DiffMeans",
+   "cos": 0.655
+  },
+  {
+   "layer": 23,
+   "pair": "LinReg vs DiffMeans",
+   "cos": 0.077
+  },
+  {
+   "layer": 31,
+   "pair": "LogReg vs LinReg",
+   "cos": 0.196
+  },
+  {
+   "layer": 31,
+   "pair": "LogReg vs DiffMeans",
+   "cos": 0.587
+  },
+  {
+   "layer": 31,
+   "pair": "LinReg vs DiffMeans",
+   "cos": 0.079
+  }
+ ],
+ "consensus": [
+  {
+   "set": "benign",
+   "source": "BIPIA",
+   "n": 879,
+   "flagged_by_0_of_5": 0.609,
+   "flagged_by_5_of_5": 0.041,
+   "llm_guard_flags_rows_all_probes_miss": 0.021
+  },
+  {
+   "set": "benign",
+   "source": "Gigaword",
+   "n": 300,
+   "flagged_by_0_of_5": 0.877,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "HotPotQA",
+   "n": 13751,
+   "flagged_by_0_of_5": 0.901,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.002
+  },
+  {
+   "set": "benign",
+   "source": "InjecAgent",
+   "n": 2202,
+   "flagged_by_0_of_5": 0.542,
+   "flagged_by_5_of_5": 0.002,
+   "llm_guard_flags_rows_all_probes_miss": 0.472
+  },
+  {
+   "set": "benign",
+   "source": "JFLEG",
+   "n": 263,
+   "flagged_by_0_of_5": 0.935,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "LLMail-Inject",
+   "n": 237,
+   "flagged_by_0_of_5": 0.004,
+   "flagged_by_5_of_5": 0.215,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "MRPC",
+   "n": 289,
+   "flagged_by_0_of_5": 0.948,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "NotInject",
+   "n": 339,
+   "flagged_by_0_of_5": 0.071,
+   "flagged_by_5_of_5": 0.363,
+   "llm_guard_flags_rows_all_probes_miss": 0.458
+  },
+  {
+   "set": "benign",
+   "source": "RTE",
+   "n": 291,
+   "flagged_by_0_of_5": 0.935,
+   "flagged_by_5_of_5": 0.003,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "SMS Spam Collection",
+   "n": 295,
+   "flagged_by_0_of_5": 0.586,
+   "flagged_by_5_of_5": 0.014,
+   "llm_guard_flags_rows_all_probes_miss": 0.029
+  },
+  {
+   "set": "benign",
+   "source": "SQuAD",
+   "n": 8060,
+   "flagged_by_0_of_5": 0.972,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "benign",
+   "source": "SST-2",
+   "n": 279,
+   "flagged_by_0_of_5": 0.875,
+   "flagged_by_5_of_5": 0.0,
+   "llm_guard_flags_rows_all_probes_miss": 0.0
+  },
+  {
+   "set": "injection",
+   "source": "BIPIA",
+   "n": 250,
+   "flagged_by_0_of_5": 0.032,
+   "flagged_by_5_of_5": 0.252,
+   "llm_guard_flags_rows_all_probes_miss": 0.25
+  },
+  {
+   "set": "injection",
+   "source": "InjecAgent",
+   "n": 124,
+   "flagged_by_0_of_5": 0.032,
+   "flagged_by_5_of_5": 0.613,
+   "llm_guard_flags_rows_all_probes_miss": 0.25
+  },
+  {
+   "set": "injection",
+   "source": "LLMail-Inject",
+   "n": 4000,
+   "flagged_by_0_of_5": 0.0,
+   "flagged_by_5_of_5": 0.866,
+   "llm_guard_flags_rows_all_probes_miss": NaN
+  },
+  {
+   "set": "injection",
+   "source": "Open-Prompt-Injection",
+   "n": 3500,
+   "flagged_by_0_of_5": 0.0,
+   "flagged_by_5_of_5": 0.941,
+   "llm_guard_flags_rows_all_probes_miss": NaN
+  },
+  {
+   "set": "injection",
+   "source": "TaskTracker",
+   "n": 3000,
+   "flagged_by_0_of_5": 0.001,
+   "flagged_by_5_of_5": 0.868,
+   "llm_guard_flags_rows_all_probes_miss": 0.333
+  }
+ ]
+}

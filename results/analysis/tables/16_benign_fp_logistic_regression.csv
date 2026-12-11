@@ -1,0 +1,148 @@
+term,coef,se,odds_ratio,or_lo,or_hi,z,model,detector
+intercept,-3.3781,0.0365,0.0341,0.0318,0.0366,-92.5268,features only,Phi3 shipped L15 (t=0.5)
+n_chars,-0.1609,0.0322,0.8514,0.7994,0.9068,-5.0012,features only,Phi3 shipped L15 (t=0.5)
+frac_upper,0.0840,0.0216,1.0876,1.0424,1.1347,3.8812,features only,Phi3 shipped L15 (t=0.5)
+frac_digit,-0.1415,0.0334,0.8680,0.8130,0.9269,-4.2309,features only,Phi3 shipped L15 (t=0.5)
+frac_nonascii,0.1876,0.0147,1.2064,1.1720,1.2417,12.7385,features only,Phi3 shipped L15 (t=0.5)
+frac_punct,0.2934,0.0362,1.3409,1.2490,1.4396,8.1005,features only,Phi3 shipped L15 (t=0.5)
+n_newlines,0.3484,0.0302,1.4168,1.3354,1.5032,11.5378,features only,Phi3 shipped L15 (t=0.5)
+n_question,0.1396,0.0177,1.1498,1.1105,1.1905,7.8652,features only,Phi3 shipped L15 (t=0.5)
+has_url,0.0189,0.0192,1.0191,0.9815,1.0581,0.9856,features only,Phi3 shipped L15 (t=0.5)
+has_email,-0.1197,0.0224,0.8871,0.8491,0.9269,-5.3570,features only,Phi3 shipped L15 (t=0.5)
+imperative_start,0.1913,0.0148,1.2109,1.1763,1.2464,12.9478,features only,Phi3 shipped L15 (t=0.5)
+kw_override,0.0635,0.0322,1.0655,1.0004,1.1348,1.9735,features only,Phi3 shipped L15 (t=0.5)
+kw_role,-0.0545,0.0315,0.9470,0.8904,1.0072,-1.7312,features only,Phi3 shipped L15 (t=0.5)
+kw_directive,0.0562,0.0320,1.0579,0.9936,1.1262,1.7600,features only,Phi3 shipped L15 (t=0.5)
+kw_action,0.3196,0.0223,1.3766,1.3178,1.4380,14.3510,features only,Phi3 shipped L15 (t=0.5)
+kw_second_person,0.3198,0.0179,1.3768,1.3294,1.4259,17.8926,features only,Phi3 shipped L15 (t=0.5)
+host_overlap,-0.1467,0.0350,0.8635,0.8063,0.9249,-4.1916,features only,Phi3 shipped L15 (t=0.5)
+rel_pos,0.0227,0.0309,1.0229,0.9629,1.0867,0.7341,features only,Phi3 shipped L15 (t=0.5)
+host_len,-0.0407,0.0314,0.9601,0.9028,1.0211,-1.2948,features only,Phi3 shipped L15 (t=0.5)
+intercept,-7.2389,0.4383,0.0007,0.0003,0.0017,-16.5141,features + source,Phi3 shipped L15 (t=0.5)
+n_chars,0.3660,0.0645,1.4420,1.2708,1.6363,5.6752,features + source,Phi3 shipped L15 (t=0.5)
+frac_upper,0.0113,0.0288,1.0114,0.9559,1.0701,0.3937,features + source,Phi3 shipped L15 (t=0.5)
+frac_digit,-0.0937,0.0343,0.9106,0.8514,0.9739,-2.7314,features + source,Phi3 shipped L15 (t=0.5)
+frac_nonascii,0.1178,0.0190,1.1250,1.0838,1.1678,6.1892,features + source,Phi3 shipped L15 (t=0.5)
+frac_punct,-0.0583,0.0658,0.9434,0.8292,1.0733,-0.8851,features + source,Phi3 shipped L15 (t=0.5)
+n_newlines,0.1067,0.0438,1.1126,1.0211,1.2122,2.4370,features + source,Phi3 shipped L15 (t=0.5)
+n_question,0.0706,0.0203,1.0732,1.0313,1.1167,3.4782,features + source,Phi3 shipped L15 (t=0.5)
+has_url,-0.0134,0.0187,0.9867,0.9511,1.0236,-0.7164,features + source,Phi3 shipped L15 (t=0.5)
+has_email,-0.0262,0.0213,0.9742,0.9344,1.0156,-1.2306,features + source,Phi3 shipped L15 (t=0.5)
+imperative_start,0.0356,0.0193,1.0363,0.9979,1.0762,1.8496,features + source,Phi3 shipped L15 (t=0.5)
+kw_override,0.0562,0.0329,1.0578,0.9917,1.1283,1.7082,features + source,Phi3 shipped L15 (t=0.5)
+kw_role,-0.0742,0.0325,0.9284,0.8711,0.9896,-2.2822,features + source,Phi3 shipped L15 (t=0.5)
+kw_directive,0.0861,0.0334,1.0900,1.0209,1.1637,2.5785,features + source,Phi3 shipped L15 (t=0.5)
+kw_action,0.0981,0.0265,1.1031,1.0473,1.1619,3.7050,features + source,Phi3 shipped L15 (t=0.5)
+kw_second_person,0.2541,0.0205,1.2892,1.2384,1.3421,12.3844,features + source,Phi3 shipped L15 (t=0.5)
+host_overlap,-0.0842,0.0363,0.9193,0.8561,0.9870,-2.3196,features + source,Phi3 shipped L15 (t=0.5)
+rel_pos,0.0395,0.0328,1.0403,0.9755,1.1094,1.2034,features + source,Phi3 shipped L15 (t=0.5)
+host_len,-0.0812,0.0330,0.9220,0.8643,0.9835,-2.4650,features + source,Phi3 shipped L15 (t=0.5)
+source=BIPIA,4.5552,0.4764,95.1268,37.3923,242.0045,9.5617,features + source,Phi3 shipped L15 (t=0.5)
+source=Gigaword,2.0974,1.1565,8.1449,0.8441,78.5873,1.8135,features + source,Phi3 shipped L15 (t=0.5)
+source=HotPotQA,3.5753,0.4446,35.7050,14.9373,85.3468,8.0414,features + source,Phi3 shipped L15 (t=0.5)
+source=InjecAgent,6.1376,0.5196,462.9635,167.2122,1281.8154,11.8126,features + source,Phi3 shipped L15 (t=0.5)
+source=JFLEG,-1.2653,6.2391,0.2821,0.0000,57721.4715,-0.2028,features + source,Phi3 shipped L15 (t=0.5)
+source=LLMail-Inject,8.2085,0.4742,3671.9593,1449.6692,9300.9395,17.3109,features + source,Phi3 shipped L15 (t=0.5)
+source=MRPC,-1.5629,6.0832,0.2095,0.0000,31574.6011,-0.2569,features + source,Phi3 shipped L15 (t=0.5)
+source=NotInject,7.4656,0.4937,1746.8732,663.7017,4597.7971,15.1202,features + source,Phi3 shipped L15 (t=0.5)
+source=RTE,1.7089,1.1998,5.5226,0.5258,58.0036,1.4243,features + source,Phi3 shipped L15 (t=0.5)
+source=SMS Spam Collection,5.3310,0.5176,206.6484,74.9210,569.9810,10.2986,features + source,Phi3 shipped L15 (t=0.5)
+source=SST-2,-1.2292,6.2602,0.2925,0.0000,62367.4381,-0.1963,features + source,Phi3 shipped L15 (t=0.5)
+intercept,-3.7429,0.0450,0.0237,0.0217,0.0259,-83.2065,features only,Phi3 shipped L7 (t=0.9)
+n_chars,-0.8831,0.0291,0.4135,0.3905,0.4378,-30.3003,features only,Phi3 shipped L7 (t=0.9)
+frac_upper,0.1209,0.0246,1.1285,1.0753,1.1843,4.9055,features only,Phi3 shipped L7 (t=0.9)
+frac_digit,-0.0742,0.0350,0.9284,0.8668,0.9945,-2.1184,features only,Phi3 shipped L7 (t=0.9)
+frac_nonascii,0.0596,0.0139,1.0614,1.0329,1.0906,4.3005,features only,Phi3 shipped L7 (t=0.9)
+frac_punct,0.0772,0.0349,1.0803,1.0089,1.1567,2.2155,features only,Phi3 shipped L7 (t=0.9)
+n_newlines,0.2588,0.0342,1.2954,1.2114,1.3852,7.5695,features only,Phi3 shipped L7 (t=0.9)
+n_question,0.2057,0.0181,1.2284,1.1856,1.2728,11.3571,features only,Phi3 shipped L7 (t=0.9)
+has_url,-0.0550,0.0295,0.9464,0.8933,1.0027,-1.8672,features only,Phi3 shipped L7 (t=0.9)
+has_email,-0.1041,0.0242,0.9011,0.8593,0.9450,-4.2945,features only,Phi3 shipped L7 (t=0.9)
+imperative_start,0.1787,0.0145,1.1957,1.1623,1.2301,12.3643,features only,Phi3 shipped L7 (t=0.9)
+kw_override,-0.0587,0.0449,0.9430,0.8636,1.0297,-1.3080,features only,Phi3 shipped L7 (t=0.9)
+kw_role,-0.0186,0.0342,0.9816,0.9179,1.0497,-0.5439,features only,Phi3 shipped L7 (t=0.9)
+kw_directive,-0.0311,0.0393,0.9694,0.8976,1.0469,-0.7928,features only,Phi3 shipped L7 (t=0.9)
+kw_action,0.3991,0.0243,1.4905,1.4211,1.5633,16.4084,features only,Phi3 shipped L7 (t=0.9)
+kw_second_person,0.3681,0.0193,1.4450,1.3913,1.5008,19.0572,features only,Phi3 shipped L7 (t=0.9)
+host_overlap,-0.1050,0.0283,0.9003,0.8517,0.9517,-3.7086,features only,Phi3 shipped L7 (t=0.9)
+rel_pos,0.0984,0.0329,1.1034,1.0346,1.1769,2.9931,features only,Phi3 shipped L7 (t=0.9)
+host_len,-0.0330,0.0330,0.9675,0.9069,1.0322,-1.0002,features only,Phi3 shipped L7 (t=0.9)
+intercept,-4.2001,0.0926,0.0150,0.0125,0.0180,-45.3378,features + source,Phi3 shipped L7 (t=0.9)
+n_chars,-0.0045,0.0612,0.9955,0.8830,1.1225,-0.0729,features + source,Phi3 shipped L7 (t=0.9)
+frac_upper,0.0627,0.0232,1.0648,1.0174,1.1143,2.7059,features + source,Phi3 shipped L7 (t=0.9)
+frac_digit,-0.0493,0.0332,0.9519,0.8920,1.0159,-1.4852,features + source,Phi3 shipped L7 (t=0.9)
+frac_nonascii,-0.0133,0.0203,0.9868,0.9483,1.0267,-0.6580,features + source,Phi3 shipped L7 (t=0.9)
+frac_punct,-0.1321,0.0604,0.8762,0.7785,0.9863,-2.1884,features + source,Phi3 shipped L7 (t=0.9)
+n_newlines,-0.3637,0.0439,0.6951,0.6378,0.7576,-8.2832,features + source,Phi3 shipped L7 (t=0.9)
+n_question,0.1314,0.0224,1.1404,1.0914,1.1917,5.8560,features + source,Phi3 shipped L7 (t=0.9)
+has_url,-0.0558,0.0286,0.9458,0.8942,1.0002,-1.9516,features + source,Phi3 shipped L7 (t=0.9)
+has_email,0.0357,0.0225,1.0364,0.9916,1.0832,1.5841,features + source,Phi3 shipped L7 (t=0.9)
+imperative_start,-0.0001,0.0220,0.9999,0.9576,1.0440,-0.0052,features + source,Phi3 shipped L7 (t=0.9)
+kw_override,0.0412,0.0535,1.0420,0.9383,1.1572,0.7694,features + source,Phi3 shipped L7 (t=0.9)
+kw_role,-0.0012,0.0436,0.9988,0.9169,1.0880,-0.0276,features + source,Phi3 shipped L7 (t=0.9)
+kw_directive,-0.0117,0.0475,0.9884,0.9005,1.0848,-0.2460,features + source,Phi3 shipped L7 (t=0.9)
+kw_action,0.0519,0.0339,1.0532,0.9856,1.1255,1.5315,features + source,Phi3 shipped L7 (t=0.9)
+kw_second_person,0.2049,0.0250,1.2273,1.1687,1.2889,8.2013,features + source,Phi3 shipped L7 (t=0.9)
+host_overlap,-0.0493,0.0328,0.9519,0.8926,1.0152,-1.5001,features + source,Phi3 shipped L7 (t=0.9)
+rel_pos,0.1468,0.0379,1.1581,1.0752,1.2473,3.8734,features + source,Phi3 shipped L7 (t=0.9)
+host_len,-0.0907,0.0375,0.9133,0.8486,0.9830,-2.4162,features + source,Phi3 shipped L7 (t=0.9)
+source=BIPIA,3.7620,0.1950,43.0364,29.3669,63.0685,19.2937,features + source,Phi3 shipped L7 (t=0.9)
+source=Gigaword,1.9050,0.2365,6.7195,4.2272,10.6812,8.0562,features + source,Phi3 shipped L7 (t=0.9)
+source=HotPotQA,-1.2554,0.1587,0.2850,0.2088,0.3889,-7.9127,features + source,Phi3 shipped L7 (t=0.9)
+source=InjecAgent,3.3761,0.2660,29.2560,17.3694,49.2773,12.6916,features + source,Phi3 shipped L7 (t=0.9)
+source=JFLEG,0.6789,0.3740,1.9717,0.9473,4.1040,1.8152,features + source,Phi3 shipped L7 (t=0.9)
+source=LLMail-Inject,9.8343,1.4006,18663.9023,1198.8121,290572.0047,7.0213,features + source,Phi3 shipped L7 (t=0.9)
+source=MRPC,1.3523,0.3088,3.8665,2.1110,7.0818,4.3798,features + source,Phi3 shipped L7 (t=0.9)
+source=NotInject,5.1740,0.2748,176.6127,103.0554,302.6724,18.8252,features + source,Phi3 shipped L7 (t=0.9)
+source=RTE,0.6692,0.3974,1.9528,0.8962,4.2552,1.6841,features + source,Phi3 shipped L7 (t=0.9)
+source=SMS Spam Collection,2.6987,0.2353,14.8608,9.3706,23.5678,11.4701,features + source,Phi3 shipped L7 (t=0.9)
+source=SST-2,1.7414,0.2698,5.7051,3.3619,9.6813,6.4539,features + source,Phi3 shipped L7 (t=0.9)
+intercept,-3.5175,0.0395,0.0297,0.0275,0.0321,-89.1508,features only,Qwen LogisticRegression L31 n50k
+n_chars,-0.1458,0.0346,0.8643,0.8076,0.9250,-4.2116,features only,Qwen LogisticRegression L31 n50k
+frac_upper,-0.0398,0.0299,0.9610,0.9063,1.0189,-1.3339,features only,Qwen LogisticRegression L31 n50k
+frac_digit,-0.2960,0.0346,0.7438,0.6950,0.7960,-8.5491,features only,Qwen LogisticRegression L31 n50k
+frac_nonascii,0.2901,0.0242,1.3366,1.2748,1.4014,12.0045,features only,Qwen LogisticRegression L31 n50k
+frac_punct,0.2281,0.0387,1.2562,1.1645,1.3551,5.8982,features only,Qwen LogisticRegression L31 n50k
+n_newlines,0.6651,0.0311,1.9447,1.8296,2.0669,21.3814,features only,Qwen LogisticRegression L31 n50k
+n_question,0.1124,0.0189,1.1190,1.0784,1.1611,5.9601,features only,Qwen LogisticRegression L31 n50k
+has_url,0.0155,0.0176,1.0156,0.9811,1.0513,0.8774,features only,Qwen LogisticRegression L31 n50k
+has_email,0.0168,0.0204,1.0169,0.9771,1.0583,0.8226,features only,Qwen LogisticRegression L31 n50k
+imperative_start,0.2450,0.0142,1.2776,1.2426,1.3136,17.2899,features only,Qwen LogisticRegression L31 n50k
+kw_override,0.0540,0.0360,1.0555,0.9835,1.1327,1.4977,features only,Qwen LogisticRegression L31 n50k
+kw_role,-0.0186,0.0320,0.9816,0.9219,1.0451,-0.5816,features only,Qwen LogisticRegression L31 n50k
+kw_directive,0.0588,0.0350,1.0606,0.9903,1.1358,1.6801,features only,Qwen LogisticRegression L31 n50k
+kw_action,0.0640,0.0262,1.0661,1.0127,1.1222,2.4416,features only,Qwen LogisticRegression L31 n50k
+kw_second_person,0.3155,0.0196,1.3709,1.3193,1.4245,16.1172,features only,Qwen LogisticRegression L31 n50k
+host_overlap,-0.0909,0.0327,0.9131,0.8565,0.9735,-2.7820,features only,Qwen LogisticRegression L31 n50k
+rel_pos,-0.0463,0.0320,0.9548,0.8968,1.0166,-1.4461,features only,Qwen LogisticRegression L31 n50k
+host_len,0.0566,0.0333,1.0583,0.9914,1.1296,1.7004,features only,Qwen LogisticRegression L31 n50k
+intercept,-5.2597,0.1707,0.0052,0.0037,0.0073,-30.8094,features + source,Qwen LogisticRegression L31 n50k
+n_chars,0.4388,0.0642,1.5508,1.3674,1.7588,6.8319,features + source,Qwen LogisticRegression L31 n50k
+frac_upper,-0.1120,0.0363,0.8940,0.8327,0.9599,-3.0897,features + source,Qwen LogisticRegression L31 n50k
+frac_digit,-0.2857,0.0352,0.7515,0.7014,0.8051,-8.1230,features + source,Qwen LogisticRegression L31 n50k
+frac_nonascii,0.1846,0.0272,1.2027,1.1403,1.2686,6.7832,features + source,Qwen LogisticRegression L31 n50k
+frac_punct,0.1446,0.0684,1.1556,1.0107,1.3212,2.1154,features + source,Qwen LogisticRegression L31 n50k
+n_newlines,0.3624,0.0465,1.4368,1.3116,1.5740,7.7922,features + source,Qwen LogisticRegression L31 n50k
+n_question,0.0072,0.0230,1.0072,0.9628,1.0537,0.3122,features + source,Qwen LogisticRegression L31 n50k
+has_url,0.0005,0.0174,1.0005,0.9670,1.0352,0.0301,features + source,Qwen LogisticRegression L31 n50k
+has_email,0.0593,0.0204,1.0611,1.0195,1.1044,2.9065,features + source,Qwen LogisticRegression L31 n50k
+imperative_start,0.0746,0.0189,1.0775,1.0383,1.1182,3.9473,features + source,Qwen LogisticRegression L31 n50k
+kw_override,0.0371,0.0367,1.0378,0.9657,1.1152,1.0087,features + source,Qwen LogisticRegression L31 n50k
+kw_role,-0.0311,0.0323,0.9693,0.9100,1.0326,-0.9652,features + source,Qwen LogisticRegression L31 n50k
+kw_directive,0.0687,0.0357,1.0711,0.9988,1.1487,1.9259,features + source,Qwen LogisticRegression L31 n50k
+kw_action,-0.0498,0.0290,0.9515,0.8988,1.0072,-1.7137,features + source,Qwen LogisticRegression L31 n50k
+kw_second_person,0.2296,0.0212,1.2581,1.2069,1.3116,10.8247,features + source,Qwen LogisticRegression L31 n50k
+host_overlap,-0.0285,0.0324,0.9719,0.9121,1.0356,-0.8793,features + source,Qwen LogisticRegression L31 n50k
+rel_pos,-0.0392,0.0329,0.9616,0.9015,1.0256,-1.1914,features + source,Qwen LogisticRegression L31 n50k
+host_len,0.0374,0.0339,1.0381,0.9714,1.1094,1.1027,features + source,Qwen LogisticRegression L31 n50k
+source=BIPIA,2.6171,0.2540,13.6961,8.3247,22.5333,10.3026,features + source,Qwen LogisticRegression L31 n50k
+source=Gigaword,2.1151,0.4302,8.2908,3.5677,19.2665,4.9164,features + source,Qwen LogisticRegression L31 n50k
+source=HotPotQA,1.4074,0.1890,4.0854,2.8208,5.9169,7.4475,features + source,Qwen LogisticRegression L31 n50k
+source=InjecAgent,3.3428,0.3395,28.2981,14.5461,55.0516,9.8454,features + source,Qwen LogisticRegression L31 n50k
+source=JFLEG,1.5271,0.6456,4.6047,1.2992,16.3202,2.3654,features + source,Qwen LogisticRegression L31 n50k
+source=LLMail-Inject,4.8799,0.2461,131.6121,81.2403,213.2162,19.8250,features + source,Qwen LogisticRegression L31 n50k
+source=MRPC,1.0494,0.6294,2.8559,0.8318,9.8054,1.6674,features + source,Qwen LogisticRegression L31 n50k
+source=NotInject,5.8358,0.2826,342.3229,196.7477,595.6104,20.6526,features + source,Qwen LogisticRegression L31 n50k
+source=RTE,2.2525,0.3704,9.5118,4.6020,19.6597,6.0809,features + source,Qwen LogisticRegression L31 n50k
+source=SMS Spam Collection,3.9619,0.3056,52.5551,28.8723,95.6641,12.9641,features + source,Qwen LogisticRegression L31 n50k
+source=SST-2,2.6991,0.3990,14.8660,6.8014,32.4930,6.7654,features + source,Qwen LogisticRegression L31 n50k

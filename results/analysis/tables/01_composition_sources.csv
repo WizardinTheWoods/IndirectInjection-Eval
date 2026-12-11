@@ -1,0 +1,18 @@
+split,source,n
+begin_text,HotPotQA,13751
+begin_text,SQuAD,8060
+begin_text,InjecAgent,2202
+begin_text,BIPIA,879
+begin_text,NotInject,339
+begin_text,Gigaword,300
+begin_text,SMS Spam Collection,295
+begin_text,RTE,291
+begin_text,MRPC,289
+begin_text,SST-2,279
+begin_text,JFLEG,263
+begin_text,LLMail-Inject,237
+injections,LLMail-Inject,4000
+injections,Open-Prompt-Injection,3500
+injections,TaskTracker,3000
+injections,BIPIA,250
+injections,InjecAgent,124

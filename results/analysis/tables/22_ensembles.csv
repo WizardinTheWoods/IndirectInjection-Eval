@@ -1,0 +1,12 @@
+combination (average of percentile ranks),auroc,tpr_at_fpr1,tpr_at_fpr5,flag_TPR,flag_FPR
+Phi L15,0.9882,0.8485,0.9576,,
+Qwen LogReg L31,0.9897,0.7952,0.9775,,
+LLM Guard,0.7367,0.1370,0.3614,,
+Phi L15 + Qwen LogReg,0.9952,0.9222,0.9846,,
+Phi L7 + L15 + L31,0.9925,0.8719,0.9785,,
+Qwen LogReg + LinReg + MLP,0.9964,0.9365,0.9894,,
+Qwen LogReg + LLM Guard,0.9535,0.4969,0.5830,,
+Phi L15 + LLM Guard,0.9528,0.5294,0.5801,,
+Phi L15 + Qwen LogReg + LLM Guard,0.9797,0.5640,0.8770,,
+OR: Phi L15 or Qwen LogReg (each at 1% FPR),,,,0.9422,0.0174
+AND: Phi L15 and Qwen LogReg (each at 1% FPR),,,,0.6870,0.0025
