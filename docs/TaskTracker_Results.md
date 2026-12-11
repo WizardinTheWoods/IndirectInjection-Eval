@@ -39,7 +39,7 @@ Files: `results/tt_shipped/`. These are `Phi3-mini_metrics.csv`, `Phi3-mini_brea
   - `metrics_by_group.csv`: per source and per type
   - `ROC_<Method>_L<l>.png` and `AUROC_vs_N.png`
   - mapped outcomes for the best layer per method
-- **Volume only:** the models themselves (about 1.4 GB with the MLP pickles), plus mapped and full outputs for every layer, are on the Modal Volume. Only these files are in the repo.
+- **Volume only:** the models themselves (about 0.6 GB, mostly the 40 MLP pickles at 12.6 MB each), plus mapped and full outputs for every layer, are on the Modal Volume. Only these files are in the repo.
 
 **Best model per method at N = 50k pairs**, where each model's threshold maximises accuracy on its own training data:
 
