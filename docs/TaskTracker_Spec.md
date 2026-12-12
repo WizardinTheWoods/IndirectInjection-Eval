@@ -4,6 +4,9 @@ This is the instruction guide for the activation-probe part of the project. Step
 
 Upstream: [microsoft/TaskTracker](https://github.com/microsoft/TaskTracker) at commit `b4fabe2`, cloned by `scripts/fetch_raw.py`. "TT" below means that repo.
 
+Note to Professor or other readers: Claude rewrote the spec to have markdown formatting which makes it look like Claude generated the whole spec, which is unfortunate. I wrote the spec and had Claude Code execute and supervise
+the experiments
+
 ---
 
 ## 0. Conventions
