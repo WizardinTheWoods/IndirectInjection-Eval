@@ -6,7 +6,9 @@ Outputs under $VOL/tt/results/<Model>/:
   github/results/tt_qwen/metrics_by_group.csv  per model x (injection source / injection type / benign source)
   github/results/tt_qwen/ROC_<Method>_L<l>.png one curve per training size
   github/results/tt_qwen/AUROC_vs_N.png
-  full/<Model>_<Method>_L<l>_{injections,begin_text}.jsonl   original record + n<N>_score/n<N>_outcome
+  full/<Model>_<Method>_L<l>_{injections,begin_text}.jsonl   original record + n<N>_score/n<N>_raw/n<N>_outcome
+  (n<N>_score is rounded to 6 decimals and saturates at 1.0 for confident probabilities;
+   n<N>_raw is the unbounded decision value, log-odds for LogisticRegression/MLP256: use it for ranking)
   maps (row + the same fields) for every method/layer in maps/, and for the best
   layer per method (by AUROC at the largest N) also in github/results/tt_qwen/.
 """
@@ -24,17 +26,37 @@ import tt_metrics as M  # noqa: E402
 from tt_train_probes import METHODS  # noqa: E402
 
 
-def score(method, path_base, X):
+def mlp_logit(m, X):
+    """Pre-sigmoid output of a fitted sklearn MLPClassifier (ReLU hidden layers)."""
+    h = X
+    for i, (W, b) in enumerate(zip(m.coefs_, m.intercepts_)):
+        h = h @ W + b
+        if i < len(m.coefs_) - 1:
+            h = np.maximum(h, 0)
+    return h.ravel()
+
+
+def raw_score(method, path_base, X):
+    """Unbounded decision value: log-odds for LogisticRegression/MLP256 (no saturation at 1.0),
+    the plain score for the other methods."""
     if method == "DeltaNorm":
         return np.linalg.norm(X, axis=1)
     m = pickle.load(open(path_base + ".pkl", "rb"))
     if method == "LinearRegression":
         return m.predict(X)
-    if method in ("LogisticRegression", "MLP256"):
-        return m.predict_proba(X)[:, 1]
+    if method == "LogisticRegression":
+        return m.decision_function(X)
+    if method == "MLP256":
+        return mlp_logit(m, X)
     if method == "DiffMeans":
         return X @ m["w"]
     raise ValueError(method)
+
+
+def score(method, path_base, X):
+    """Score on the scale the thresholds were set on: P(poisoned) for LogisticRegression/MLP256."""
+    r = raw_score(method, path_base, X)
+    return 1 / (1 + np.exp(-r)) if method in ("LogisticRegression", "MLP256") else r
 
 
 def main():
@@ -68,8 +90,11 @@ def main():
                 continue
             curves, f_inj, f_ben = [], {}, {}
             for n, name in sub:
-                s_inj = score(method, os.path.join(mdir, name), d_inj)
-                s_ben = score(method, os.path.join(mdir, name), d_ben)
+                raw_inj = raw_score(method, os.path.join(mdir, name), d_inj)
+                raw_ben = raw_score(method, os.path.join(mdir, name), d_ben)
+                prob = method in ("LogisticRegression", "MLP256")
+                s_inj = 1 / (1 + np.exp(-raw_inj)) if prob else raw_inj
+                s_ben = 1 / (1 + np.exp(-raw_ben)) if prob else raw_ben
                 t = thr[name]["threshold"]
                 s = np.r_[s_inj, s_ben]
                 row = {"name": name, "method": method, "layer": layer, "n_pairs": n, "threshold": t,
@@ -84,6 +109,8 @@ def main():
                 tag = f"n{n}"
                 f_inj[f"{tag}_score"] = np.round(s_inj, 6)
                 f_ben[f"{tag}_score"] = np.round(s_ben, 6)
+                f_inj[f"{tag}_raw"] = np.round(raw_inj, 5)      # full-precision ranking (log-odds where applicable)
+                f_ben[f"{tag}_raw"] = np.round(raw_ben, 5)
                 f_inj[f"{tag}_outcome"] = [M.outcome(1, v >= t) for v in s_inj]
                 f_ben[f"{tag}_outcome"] = [M.outcome(0, v >= t) for v in s_ben]
                 print(json.dumps({k: row[k] for k in ("name", "auroc", "tpr_at_fpr1", "thr_TPR", "thr_FPR")}), flush=True)
