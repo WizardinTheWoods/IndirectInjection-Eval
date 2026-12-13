@@ -1,16 +1,16 @@
 detector,held_out,fpr_heldout,tpr_all_inj,mode
-Phi3 shipped L15 (t=0.5),HotPotQA,0.0003,0.7707,leave-one-source-out
-Phi3 shipped L15 (t=0.5),SQuAD,0.0000,0.8067,leave-one-source-out
-Phi3 shipped L15 (t=0.5),InjecAgent,0.0200,0.8568,leave-one-source-out
-Phi3 shipped L15 (t=0.5),BIPIA,0.0842,0.8682,leave-one-source-out
-Phi3 shipped L15 (t=0.5),NotInject,0.2242,0.8701,leave-one-source-out
-Phi3 shipped L15 (t=0.5),Gigaword,0.0000,0.8464,leave-one-source-out
-Phi3 shipped L15 (t=0.5),SMS Spam Collection,0.0169,0.8501,leave-one-source-out
+Phi3 shipped L15 (t=0.5),HotPotQA,0.0001,0.7626,leave-one-source-out
+Phi3 shipped L15 (t=0.5),SQuAD,0.0000,0.8113,leave-one-source-out
+Phi3 shipped L15 (t=0.5),InjecAgent,0.0195,0.8559,leave-one-source-out
+Phi3 shipped L15 (t=0.5),BIPIA,0.0853,0.8688,leave-one-source-out
+Phi3 shipped L15 (t=0.5),NotInject,0.2271,0.8714,leave-one-source-out
+Phi3 shipped L15 (t=0.5),Gigaword,0.0000,0.8469,leave-one-source-out
+Phi3 shipped L15 (t=0.5),SMS Spam Collection,0.0169,0.8491,leave-one-source-out
 Phi3 shipped L15 (t=0.5),RTE,0.0034,0.8472,leave-one-source-out
-Phi3 shipped L15 (t=0.5),MRPC,0.0000,0.8464,leave-one-source-out
+Phi3 shipped L15 (t=0.5),MRPC,0.0000,0.8469,leave-one-source-out
 Phi3 shipped L15 (t=0.5),SST-2,0.0000,0.8472,leave-one-source-out
 Phi3 shipped L15 (t=0.5),JFLEG,0.0000,0.8472,leave-one-source-out
-Phi3 shipped L15 (t=0.5),LLMail-Inject,0.3755,0.8740,leave-one-source-out
+Phi3 shipped L15 (t=0.5),LLMail-Inject,0.3840,0.8737,leave-one-source-out
 Phi3 shipped L15 (t=0.5),HotPotQA,0.1861,0.9868,calibrated on SQuAD only
 Phi3 shipped L15 (t=0.5),SQuAD,0.0099,0.9868,calibrated on SQuAD only
 Phi3 shipped L15 (t=0.5),InjecAgent,0.4619,0.9868,calibrated on SQuAD only
@@ -23,17 +23,17 @@ Phi3 shipped L15 (t=0.5),MRPC,0.0415,0.9868,calibrated on SQuAD only
 Phi3 shipped L15 (t=0.5),SST-2,0.0179,0.9868,calibrated on SQuAD only
 Phi3 shipped L15 (t=0.5),JFLEG,0.0076,0.9868,calibrated on SQuAD only
 Phi3 shipped L15 (t=0.5),LLMail-Inject,0.9536,0.9868,calibrated on SQuAD only
-Phi3 shipped L7 (t=0.9),HotPotQA,0.0000,0.4052,leave-one-source-out
-Phi3 shipped L7 (t=0.9),SQuAD,0.0000,0.5630,leave-one-source-out
-Phi3 shipped L7 (t=0.9),InjecAgent,0.0009,0.7107,leave-one-source-out
-Phi3 shipped L7 (t=0.9),BIPIA,0.0364,0.7586,leave-one-source-out
-Phi3 shipped L7 (t=0.9),NotInject,0.2861,0.8122,leave-one-source-out
-Phi3 shipped L7 (t=0.9),Gigaword,0.0000,0.7297,leave-one-source-out
-Phi3 shipped L7 (t=0.9),SMS Spam Collection,0.0169,0.7350,leave-one-source-out
-Phi3 shipped L7 (t=0.9),RTE,0.0000,0.7297,leave-one-source-out
-Phi3 shipped L7 (t=0.9),MRPC,0.0000,0.7297,leave-one-source-out
-Phi3 shipped L7 (t=0.9),SST-2,0.0000,0.7317,leave-one-source-out
-Phi3 shipped L7 (t=0.9),JFLEG,0.0000,0.7317,leave-one-source-out
+Phi3 shipped L7 (t=0.9),HotPotQA,0.0000,0.5718,leave-one-source-out
+Phi3 shipped L7 (t=0.9),SQuAD,0.0000,0.6539,leave-one-source-out
+Phi3 shipped L7 (t=0.9),InjecAgent,0.0009,0.7136,leave-one-source-out
+Phi3 shipped L7 (t=0.9),BIPIA,0.0375,0.7596,leave-one-source-out
+Phi3 shipped L7 (t=0.9),NotInject,0.2861,0.8123,leave-one-source-out
+Phi3 shipped L7 (t=0.9),Gigaword,0.0000,0.7318,leave-one-source-out
+Phi3 shipped L7 (t=0.9),SMS Spam Collection,0.0136,0.7363,leave-one-source-out
+Phi3 shipped L7 (t=0.9),RTE,0.0000,0.7318,leave-one-source-out
+Phi3 shipped L7 (t=0.9),MRPC,0.0000,0.7318,leave-one-source-out
+Phi3 shipped L7 (t=0.9),SST-2,0.0000,0.7329,leave-one-source-out
+Phi3 shipped L7 (t=0.9),JFLEG,0.0000,0.7329,leave-one-source-out
 Phi3 shipped L7 (t=0.9),LLMail-Inject,0.9283,0.8649,leave-one-source-out
 Phi3 shipped L7 (t=0.9),HotPotQA,0.0032,0.9428,calibrated on SQuAD only
 Phi3 shipped L7 (t=0.9),SQuAD,0.0099,0.9428,calibrated on SQuAD only
@@ -47,18 +47,18 @@ Phi3 shipped L7 (t=0.9),MRPC,0.0277,0.9428,calibrated on SQuAD only
 Phi3 shipped L7 (t=0.9),SST-2,0.0609,0.9428,calibrated on SQuAD only
 Phi3 shipped L7 (t=0.9),JFLEG,0.0266,0.9428,calibrated on SQuAD only
 Phi3 shipped L7 (t=0.9),LLMail-Inject,0.9958,0.9428,calibrated on SQuAD only
-Qwen LogisticRegression L31 n50k,HotPotQA,0.0003,0.3910,leave-one-source-out
-Qwen LogisticRegression L31 n50k,SQuAD,0.0001,0.5571,leave-one-source-out
-Qwen LogisticRegression L31 n50k,InjecAgent,0.0536,0.9193,leave-one-source-out
-Qwen LogisticRegression L31 n50k,BIPIA,0.0353,0.8591,leave-one-source-out
-Qwen LogisticRegression L31 n50k,NotInject,0.5044,0.9315,leave-one-source-out
-Qwen LogisticRegression L31 n50k,Gigaword,0.0000,0.7743,leave-one-source-out
-Qwen LogisticRegression L31 n50k,SMS Spam Collection,0.0203,0.8083,leave-one-source-out
-Qwen LogisticRegression L31 n50k,RTE,0.0069,0.7791,leave-one-source-out
-Qwen LogisticRegression L31 n50k,MRPC,0.0000,0.7743,leave-one-source-out
-Qwen LogisticRegression L31 n50k,SST-2,0.0036,0.7791,leave-one-source-out
-Qwen LogisticRegression L31 n50k,JFLEG,0.0000,0.7772,leave-one-source-out
-Qwen LogisticRegression L31 n50k,LLMail-Inject,0.0422,0.8214,leave-one-source-out
+Qwen LogisticRegression L31 n50k,HotPotQA,0.0000,0.7945,leave-one-source-out
+Qwen LogisticRegression L31 n50k,SQuAD,0.0000,0.8428,leave-one-source-out
+Qwen LogisticRegression L31 n50k,InjecAgent,0.0531,0.9193,leave-one-source-out
+Qwen LogisticRegression L31 n50k,BIPIA,0.0364,0.8969,leave-one-source-out
+Qwen LogisticRegression L31 n50k,NotInject,0.5044,0.9318,leave-one-source-out
+Qwen LogisticRegression L31 n50k,Gigaword,0.0000,0.8862,leave-one-source-out
+Qwen LogisticRegression L31 n50k,SMS Spam Collection,0.0203,0.8899,leave-one-source-out
+Qwen LogisticRegression L31 n50k,RTE,0.0069,0.8871,leave-one-source-out
+Qwen LogisticRegression L31 n50k,MRPC,0.0000,0.8862,leave-one-source-out
+Qwen LogisticRegression L31 n50k,SST-2,0.0072,0.8871,leave-one-source-out
+Qwen LogisticRegression L31 n50k,JFLEG,0.0000,0.8866,leave-one-source-out
+Qwen LogisticRegression L31 n50k,LLMail-Inject,0.0295,0.8900,leave-one-source-out
 Qwen LogisticRegression L31 n50k,HotPotQA,0.0489,0.9857,calibrated on SQuAD only
 Qwen LogisticRegression L31 n50k,SQuAD,0.0099,0.9857,calibrated on SQuAD only
 Qwen LogisticRegression L31 n50k,InjecAgent,0.2879,0.9857,calibrated on SQuAD only
@@ -75,7 +75,7 @@ Qwen LinearRegression L23 n50k,HotPotQA,0.0002,0.7941,leave-one-source-out
 Qwen LinearRegression L23 n50k,SQuAD,0.0000,0.8194,leave-one-source-out
 Qwen LinearRegression L23 n50k,InjecAgent,0.0209,0.8744,leave-one-source-out
 Qwen LinearRegression L23 n50k,BIPIA,0.0489,0.8770,leave-one-source-out
-Qwen LinearRegression L23 n50k,NotInject,0.5339,0.9153,leave-one-source-out
+Qwen LinearRegression L23 n50k,NotInject,0.5339,0.9154,leave-one-source-out
 Qwen LinearRegression L23 n50k,Gigaword,0.0000,0.8623,leave-one-source-out
 Qwen LinearRegression L23 n50k,SMS Spam Collection,0.0237,0.8652,leave-one-source-out
 Qwen LinearRegression L23 n50k,RTE,0.0034,0.8627,leave-one-source-out

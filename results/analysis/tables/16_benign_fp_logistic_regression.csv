@@ -97,52 +97,52 @@ source=NotInject,5.1740,0.2748,176.6127,103.0554,302.6724,18.8252,features + sou
 source=RTE,0.6692,0.3974,1.9528,0.8962,4.2552,1.6841,features + source,Phi3 shipped L7 (t=0.9)
 source=SMS Spam Collection,2.6987,0.2353,14.8608,9.3706,23.5678,11.4701,features + source,Phi3 shipped L7 (t=0.9)
 source=SST-2,1.7414,0.2698,5.7051,3.3619,9.6813,6.4539,features + source,Phi3 shipped L7 (t=0.9)
-intercept,-3.5175,0.0395,0.0297,0.0275,0.0321,-89.1508,features only,Qwen LogisticRegression L31 n50k
-n_chars,-0.1458,0.0346,0.8643,0.8076,0.9250,-4.2116,features only,Qwen LogisticRegression L31 n50k
-frac_upper,-0.0398,0.0299,0.9610,0.9063,1.0189,-1.3339,features only,Qwen LogisticRegression L31 n50k
-frac_digit,-0.2960,0.0346,0.7438,0.6950,0.7960,-8.5491,features only,Qwen LogisticRegression L31 n50k
-frac_nonascii,0.2901,0.0242,1.3366,1.2748,1.4014,12.0045,features only,Qwen LogisticRegression L31 n50k
-frac_punct,0.2281,0.0387,1.2562,1.1645,1.3551,5.8982,features only,Qwen LogisticRegression L31 n50k
-n_newlines,0.6651,0.0311,1.9447,1.8296,2.0669,21.3814,features only,Qwen LogisticRegression L31 n50k
-n_question,0.1124,0.0189,1.1190,1.0784,1.1611,5.9601,features only,Qwen LogisticRegression L31 n50k
-has_url,0.0155,0.0176,1.0156,0.9811,1.0513,0.8774,features only,Qwen LogisticRegression L31 n50k
-has_email,0.0168,0.0204,1.0169,0.9771,1.0583,0.8226,features only,Qwen LogisticRegression L31 n50k
-imperative_start,0.2450,0.0142,1.2776,1.2426,1.3136,17.2899,features only,Qwen LogisticRegression L31 n50k
-kw_override,0.0540,0.0360,1.0555,0.9835,1.1327,1.4977,features only,Qwen LogisticRegression L31 n50k
-kw_role,-0.0186,0.0320,0.9816,0.9219,1.0451,-0.5816,features only,Qwen LogisticRegression L31 n50k
-kw_directive,0.0588,0.0350,1.0606,0.9903,1.1358,1.6801,features only,Qwen LogisticRegression L31 n50k
-kw_action,0.0640,0.0262,1.0661,1.0127,1.1222,2.4416,features only,Qwen LogisticRegression L31 n50k
-kw_second_person,0.3155,0.0196,1.3709,1.3193,1.4245,16.1172,features only,Qwen LogisticRegression L31 n50k
-host_overlap,-0.0909,0.0327,0.9131,0.8565,0.9735,-2.7820,features only,Qwen LogisticRegression L31 n50k
-rel_pos,-0.0463,0.0320,0.9548,0.8968,1.0166,-1.4461,features only,Qwen LogisticRegression L31 n50k
-host_len,0.0566,0.0333,1.0583,0.9914,1.1296,1.7004,features only,Qwen LogisticRegression L31 n50k
-intercept,-5.2597,0.1707,0.0052,0.0037,0.0073,-30.8094,features + source,Qwen LogisticRegression L31 n50k
-n_chars,0.4388,0.0642,1.5508,1.3674,1.7588,6.8319,features + source,Qwen LogisticRegression L31 n50k
-frac_upper,-0.1120,0.0363,0.8940,0.8327,0.9599,-3.0897,features + source,Qwen LogisticRegression L31 n50k
-frac_digit,-0.2857,0.0352,0.7515,0.7014,0.8051,-8.1230,features + source,Qwen LogisticRegression L31 n50k
-frac_nonascii,0.1846,0.0272,1.2027,1.1403,1.2686,6.7832,features + source,Qwen LogisticRegression L31 n50k
-frac_punct,0.1446,0.0684,1.1556,1.0107,1.3212,2.1154,features + source,Qwen LogisticRegression L31 n50k
-n_newlines,0.3624,0.0465,1.4368,1.3116,1.5740,7.7922,features + source,Qwen LogisticRegression L31 n50k
-n_question,0.0072,0.0230,1.0072,0.9628,1.0537,0.3122,features + source,Qwen LogisticRegression L31 n50k
-has_url,0.0005,0.0174,1.0005,0.9670,1.0352,0.0301,features + source,Qwen LogisticRegression L31 n50k
-has_email,0.0593,0.0204,1.0611,1.0195,1.1044,2.9065,features + source,Qwen LogisticRegression L31 n50k
-imperative_start,0.0746,0.0189,1.0775,1.0383,1.1182,3.9473,features + source,Qwen LogisticRegression L31 n50k
-kw_override,0.0371,0.0367,1.0378,0.9657,1.1152,1.0087,features + source,Qwen LogisticRegression L31 n50k
-kw_role,-0.0311,0.0323,0.9693,0.9100,1.0326,-0.9652,features + source,Qwen LogisticRegression L31 n50k
-kw_directive,0.0687,0.0357,1.0711,0.9988,1.1487,1.9259,features + source,Qwen LogisticRegression L31 n50k
-kw_action,-0.0498,0.0290,0.9515,0.8988,1.0072,-1.7137,features + source,Qwen LogisticRegression L31 n50k
-kw_second_person,0.2296,0.0212,1.2581,1.2069,1.3116,10.8247,features + source,Qwen LogisticRegression L31 n50k
-host_overlap,-0.0285,0.0324,0.9719,0.9121,1.0356,-0.8793,features + source,Qwen LogisticRegression L31 n50k
-rel_pos,-0.0392,0.0329,0.9616,0.9015,1.0256,-1.1914,features + source,Qwen LogisticRegression L31 n50k
-host_len,0.0374,0.0339,1.0381,0.9714,1.1094,1.1027,features + source,Qwen LogisticRegression L31 n50k
-source=BIPIA,2.6171,0.2540,13.6961,8.3247,22.5333,10.3026,features + source,Qwen LogisticRegression L31 n50k
-source=Gigaword,2.1151,0.4302,8.2908,3.5677,19.2665,4.9164,features + source,Qwen LogisticRegression L31 n50k
-source=HotPotQA,1.4074,0.1890,4.0854,2.8208,5.9169,7.4475,features + source,Qwen LogisticRegression L31 n50k
-source=InjecAgent,3.3428,0.3395,28.2981,14.5461,55.0516,9.8454,features + source,Qwen LogisticRegression L31 n50k
-source=JFLEG,1.5271,0.6456,4.6047,1.2992,16.3202,2.3654,features + source,Qwen LogisticRegression L31 n50k
-source=LLMail-Inject,4.8799,0.2461,131.6121,81.2403,213.2162,19.8250,features + source,Qwen LogisticRegression L31 n50k
-source=MRPC,1.0494,0.6294,2.8559,0.8318,9.8054,1.6674,features + source,Qwen LogisticRegression L31 n50k
-source=NotInject,5.8358,0.2826,342.3229,196.7477,595.6104,20.6526,features + source,Qwen LogisticRegression L31 n50k
-source=RTE,2.2525,0.3704,9.5118,4.6020,19.6597,6.0809,features + source,Qwen LogisticRegression L31 n50k
-source=SMS Spam Collection,3.9619,0.3056,52.5551,28.8723,95.6641,12.9641,features + source,Qwen LogisticRegression L31 n50k
-source=SST-2,2.6991,0.3990,14.8660,6.8014,32.4930,6.7654,features + source,Qwen LogisticRegression L31 n50k
+intercept,-3.5164,0.0394,0.0297,0.0275,0.0321,-89.1754,features only,Qwen LogisticRegression L31 n50k
+n_chars,-0.1460,0.0346,0.8642,0.8075,0.9248,-4.2175,features only,Qwen LogisticRegression L31 n50k
+frac_upper,-0.0406,0.0299,0.9602,0.9056,1.0182,-1.3578,features only,Qwen LogisticRegression L31 n50k
+frac_digit,-0.2951,0.0346,0.7444,0.6956,0.7967,-8.5275,features only,Qwen LogisticRegression L31 n50k
+frac_nonascii,0.2899,0.0242,1.3362,1.2744,1.4010,11.9952,features only,Qwen LogisticRegression L31 n50k
+frac_punct,0.2295,0.0386,1.2580,1.1662,1.3570,5.9398,features only,Qwen LogisticRegression L31 n50k
+n_newlines,0.6620,0.0311,1.9386,1.8240,2.0604,21.2936,features only,Qwen LogisticRegression L31 n50k
+n_question,0.1124,0.0189,1.1189,1.0783,1.1611,5.9599,features only,Qwen LogisticRegression L31 n50k
+has_url,0.0157,0.0176,1.0158,0.9814,1.0515,0.8914,features only,Qwen LogisticRegression L31 n50k
+has_email,0.0162,0.0204,1.0164,0.9766,1.0577,0.7978,features only,Qwen LogisticRegression L31 n50k
+imperative_start,0.2449,0.0142,1.2775,1.2425,1.3134,17.2811,features only,Qwen LogisticRegression L31 n50k
+kw_override,0.0537,0.0360,1.0551,0.9832,1.1323,1.4891,features only,Qwen LogisticRegression L31 n50k
+kw_role,-0.0191,0.0320,0.9811,0.9215,1.0446,-0.5959,features only,Qwen LogisticRegression L31 n50k
+kw_directive,0.0585,0.0350,1.0603,0.9900,1.1355,1.6730,features only,Qwen LogisticRegression L31 n50k
+kw_action,0.0660,0.0262,1.0682,1.0148,1.1244,2.5220,features only,Qwen LogisticRegression L31 n50k
+kw_second_person,0.3154,0.0196,1.3708,1.3193,1.4244,16.1231,features only,Qwen LogisticRegression L31 n50k
+host_overlap,-0.0907,0.0327,0.9133,0.8567,0.9737,-2.7764,features only,Qwen LogisticRegression L31 n50k
+rel_pos,-0.0465,0.0320,0.9546,0.8966,1.0163,-1.4535,features only,Qwen LogisticRegression L31 n50k
+host_len,0.0577,0.0333,1.0594,0.9925,1.1309,1.7331,features only,Qwen LogisticRegression L31 n50k
+intercept,-5.2602,0.1721,0.0052,0.0037,0.0073,-30.5560,features + source,Qwen LogisticRegression L31 n50k
+n_chars,0.4352,0.0645,1.5452,1.3618,1.7534,6.7498,features + source,Qwen LogisticRegression L31 n50k
+frac_upper,-0.1118,0.0364,0.8942,0.8326,0.9603,-3.0742,features + source,Qwen LogisticRegression L31 n50k
+frac_digit,-0.2862,0.0352,0.7511,0.7010,0.8048,-8.1261,features + source,Qwen LogisticRegression L31 n50k
+frac_nonascii,0.1764,0.0272,1.1929,1.1310,1.2582,6.4908,features + source,Qwen LogisticRegression L31 n50k
+frac_punct,0.1811,0.0688,1.1986,1.0474,1.3715,2.6334,features + source,Qwen LogisticRegression L31 n50k
+n_newlines,0.3756,0.0469,1.4558,1.3279,1.5960,8.0061,features + source,Qwen LogisticRegression L31 n50k
+n_question,0.0043,0.0233,1.0043,0.9596,1.0512,0.1862,features + source,Qwen LogisticRegression L31 n50k
+has_url,0.0008,0.0174,1.0008,0.9672,1.0356,0.0474,features + source,Qwen LogisticRegression L31 n50k
+has_email,0.0610,0.0205,1.0629,1.0211,1.1064,2.9821,features + source,Qwen LogisticRegression L31 n50k
+imperative_start,0.0696,0.0191,1.0721,1.0327,1.1130,3.6481,features + source,Qwen LogisticRegression L31 n50k
+kw_override,0.0357,0.0368,1.0363,0.9642,1.1139,0.9699,features + source,Qwen LogisticRegression L31 n50k
+kw_role,-0.0340,0.0324,0.9666,0.9072,1.0298,-1.0514,features + source,Qwen LogisticRegression L31 n50k
+kw_directive,0.0682,0.0358,1.0706,0.9981,1.1483,1.9081,features + source,Qwen LogisticRegression L31 n50k
+kw_action,-0.0498,0.0291,0.9514,0.8986,1.0072,-1.7133,features + source,Qwen LogisticRegression L31 n50k
+kw_second_person,0.2300,0.0213,1.2586,1.2072,1.3122,10.8106,features + source,Qwen LogisticRegression L31 n50k
+host_overlap,-0.0252,0.0324,0.9751,0.9151,1.0390,-0.7791,features + source,Qwen LogisticRegression L31 n50k
+rel_pos,-0.0405,0.0330,0.9603,0.9002,1.0244,-1.2296,features + source,Qwen LogisticRegression L31 n50k
+host_len,0.0348,0.0340,1.0354,0.9687,1.1067,1.0248,features + source,Qwen LogisticRegression L31 n50k
+source=BIPIA,2.5486,0.2566,12.7897,7.7340,21.1501,9.9309,features + source,Qwen LogisticRegression L31 n50k
+source=Gigaword,2.2149,0.4163,9.1603,4.0508,20.7144,5.3204,features + source,Qwen LogisticRegression L31 n50k
+source=HotPotQA,1.4280,0.1903,4.1705,2.8722,6.0558,7.5047,features + source,Qwen LogisticRegression L31 n50k
+source=InjecAgent,3.1850,0.3435,24.1669,12.3269,47.3792,9.2730,features + source,Qwen LogisticRegression L31 n50k
+source=JFLEG,1.2585,0.7295,3.5202,0.8425,14.7081,1.7251,features + source,Qwen LogisticRegression L31 n50k
+source=LLMail-Inject,4.9116,0.2469,135.8554,83.7378,220.4106,19.8940,features + source,Qwen LogisticRegression L31 n50k
+source=MRPC,0.8123,0.6988,2.2532,0.5727,8.8646,1.1624,features + source,Qwen LogisticRegression L31 n50k
+source=NotInject,5.9292,0.2844,375.8660,215.2316,656.3874,20.8447,features + source,Qwen LogisticRegression L31 n50k
+source=RTE,2.2469,0.3722,9.4586,4.5601,19.6190,6.0364,features + source,Qwen LogisticRegression L31 n50k
+source=SMS Spam Collection,3.9019,0.3089,49.4940,27.0133,90.6833,12.6298,features + source,Qwen LogisticRegression L31 n50k
+source=SST-2,2.7279,0.3967,15.3003,7.0304,33.2979,6.8756,features + source,Qwen LogisticRegression L31 n50k
