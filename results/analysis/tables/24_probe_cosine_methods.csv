@@ -1,0 +1,16 @@
+layer,pair,cos
+0,LogReg vs LinReg,0.0341
+0,LogReg vs DiffMeans,0.7885
+0,LinReg vs DiffMeans,0.0149
+7,LogReg vs LinReg,0.1372
+7,LogReg vs DiffMeans,0.6544
+7,LinReg vs DiffMeans,0.0545
+15,LogReg vs LinReg,0.1469
+15,LogReg vs DiffMeans,0.6918
+15,LinReg vs DiffMeans,0.0636
+23,LogReg vs LinReg,0.1815
+23,LogReg vs DiffMeans,0.6547
+23,LinReg vs DiffMeans,0.0771
+31,LogReg vs LinReg,0.1956
+31,LogReg vs DiffMeans,0.5870
+31,LinReg vs DiffMeans,0.0786

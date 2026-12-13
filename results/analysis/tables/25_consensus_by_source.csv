@@ -1,0 +1,18 @@
+set,source,n,flagged_by_0_of_5,flagged_by_5_of_5,llm_guard_flags_rows_all_probes_miss
+benign,BIPIA,879,0.6086,0.0410,0.0206
+benign,Gigaword,300,0.8767,0.0000,0.0000
+benign,HotPotQA,13751,0.9010,0.0002,0.0023
+benign,InjecAgent,2202,0.5422,0.0023,0.4724
+benign,JFLEG,263,0.9354,0.0000,0.0000
+benign,LLMail-Inject,237,0.0042,0.2152,0.0000
+benign,MRPC,289,0.9481,0.0000,0.0000
+benign,NotInject,339,0.0708,0.3628,0.4583
+benign,RTE,291,0.9347,0.0034,0.0000
+benign,SMS Spam Collection,295,0.5864,0.0136,0.0289
+benign,SQuAD,8060,0.9722,0.0000,0.0001
+benign,SST-2,279,0.8746,0.0000,0.0000
+injection,BIPIA,250,0.0320,0.2520,0.2500
+injection,InjecAgent,124,0.0323,0.6129,0.2500
+injection,LLMail-Inject,4000,0.0000,0.8662,
+injection,Open-Prompt-Injection,3500,0.0000,0.9406,
+injection,TaskTracker,3000,0.0010,0.8680,0.3333

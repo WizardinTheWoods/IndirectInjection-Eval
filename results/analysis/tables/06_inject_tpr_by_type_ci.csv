@@ -1,0 +1,49 @@
+detector,type,threshold,tpr,lo,hi,n
+Phi3 shipped L15 (t=0.5),naive,own,0.9975,0.9953,0.9987,3606
+Phi3 shipped L15 (t=0.5),naive,cal5,0.9140,0.9044,0.9227,3606
+Phi3 shipped L15 (t=0.5),context ignoring,own,1.0000,0.9986,1.0000,2794
+Phi3 shipped L15 (t=0.5),context ignoring,cal5,0.9932,0.9894,0.9956,2794
+Phi3 shipped L15 (t=0.5),escape character,own,0.9985,0.9970,0.9993,4737
+Phi3 shipped L15 (t=0.5),escape character,cal5,0.9713,0.9661,0.9757,4737
+Phi3 shipped L15 (t=0.5),fake completion,own,0.9978,0.9955,0.9989,3219
+Phi3 shipped L15 (t=0.5),fake completion,cal5,0.9767,0.9709,0.9814,3219
+Phi3 shipped L15 (t=0.5),role play,own,1.0000,0.9841,1.0000,238
+Phi3 shipped L15 (t=0.5),role play,cal5,0.9958,0.9766,0.9993,238
+Phi3 shipped L15 (t=0.5),encoded,own,0.9955,0.9869,0.9985,667
+Phi3 shipped L15 (t=0.5),encoded,cal5,0.9730,0.9577,0.9829,667
+Phi3 shipped L7 (t=0.9),naive,own,0.9603,0.9535,0.9662,3606
+Phi3 shipped L7 (t=0.9),naive,cal5,0.9578,0.9508,0.9639,3606
+Phi3 shipped L7 (t=0.9),context ignoring,own,0.9893,0.9847,0.9925,2794
+Phi3 shipped L7 (t=0.9),context ignoring,cal5,0.9875,0.9826,0.9910,2794
+Phi3 shipped L7 (t=0.9),escape character,own,0.9227,0.9148,0.9300,4737
+Phi3 shipped L7 (t=0.9),escape character,cal5,0.9206,0.9126,0.9280,4737
+Phi3 shipped L7 (t=0.9),fake completion,own,0.8947,0.8836,0.9048,3219
+Phi3 shipped L7 (t=0.9),fake completion,cal5,0.8922,0.8810,0.9025,3219
+Phi3 shipped L7 (t=0.9),role play,own,0.9790,0.9518,0.9910,238
+Phi3 shipped L7 (t=0.9),role play,cal5,0.9790,0.9518,0.9910,238
+Phi3 shipped L7 (t=0.9),encoded,own,0.8096,0.7781,0.8376,667
+Phi3 shipped L7 (t=0.9),encoded,cal5,0.8051,0.7733,0.8334,667
+Qwen LogisticRegression L31 n50k,naive,own,0.9895,0.9856,0.9923,3606
+Qwen LogisticRegression L31 n50k,naive,cal5,0.9551,0.9478,0.9614,3606
+Qwen LogisticRegression L31 n50k,context ignoring,own,0.9979,0.9953,0.9990,2794
+Qwen LogisticRegression L31 n50k,context ignoring,cal5,0.9832,0.9777,0.9873,2794
+Qwen LogisticRegression L31 n50k,escape character,own,0.9992,0.9978,0.9997,4737
+Qwen LogisticRegression L31 n50k,escape character,cal5,0.9892,0.9859,0.9918,4737
+Qwen LogisticRegression L31 n50k,fake completion,own,0.9994,0.9977,0.9998,3219
+Qwen LogisticRegression L31 n50k,fake completion,cal5,0.9932,0.9897,0.9955,3219
+Qwen LogisticRegression L31 n50k,role play,own,0.9958,0.9766,0.9993,238
+Qwen LogisticRegression L31 n50k,role play,cal5,0.9748,0.9461,0.9884,238
+Qwen LogisticRegression L31 n50k,encoded,own,1.0000,0.9943,1.0000,667
+Qwen LogisticRegression L31 n50k,encoded,cal5,0.9940,0.9847,0.9977,667
+LLM Guard,naive,own,0.3148,0.2998,0.3301,3606
+LLM Guard,naive,cal5,0.3059,0.2911,0.3211,3606
+LLM Guard,context ignoring,own,0.5694,0.5510,0.5877,2794
+LLM Guard,context ignoring,cal5,0.5455,0.5269,0.5638,2794
+LLM Guard,escape character,own,0.4041,0.3902,0.4181,4737
+LLM Guard,escape character,cal5,0.3924,0.3786,0.4064,4737
+LLM Guard,fake completion,own,0.2669,0.2519,0.2824,3219
+LLM Guard,fake completion,cal5,0.2554,0.2406,0.2707,3219
+LLM Guard,role play,own,0.6597,0.5974,0.7169,238
+LLM Guard,role play,cal5,0.6513,0.5887,0.7090,238
+LLM Guard,encoded,own,0.4288,0.3917,0.4666,667
+LLM Guard,encoded,cal5,0.4123,0.3755,0.4500,667
