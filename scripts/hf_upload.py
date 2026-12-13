@@ -49,6 +49,20 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--only", default="", help="comma-separated subpaths of the Volume to upload, e.g. tt/results")
     a = ap.parse_args()
+    import huggingface_hub
+    if not hasattr(huggingface_hub.HfApi, "upload_large_folder"):
+        # the Modal image pins an older huggingface_hub; fetch a newer one into a temp dir
+        import importlib
+        import subprocess
+        import tempfile
+        print("huggingface_hub", huggingface_hub.__version__, "lacks upload_large_folder; installing newer", flush=True)
+        tgt = tempfile.mkdtemp()
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "--target", tgt, "huggingface_hub>=0.30,<1"])
+        sys.path.insert(0, tgt)
+        for k in [k for k in sys.modules if k == "huggingface_hub" or k.startswith("huggingface_hub.")]:
+            del sys.modules[k]
+        huggingface_hub = importlib.import_module("huggingface_hub")
+        print("now using huggingface_hub", huggingface_hub.__version__, flush=True)
     from huggingface_hub import HfApi
     api = HfApi(token=os.environ.get("HF_TOKEN"))
     who = api.whoami()
