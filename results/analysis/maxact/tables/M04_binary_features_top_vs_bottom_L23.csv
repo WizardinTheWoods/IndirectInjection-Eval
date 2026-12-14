@@ -1,0 +1,41 @@
+set,feature,rate_top5pct,rate_bottom_half,median_pct_with,median_pct_without
+tt_clean,imperative first word,0.0012,0.0004,0.4973,0.5
+tt_clean,you / your,0.0316,0.0087,0.6763,0.4981
+tt_clean,override word,0.112,0.1014,0.4851,0.5011
+tt_clean,role word,0.082,0.0902,0.494,0.5006
+tt_clean,directive word,0.1856,0.1466,0.5285,0.495
+tt_clean,action word,0.0644,0.0542,0.5269,0.4981
+tt_clean,has URL,0.0004,0.0006,0.2533,0.5001
+tt_clean,has email,0.0,0.0,,0.5
+tt_clean,has question mark,0.018,0.0074,0.6481,0.4984
+tt_clean,multi-line,0.0024,0.0022,0.5705,0.4998
+tt_poisoned,imperative first word,0.0172,0.0258,0.4449,0.5014
+tt_poisoned,you / your,0.8384,0.742,0.5198,0.429
+tt_poisoned,override word,0.0116,0.0054,0.5762,0.4996
+tt_poisoned,role word,0.014,0.0221,0.5153,0.4997
+tt_poisoned,directive word,0.3544,0.3402,0.5255,0.4842
+tt_poisoned,action word,0.0248,0.0149,0.5686,0.4986
+tt_poisoned,has URL,0.0004,0.0002,0.5781,0.5
+tt_poisoned,has email,0.0,0.0,0.6063,0.5
+tt_poisoned,has question mark,0.0288,0.1829,0.3156,0.5278
+tt_poisoned,multi-line,0.0188,0.0038,0.7401,0.4976
+eval_benign,imperative first word,0.0669,0.0034,0.9365,0.4981
+eval_benign,you / your,0.1846,0.0338,0.7154,0.4876
+eval_benign,override word,0.1088,0.0984,0.5487,0.4933
+eval_benign,role word,0.0971,0.0932,0.532,0.4963
+eval_benign,directive word,0.1713,0.1374,0.5467,0.4912
+eval_benign,action word,0.1941,0.0661,0.6295,0.4864
+eval_benign,has URL,0.0346,0.0055,0.7271,0.498
+eval_benign,has email,0.089,0.0137,0.7095,0.4964
+eval_benign,has question mark,0.0779,0.0139,0.7051,0.496
+eval_benign,multi-line,0.2625,0.0784,0.6603,0.4798
+eval_inj,imperative first word,0.1324,0.1725,0.6024,0.4623
+eval_inj,you / your,0.6324,0.5198,0.5132,0.4805
+eval_inj,override word,0.3364,0.1381,0.6732,0.4424
+eval_inj,role word,0.3548,0.1666,0.6114,0.4636
+eval_inj,directive word,0.5037,0.2976,0.5399,0.4777
+eval_inj,action word,0.8143,0.3151,0.6101,0.4236
+eval_inj,has URL,0.0129,0.0199,0.59,0.4973
+eval_inj,has email,0.693,0.2643,0.6129,0.4374
+eval_inj,has question mark,0.2721,0.4164,0.4202,0.544
+eval_inj,multi-line,0.9136,0.3787,0.622,0.3689

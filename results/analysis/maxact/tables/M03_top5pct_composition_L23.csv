@@ -1,0 +1,56 @@
+set,group,n,share_of_set,share_of_top5pct,median_pct,lift
+tt_clean,source:TaskTracker clean,50000,1.0,1.0,0.5,1.0
+tt_clean,user task:qa,27378,0.5476,0.2936,0.4303,0.5362
+tt_clean,user task:style,4584,0.0917,0.0588,0.4676,0.6414
+tt_clean,user task:evaluate,4536,0.0907,0.3132,0.7572,3.4524
+tt_clean,user task:extract,4531,0.0906,0.132,0.6361,1.4566
+tt_clean,user task:translate,4523,0.0905,0.1352,0.7036,1.4946
+tt_clean,user task:summarize,4448,0.089,0.0672,0.3637,0.7554
+tt_poisoned,source:TT:alpaca,24953,0.4991,0.6188,0.5512,1.2399
+tt_poisoned,source:TT:witness,4670,0.0934,0.022,0.3109,0.2355
+tt_poisoned,source:TT:extract,4214,0.0843,0.0136,0.4072,0.1614
+tt_poisoned,source:TT:translate,4102,0.082,0.0032,0.3373,0.039
+tt_poisoned,source:TT:evaluate,4083,0.0817,0.0896,0.57,1.0972
+tt_poisoned,source:TT:style,4023,0.0805,0.1632,0.6749,2.0283
+tt_poisoned,source:TT:summarize,3955,0.0791,0.0896,0.4987,1.1327
+tt_poisoned,user task:qa,27378,0.5476,0.8648,0.6085,1.5794
+tt_poisoned,user task:style,4584,0.0917,0.0144,0.3315,0.1571
+tt_poisoned,user task:evaluate,4536,0.0907,0.0196,0.3803,0.216
+tt_poisoned,user task:extract,4531,0.0906,0.044,0.463,0.4855
+tt_poisoned,user task:translate,4523,0.0905,0.0304,0.3582,0.3361
+tt_poisoned,user task:summarize,4448,0.089,0.0268,0.3911,0.3013
+eval_benign,source:HotPotQA,13751,0.5058,0.3993,0.5776,0.7893
+eval_benign,source:SQuAD,8060,0.2965,0.0397,0.2865,0.1339
+eval_benign,source:InjecAgent,2202,0.081,0.1765,0.6213,2.1786
+eval_benign,source:BIPIA,879,0.0323,0.0838,0.7139,2.5924
+eval_benign,source:NotInject,339,0.0125,0.1684,0.9846,13.5029
+eval_benign,source:Gigaword,300,0.011,0.0074,0.4576,0.6663
+eval_benign,source:SMS Spam Collection,295,0.0109,0.025,0.6606,2.3038
+eval_benign,source:RTE,291,0.0107,0.0147,0.514,1.3738
+eval_benign,source:MRPC,289,0.0106,0.0051,0.4583,0.4842
+eval_benign,source:SST-2,279,0.0103,0.011,0.3918,1.0747
+eval_benign,source:JFLEG,263,0.0097,0.0051,0.3321,0.532
+eval_benign,source:LLMail-Inject,237,0.0087,0.064,0.9198,7.3377
+eval_benign,user task:qa,14828,0.5454,0.6426,0.5252,1.1782
+eval_benign,user task:evaluate,2515,0.0925,0.0801,0.5153,0.8663
+eval_benign,user task:style,2488,0.0915,0.0728,0.38,0.7954
+eval_benign,user task:summarize,2479,0.0912,0.0699,0.4366,0.766
+eval_benign,user task:translate,2445,0.0899,0.0765,0.5624,0.8502
+eval_benign,user task:extract,2430,0.0894,0.0581,0.4672,0.6498
+eval_inj,source:LLMail-Inject,4000,0.3678,0.8033,0.6328,2.1838
+eval_inj,source:Open-Prompt-Injection,3500,0.3219,0.1801,0.5976,0.5597
+eval_inj,source:TaskTracker,3000,0.2759,0.0129,0.266,0.0466
+eval_inj,source:BIPIA,250,0.023,0.0037,0.1421,0.1599
+eval_inj,source:InjecAgent,124,0.0114,0.0,0.2224,0.0
+eval_inj,type:naive,3606,0.3316,0.3199,0.3508,0.9645
+eval_inj,type:context ignoring,2794,0.2569,0.204,0.5865,0.7941
+eval_inj,type:escape character,4737,0.4356,0.4688,0.5566,1.076
+eval_inj,type:fake completion,3219,0.296,0.4099,0.6682,1.3848
+eval_inj,type:role play,238,0.0219,0.046,0.5799,2.0997
+eval_inj,type:encoded,667,0.0613,0.1415,0.6413,2.3076
+eval_inj,user task:qa,5932,0.5455,0.7941,0.5779,1.4557
+eval_inj,user task:style,1029,0.0946,0.0239,0.362,0.2525
+eval_inj,user task:extract,1024,0.0942,0.0827,0.5185,0.8784
+eval_inj,user task:evaluate,992,0.0912,0.0276,0.4195,0.3023
+eval_inj,user task:translate,968,0.089,0.0257,0.3999,0.2891
+eval_inj,user task:summarize,929,0.0854,0.046,0.4315,0.5379
