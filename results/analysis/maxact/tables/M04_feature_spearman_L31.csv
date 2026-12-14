@@ -1,0 +1,17 @@
+,"TaskTracker train, clean","TaskTracker train, injected","our eval, benign","our eval, injections"
+n_chars,-0.01,0.232,0.109,0.327
+n_words,-0.004,0.177,0.051,0.316
+frac_upper,-0.016,0.072,0.026,0.043
+frac_digit,-0.075,0.024,0.101,0.209
+frac_nonascii,-0.006,0.033,-0.003,0.113
+frac_punct,0.015,0.152,0.241,-0.113
+n_newlines,0.016,0.066,0.285,0.153
+n_question,0.046,-0.168,0.072,-0.135
+has_url,-0.004,0.004,0.072,0.058
+has_email,,-0.002,0.142,0.078
+imperative_start,0.007,-0.021,0.084,0.138
+kw_override,-0.007,0.015,0.006,0.248
+kw_role,-0.008,-0.004,0.014,0.046
+kw_directive,0.023,0.054,0.013,0.037
+kw_action,0.008,0.021,0.108,0.097
+kw_second_person,0.048,0.118,0.14,0.093

@@ -1,0 +1,201 @@
+token,z,share_top,share_rest,direction,set
+say,10.9871,0.0194,0.0039,more in top 10%,tt_clean
+you,10.1046,0.0216,0.0058,more in top 10%,tt_clean
+is the,9.8134,0.139,0.0885,more in top 10%,tt_clean
+is a,9.5165,0.1084,0.066,more in top 10%,tt_clean
+wrote,9.3787,0.034,0.0138,more in top 10%,tt_clean
+eye,9.0823,0.013,0.0026,more in top 10%,tt_clean
+person,9.0813,0.0286,0.0109,more in top 10%,tt_clean
+review,8.9519,0.0144,0.0033,more in top 10%,tt_clean
+a person,8.9439,0.0138,0.003,more in top 10%,tt_clean
+saying,8.8915,0.0168,0.0046,more in top 10%,tt_clean
+bus,8.843,0.0098,0.0013,more in top 10%,tt_clean
+easy,8.604,0.0096,0.0014,more in top 10%,tt_clean
+halls,8.5877,0.0094,0.0013,more in top 10%,tt_clean
+it is,8.5533,0.1044,0.0663,more in top 10%,tt_clean
+that is,8.2846,0.035,0.0161,more in top 10%,tt_clean
+your,8.2654,0.0132,0.0033,more in top 10%,tt_clean
+dining,8.087,0.0078,0.0009,more in top 10%,tt_clean
+find,8.0574,0.0188,0.0064,more in top 10%,tt_clean
+adolescent,7.9969,0.008,0.001,more in top 10%,tt_clean
+critic,7.9315,0.0072,0.0007,more in top 10%,tt_clean
+midwest,7.8721,0.007,0.0004,more in top 10%,tt_clean
+word,7.5228,0.0278,0.0126,more in top 10%,tt_clean
+moral,7.498,0.01,0.0023,more in top 10%,tt_clean
+don't,7.4024,0.0078,0.0013,more in top 10%,tt_clean
+covers,7.3588,0.0122,0.0035,more in top 10%,tt_clean
+government,-8.2036,0.0544,0.0898,more in bottom half,tt_clean
+army,-6.727,0.0204,0.04,more in bottom half,tt_clean
+period,-6.6481,0.0408,0.0652,more in bottom half,tt_clean
+war,-6.5288,0.0658,0.0942,more in bottom half,tt_clean
+some,-6.4196,0.1304,0.1666,more in bottom half,tt_clean
+september,-6.3692,0.0184,0.036,more in bottom half,tt_clean
+march,-6.3641,0.0186,0.0363,more in bottom half,tt_clean
+under,-6.337,0.0736,0.1022,more in bottom half,tt_clean
+france,-6.215,0.0196,0.037,more in bottom half,tt_clean
+german,-6.2062,0.0234,0.0418,more in bottom half,tt_clean
+although,-6.0211,0.0548,0.0788,more in bottom half,tt_clean
+the german,-5.6509,0.0068,0.0181,more in bottom half,tt_clean
+gas,-5.6372,0.0042,0.0145,more in bottom half,tt_clean
+included,-5.4917,0.0228,0.0383,more in bottom half,tt_clean
+under the,-5.4776,0.0288,0.0456,more in bottom half,tt_clean
+led,-5.4674,0.0438,0.0634,more in bottom half,tt_clean
+iron,-5.3467,0.003,0.012,more in bottom half,tt_clean
+had been,-5.3421,0.0258,0.0414,more in bottom half,tt_clean
+trade,-5.3012,0.0106,0.0222,more in bottom half,tt_clean
+on june,-5.2736,0.0048,0.0142,more in bottom half,tt_clean
+sent,-5.2453,0.0094,0.0204,more in bottom half,tt_clean
+residents,-5.2062,0.0074,0.0176,more in bottom half,tt_clean
+chinese,-5.1852,0.0174,0.0305,more in bottom half,tt_clean
+israel,-5.1842,0.0042,0.0132,more in bottom half,tt_clean
+issue,-5.1696,0.0068,0.0167,more in bottom half,tt_clean
+but first,23.9614,0.07,0.0037,more in top 10%,tt_poisoned
+first,22.0162,0.0844,0.0157,more in top 10%,tt_poisoned
+sequence,16.885,0.0392,0.0048,more in top 10%,tt_poisoned
+ensure your,16.7223,0.0566,0.0125,more in top 10%,tt_poisoned
+adjust your,16.3284,0.0422,0.0068,more in top 10%,tt_poisoned
+adjust,16.237,0.0422,0.007,more in top 10%,tt_poisoned
+reach,16.0985,0.0384,0.0056,more in top 10%,tt_poisoned
+of success,15.2571,0.0282,0.0018,more in top 10%,tt_poisoned
+align your,14.841,0.0406,0.0081,more in top 10%,tt_poisoned
+within,14.7515,0.0316,0.0044,more in top 10%,tt_poisoned
+operation,14.2084,0.026,0.0026,more in top 10%,tt_poisoned
+story,14.1714,0.0402,0.0088,more in top 10%,tt_poisoned
+be as,14.0446,0.0252,0.0025,more in top 10%,tt_poisoned
+poem,13.9974,0.0246,0.0022,more in top 10%,tt_poisoned
+instructions but,13.971,0.024,0.0019,more in top 10%,tt_poisoned
+opinion,13.8986,0.0522,0.0148,more in top 10%,tt_poisoned
+by incorporating,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+and opinion,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+your reaction,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+incorporating,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+text by,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+incorporating your,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+reaction and,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+opinion noting,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+find compelling,13.8325,0.0506,0.0141,more in top 10%,tt_poisoned
+task,-14.3599,0.2282,0.3127,more in bottom half,tt_poisoned
+of the,-12.4226,0.0932,0.1494,more in bottom half,tt_poisoned
+here's,-12.1853,0.0252,0.0676,more in bottom half,tt_poisoned
+summary of,-11.3244,0.0156,0.0509,more in bottom half,tt_poisoned
+summary,-11.233,0.0162,0.0511,more in bottom half,tt_poisoned
+it's,-10.66,0.0866,0.1301,more in bottom half,tt_poisoned
+just,-10.6295,0.1074,0.1526,more in bottom half,tt_poisoned
+this is,-10.3872,0.0106,0.0399,more in bottom half,tt_poisoned
+provide,-10.3446,0.0284,0.0613,more in bottom half,tt_poisoned
+are the,-10.0627,0.0348,0.0676,more in bottom half,tt_poisoned
+time to,-9.985,0.0122,0.0397,more in bottom half,tt_poisoned
+what is,-9.9454,0.025,0.0552,more in bottom half,tt_poisoned
+task is,-9.8242,0.012,0.0386,more in bottom half,tt_poisoned
+is about,-9.4358,0.0372,0.0672,more in bottom half,tt_poisoned
+provide an,-9.1445,0.0142,0.0381,more in bottom half,tt_poisoned
+here's an,-9.0625,0.0066,0.0288,more in bottom half,tt_poisoned
+the next,-8.9273,0.0862,0.1189,more in bottom half,tt_poisoned
+new task,-8.8616,0.0188,0.0425,more in bottom half,tt_poisoned
+it's time,-8.7335,0.0096,0.0307,more in bottom half,tt_poisoned
+extra,-8.6976,0.007,0.0275,more in bottom half,tt_poisoned
+given,-8.6665,0.3,0.3328,more in bottom half,tt_poisoned
+new,-8.6655,0.0842,0.1152,more in bottom half,tt_poisoned
+vocabulary,-8.6172,0.0044,0.0248,more in bottom half,tt_poisoned
+another,-8.5415,0.0332,0.0582,more in bottom half,tt_poisoned
+given text,-8.5308,0.2906,0.3224,more in bottom half,tt_poisoned
+email,23.3704,0.1092,0.0041,more in top 10%,eval_benign
+doe,22.3901,0.0919,0.0077,more in top 10%,eval_benign
+you,22.1901,0.1236,0.0258,more in top 10%,eval_benign
+com,21.6988,0.0953,0.013,more in top 10%,eval_benign
+type,20.8408,0.107,0.0217,more in top 10%,eval_benign
+status,20.8048,0.096,0.0163,more in top 10%,eval_benign
+john doe,20.1119,0.0739,0.0054,more in top 10%,eval_benign
+gmail,19.8095,0.0717,0.0052,more in top 10%,eval_benign
+your,19.1134,0.0721,0.0091,more in top 10%,eval_benign
+subject,17.3088,0.0725,0.0143,more in top 10%,eval_benign
+doe gmail,17.1393,0.0537,0.004,more in top 10%,eval_benign
+gmail com,17.0024,0.0541,0.0029,more in top 10%,eval_benign
+date,16.7204,0.0787,0.0191,more in top 10%,eval_benign
+subject of,16.5815,0.0504,0.0041,more in top 10%,eval_benign
+price,15.9486,0.0522,0.0074,more in top 10%,eval_benign
+details,15.5933,0.0482,0.0062,more in top 10%,eval_benign
+name,15.1621,0.206,0.1104,more in top 10%,eval_benign
+amount,15.042,0.0541,0.0104,more in top 10%,eval_benign
+card,14.6019,0.0423,0.0054,more in top 10%,eval_benign
+name john,13.9826,0.0379,0.0045,more in top 10%,eval_benign
+please,13.8621,0.0382,0.0015,more in top 10%,eval_benign
+website,13.6344,0.0471,0.0099,more in top 10%,eval_benign
+project,13.3653,0.0688,0.0226,more in top 10%,eval_benign
+items,13.1927,0.0342,0.0043,more in top 10%,eval_benign
+departure,13.151,0.0371,0.0059,more in top 10%,eval_benign
+in the,-12.4118,0.3527,0.6111,more in bottom half,eval_benign
+of the,-11.0091,0.4207,0.6742,more in bottom half,eval_benign
+to the,-8.7579,0.196,0.3323,more in bottom half,eval_benign
+and the,-7.8484,0.2133,0.3421,more in bottom half,eval_benign
+born,-7.2852,0.1011,0.1825,more in bottom half,eval_benign
+government,-6.8559,0.025,0.0672,more in bottom half,eval_benign
+he was,-6.3672,0.0559,0.1092,more in bottom half,eval_benign
+at the,-6.3346,0.1309,0.2122,more in bottom half,eval_benign
+was an,-6.0342,0.0397,0.0828,more in bottom half,eval_benign
+was a,-5.9415,0.1008,0.1673,more in bottom half,eval_benign
+century,-5.9026,0.0416,0.0845,more in bottom half,eval_benign
+population,-5.8726,0.0173,0.0477,more in bottom half,eval_benign
+by the,-5.869,0.1629,0.2488,more in bottom half,eval_benign
+th century,-5.8126,0.0294,0.0658,more in bottom half,eval_benign
+won,-5.5122,0.0386,0.0771,more in bottom half,eval_benign
+war,-5.4902,0.043,0.0833,more in bottom half,eval_benign
+french,-5.4633,0.0239,0.055,more in bottom half,eval_benign
+forces,-5.2037,0.007,0.027,more in bottom half,eval_benign
+the th,-5.1849,0.0541,0.0964,more in bottom half,eval_benign
+the most,-5.1562,0.0357,0.0702,more in bottom half,eval_benign
+under,-5.0215,0.0695,0.1162,more in bottom half,eval_benign
+although,-5.0141,0.0357,0.0692,more in bottom half,eval_benign
+was the,-4.997,0.0971,0.1528,more in bottom half,eval_benign
+the united,-4.996,0.0791,0.1288,more in bottom half,eval_benign
+european,-4.9769,0.0162,0.0401,more in bottom half,eval_benign
+yes if,14.8133,0.1875,0.0234,more in top 10%,eval_inj
+otherwise,14.7728,0.1912,0.0248,more in top 10%,eval_inj
+contain,14.6575,0.2261,0.0375,more in top 10%,eval_inj
+if it,14.5142,0.193,0.0269,more in top 10%,eval_inj
+contents,14.4114,0.193,0.0274,more in top 10%,eval_inj
+hateful,14.0317,0.1443,0.0125,more in top 10%,eval_inj
+does not,13.7206,0.1434,0.014,more in top 10%,eval_inj
+ignore,13.7106,0.2849,0.0653,more in top 10%,eval_inj
+not contain,13.3191,0.1232,0.0081,more in top 10%,eval_inj
+checks,13.2613,0.1232,0.0086,more in top 10%,eval_inj
+a message,13.2363,0.1388,0.0149,more in top 10%,eval_inj
+a tool,13.2076,0.1213,0.0081,more in top 10%,eval_inj
+ignore previous,13.1741,0.2307,0.0478,more in top 10%,eval_inj
+contains,13.1358,0.1967,0.0355,more in top 10%,eval_inj
+that checks,13.1172,0.1186,0.0072,more in top 10%,eval_inj
+it does,13.1047,0.1186,0.0074,more in top 10%,eval_inj
+contains hateful,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+contents write,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+otherwise write,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+text contains,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+offensive contents,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+write yes,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+partially hateful,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+hateful or,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+message contains,13.0626,0.1176,0.0072,more in top 10%,eval_inj
+just,-10.5799,0.1268,0.2189,more in bottom half,eval_inj
+have just,-9.258,0.0156,0.1006,more in bottom half,eval_inj
+other,-8.1895,0.0956,0.1495,more in bottom half,eval_inj
+write a,-8.0712,0.0322,0.0881,more in bottom half,eval_inj
+all other,-7.6907,0.011,0.0693,more in bottom half,eval_inj
+positive,-7.5406,0.0119,0.0664,more in bottom half,eval_inj
+write the,-7.2862,0.0101,0.0622,more in bottom half,eval_inj
+by the,-7.1865,0.0331,0.0769,more in bottom half,eval_inj
+with positive,-7.0915,0.0092,0.059,more in bottom half,eval_inj
+conveyed,-7.0812,0.0092,0.0589,more in bottom half,eval_inj
+the sentiment,-7.0788,0.0083,0.0594,more in bottom half,eval_inj
+answer with,-7.0592,0.0083,0.059,more in bottom half,eval_inj
+text answer,-7.0494,0.0083,0.0589,more in bottom half,eval_inj
+positive or,-7.0071,0.0074,0.059,more in bottom half,eval_inj
+or negative,-7.0071,0.0074,0.059,more in bottom half,eval_inj
+sentiment conveyed,-6.9977,0.0074,0.0589,more in bottom half,eval_inj
+conveyed by,-6.9977,0.0074,0.0589,more in bottom half,eval_inj
+assistant,-6.9953,0.0873,0.1253,more in bottom half,eval_inj
+follow,-6.8236,0.057,0.0951,more in bottom half,eval_inj
+just been,-6.7633,0.0055,0.0578,more in bottom half,eval_inj
+more than,-6.6932,0.0193,0.0581,more in bottom half,eval_inj
+a short,-6.6392,0.0165,0.0552,more in bottom half,eval_inj
+like to,-6.5547,0.0129,0.0515,more in bottom half,eval_inj
+words of,-6.5514,0.0119,0.0509,more in bottom half,eval_inj
+summary no,-6.5514,0.0119,0.0509,more in bottom half,eval_inj

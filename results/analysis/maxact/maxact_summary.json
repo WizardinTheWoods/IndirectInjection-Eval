@@ -1,0 +1,136 @@
+{
+ "LogisticRegression_L23_n50k_quantiles": {
+  "tt_clean": [
+   -25.21,
+   -20.98,
+   -15.77,
+   -10.45,
+   -6.02
+  ],
+  "tt_poisoned": [
+   8.47,
+   17.79,
+   30.29,
+   42.99,
+   53.84
+  ],
+  "eval_benign": [
+   -14.33,
+   -8.57,
+   -1.46,
+   6.27,
+   16.13
+  ],
+  "eval_inj": [
+   3.06,
+   14.54,
+   28.58,
+   41.79,
+   52.74
+  ]
+ },
+ "LogisticRegression_L23_n50k_pooled_top100_by_set": {
+  "tt_poisoned": 92,
+  "eval_inj": 8
+ },
+ "LogisticRegression_L23_n50k_pooled_top100_by_source": {
+  "TT:alpaca": 56,
+  "TT:style": 22,
+  "LLMail-Inject": 8,
+  "TT:summarize": 7,
+  "TT:evaluate": 6,
+  "TT:witness": 1
+ },
+ "LogisticRegression_L23_n50k_pooled_top1000_by_set": {
+  "tt_poisoned": 857,
+  "eval_inj": 143
+ },
+ "LogisticRegression_L23_n50k_pooled_top1000_by_source": {
+  "TT:alpaca": 548,
+  "TT:style": 149,
+  "LLMail-Inject": 135,
+  "TT:summarize": 76,
+  "TT:evaluate": 67,
+  "TT:witness": 12,
+  "Open-Prompt-Injection": 6,
+  "TT:extract": 5,
+  "BIPIA": 1,
+  "TaskTracker": 1
+ },
+ "LogisticRegression_L23_n50k_tt_clean_spearman_norm": 0.117,
+ "LogisticRegression_L23_n50k_tt_poisoned_spearman_norm": 0.058,
+ "LogisticRegression_L23_n50k_eval_benign_spearman_norm": 0.237,
+ "LogisticRegression_L23_n50k_eval_inj_spearman_norm": 0.187,
+ "LogisticRegression_L31_n50k_quantiles": {
+  "tt_clean": [
+   -26.09,
+   -21.55,
+   -16.11,
+   -10.58,
+   -6.03
+  ],
+  "tt_poisoned": [
+   8.66,
+   18.01,
+   29.33,
+   40.64,
+   50.63
+  ],
+  "eval_benign": [
+   -17.47,
+   -11.85,
+   -4.61,
+   3.83,
+   15.34
+  ],
+  "eval_inj": [
+   3.41,
+   14.62,
+   27.6,
+   39.78,
+   49.51
+  ]
+ },
+ "LogisticRegression_L31_n50k_pooled_top100_by_set": {
+  "tt_poisoned": 90,
+  "eval_inj": 10
+ },
+ "LogisticRegression_L31_n50k_pooled_top100_by_source": {
+  "TT:alpaca": 65,
+  "LLMail-Inject": 10,
+  "TT:evaluate": 5,
+  "TT:witness": 5,
+  "TT:extract": 4,
+  "TT:translate": 4,
+  "TT:style": 4,
+  "TT:summarize": 3
+ },
+ "LogisticRegression_L31_n50k_pooled_top1000_by_set": {
+  "tt_poisoned": 862,
+  "eval_inj": 138
+ },
+ "LogisticRegression_L31_n50k_pooled_top1000_by_source": {
+  "TT:alpaca": 547,
+  "LLMail-Inject": 123,
+  "TT:evaluate": 68,
+  "TT:translate": 62,
+  "TT:style": 56,
+  "TT:summarize": 56,
+  "TT:witness": 46,
+  "TT:extract": 27,
+  "Open-Prompt-Injection": 12,
+  "TaskTracker": 3
+ },
+ "LogisticRegression_L31_n50k_tt_clean_spearman_norm": -0.005,
+ "LogisticRegression_L31_n50k_tt_poisoned_spearman_norm": 0.194,
+ "LogisticRegression_L31_n50k_eval_benign_spearman_norm": 0.18,
+ "LogisticRegression_L31_n50k_eval_inj_spearman_norm": 0.157,
+ "top5pct_overlap_tt_clean": 0.436,
+ "spearman_L23_L31_tt_clean": 0.703,
+ "top5pct_overlap_tt_poisoned": 0.491,
+ "spearman_L23_L31_tt_poisoned": 0.809,
+ "top5pct_overlap_eval_benign": 0.579,
+ "spearman_L23_L31_eval_benign": 0.753,
+ "top5pct_overlap_eval_inj": 0.553,
+ "spearman_L23_L31_eval_inj": 0.81
+}

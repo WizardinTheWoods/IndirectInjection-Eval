@@ -8,7 +8,9 @@ Columns:
            keyword counts, lexical overlap with the host paragraph). The text itself is
            never written out or printed.
   scores   Phi-3 shipped probes (5 layers), Qwen best-layer probes at all 8 training sizes,
-           LLM Guard, perplexity filter.
+           LLM Guard, perplexity filter. Where the maps carry unbounded decision values
+           (*_logit, *_raw) those are used, so the most confident scores do not tie; the
+           qwen_*_score columns then hold log-odds for LogisticRegression/MLP256.
 
 Usage: python3 -I scripts/analysis/build_rows.py --raw <dir with squad/train-v2.0.json> --out rows.parquet
 """
@@ -66,6 +68,9 @@ def features(text, host):
     return f
 
 
+PHI_SCALE = ["prob"]
+
+
 def read_jsonl(p):
     with open(p) as fh:
         return [json.loads(l) for l in fh]
@@ -95,8 +100,10 @@ def main():
         df = pd.DataFrame(rows)
         # Phi-3 shipped probes
         phi = pd.DataFrame(read_jsonl(os.path.join(ROOT, "results", "tt_shipped", f"Phi3-mini_{split}_map.jsonl")))
-        phi = phi[["row"] + [c for c in phi.columns if c.endswith("_score")]]
-        phi.columns = ["row"] + [c.replace("Phi3-mini_", "phi_").replace("_score", "") for c in phi.columns[1:]]
+        suf = "_logit" if any(c.endswith("_logit") for c in phi.columns) else "_score"   # log-odds keep full precision
+        phi = phi[["row"] + [c for c in phi.columns if c.endswith(suf)]]
+        phi.columns = ["row"] + [c.replace("Phi3-mini_", "phi_").replace(suf, "") for c in phi.columns[1:]]
+        PHI_SCALE[0] = "logit" if suf == "_logit" else "prob"
         df = df.merge(phi, on="row", how="left")
         # Qwen best-layer probes, all N
         best = json.load(open(os.path.join(ROOT, "results", "tt_qwen", "best_layer_per_method.json")))
@@ -104,9 +111,10 @@ def main():
             L = info["layer"]
             q = pd.DataFrame(read_jsonl(os.path.join(ROOT, "results", "tt_qwen",
                                                      f"Qwen35-9B_{meth}_L{L}_{split}_map.jsonl")))
-            keep = ["row"] + [c for c in q.columns if c.endswith("_score") or c.endswith("_outcome")]
+            raw = any(c.endswith("_raw") for c in q.columns)
+            keep = ["row"] + [c for c in q.columns if c.endswith("_raw" if raw else "_score") or c.endswith("_outcome")]
             q = q[keep]
-            q.columns = ["row"] + [f"qwen_{meth}_L{L}_{c}" for c in q.columns[1:]]
+            q.columns = ["row"] + [f"qwen_{meth}_L{L}_{c.replace('_raw', '_score')}" for c in q.columns[1:]]
             df = df.merge(q, on="row", how="left")
         # text filters (run on the raw text, not TT-wrapped)
         lg = read_jsonl(os.path.join(ROOT, "data", "filter_results", "llm_guard", data_f))
@@ -119,6 +127,7 @@ def main():
         assert (df["source"].values == np.array([x["source"] for x in lg])).all()
         parts.append(df)
     out = pd.concat(parts, ignore_index=True)
+    out.attrs["phi_scale"] = PHI_SCALE[0]
     out.to_parquet(a.out)
     print("rows", len(out), "cols", out.shape[1], "missing scores",
           int(out.filter(regex="_score$|^phi_").isna().sum().sum()))

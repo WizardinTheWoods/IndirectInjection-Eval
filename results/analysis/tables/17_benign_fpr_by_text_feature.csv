@@ -35,8 +35,8 @@ action word (send/email/click...),Phi3 shipped L15 (t=0.5),has,0.1563,0.1425,0.1
 action word (send/email/click...),Phi3 shipped L15 (t=0.5),lacks,0.0395,0.0371,0.0420,24735
 action word (send/email/click...),Phi3 shipped L7 (t=0.9),has,0.1486,0.1350,0.1632,2450
 action word (send/email/click...),Phi3 shipped L7 (t=0.9),lacks,0.0402,0.0378,0.0427,24735
-action word (send/email/click...),Qwen LogisticRegression L31 n50k,has,0.1053,0.0938,0.1181,2450
-action word (send/email/click...),Qwen LogisticRegression L31 n50k,lacks,0.0445,0.0420,0.0472,24735
+action word (send/email/click...),Qwen LogisticRegression L31 n50k,has,0.1057,0.0942,0.1185,2450
+action word (send/email/click...),Qwen LogisticRegression L31 n50k,lacks,0.0445,0.0420,0.0471,24735
 action word (send/email/click...),LLM Guard,has,0.1384,0.1253,0.1526,2450
 action word (send/email/click...),LLM Guard,lacks,0.0412,0.0388,0.0438,24735
 you / your,Phi3 shipped L15 (t=0.5),has,0.1928,0.1740,0.2131,1561
@@ -75,7 +75,7 @@ line breaks,Phi3 shipped L15 (t=0.5),has,0.1398,0.1280,0.1524,3105
 line breaks,Phi3 shipped L15 (t=0.5),lacks,0.0384,0.0361,0.0409,24080
 line breaks,Phi3 shipped L7 (t=0.9),has,0.1201,0.1092,0.1320,3105
 line breaks,Phi3 shipped L7 (t=0.9),lacks,0.0409,0.0385,0.0435,24080
-line breaks,Qwen LogisticRegression L31 n50k,has,0.1878,0.1744,0.2019,3105
-line breaks,Qwen LogisticRegression L31 n50k,lacks,0.0322,0.0301,0.0345,24080
+line breaks,Qwen LogisticRegression L31 n50k,has,0.1874,0.1741,0.2016,3105
+line breaks,Qwen LogisticRegression L31 n50k,lacks,0.0323,0.0301,0.0346,24080
 line breaks,LLM Guard,has,0.2908,0.2751,0.3070,3105
 line breaks,LLM Guard,lacks,0.0189,0.0173,0.0207,24080

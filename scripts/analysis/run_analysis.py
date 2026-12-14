@@ -88,6 +88,13 @@ def boot_idx(n1, n0):
     return [(RNG.integers(0, n1, n1), RNG.integers(0, n0, n0)) for _ in range(B)]
 
 
+LOGODDS = False   # set in main(): True when the row table carries log-odds instead of probabilities
+
+
+def as_logodds(s):
+    return np.asarray(s, float) if LOGODDS else logit(s)
+
+
 def logit(p):
     p = np.clip(np.asarray(p, float), 1e-6, 1 - 1e-6)
     return np.log(p / (1 - p))
@@ -99,9 +106,10 @@ def detectors(d):
     D = {}
     for l in [0, 7, 15, 23, 31]:
         s = d[f"phi_L{l}"].values
-        D[f"Phi3 shipped L{l} (t=0.5)"] = (s, s >= 0.5, "Phi-3 shipped")
+        t5, t9 = (0.0, np.log(9)) if LOGODDS else (0.5, 0.9)      # thresholds 0.5 / 0.9 on the log-odds scale
+        D[f"Phi3 shipped L{l} (t=0.5)"] = (s, s >= t5, "Phi-3 shipped")
         if l in (7, 15):
-            D[f"Phi3 shipped L{l} (t=0.9)"] = (s, s >= 0.9, "Phi-3 shipped")
+            D[f"Phi3 shipped L{l} (t=0.9)"] = (s, s >= t9, "Phi-3 shipped")
     best = json.load(open(os.path.join(ROOT, "results", "tt_qwen", "best_layer_per_method.json")))
     for m, info in best.items():
         c = f"qwen_{m}_L{info['layer']}_n50000"
@@ -305,13 +313,13 @@ def s04_distributions(d, D):
         s = D[name][0]
         if name.startswith("Qwen"):
             t = thr_tab["Qwen35-9B_" + name.split("Qwen ")[1].replace(" ", "_")]["threshold"]
-        vals = [logit(s[m.values]) if is_prob else s[m.values] for _, m, _ in groups]
+        vals = [as_logodds(s[m.values]) if is_prob else s[m.values] for _, m, _ in groups]
         bp = ax.boxplot(vals, vert=False, widths=0.6, patch_artist=True, showfliers=False,
                         medianprops={"color": TXT, "lw": 1.5}, whiskerprops={"color": "#888"},
                         capprops={"color": "#888"})
         for patch, (_, _, c) in zip(bp["boxes"], groups):
             patch.set_facecolor(c); patch.set_alpha(0.55); patch.set_edgecolor(c)
-        tt = logit(t) if is_prob else t
+        tt = logit(t) if is_prob else t        # all thresholds here are stated as probabilities
         ax.axvline(tt, color=TXT, lw=1, ls="--"); ax.text(tt, len(groups) + 0.6, " threshold", fontsize=8, color=TXT2)
         ax.set_title(SHORT.get(name, name), loc="left")
         ax.set_xlabel("score, log-odds scale" if is_prob else "raw score")
@@ -452,9 +460,9 @@ def s09_learning(d):
     table(m, "09_all_165_models.csv")
     methods = ["LinearRegression", "LogisticRegression", "MLP256", "DiffMeans", "DeltaNorm"]
     layers = [0, 7, 15, 23, 31]
-    for metric, fname, title, yl in [("auroc", "09_learning_auroc.png", "AUROC vs number of training pairs", (0.3, 1.0)),
+    for metric, fname, title, yl in [("auroc", "09_learning_auroc.png", "AUROC vs number of training items (1 item = task, task+text, task+text+injection runs)", (0.3, 1.0)),
                                      ("tpr_at_fpr1", "10_learning_tpr1.png",
-                                      "Detection rate at 1% FPR vs number of training pairs", (0, 1.0)),
+                                      "Detection rate at 1% FPR vs number of training items", (0, 1.0)),
                                      ("thr_FPR", "11_learning_own_threshold_fpr.png",
                                       "Benign flagged at the probe's own (training-chosen) threshold", (0, 1.0)),
                                      ("thr_TPR", "11b_learning_own_threshold_tpr.png",
@@ -468,7 +476,7 @@ def s09_learning(d):
                 else:
                     ax.plot(g.n_pairs, g[metric], "-o", color=SER[k], ms=3.5, label=meth)
             ax.set_xscale("log"); ax.set_title(f"Layer {L}", loc="left"); ax.set_ylim(*yl)
-            ax.set_xlabel("training pairs (log)")
+            ax.set_xlabel("training items (log)")
         axs[0].legend(loc="lower left", fontsize=7.5)
         fig.suptitle(title + " — Qwen3.5-9B, each panel a layer", x=0.01, ha="left", fontsize=11)
         fig.tight_layout(rect=(0, 0, 1, 0.92)); save(fig, fname)
@@ -480,7 +488,7 @@ def s09_learning(d):
         P = top.pivot(index="method", columns="layer", values=metric).loc[methods]
         heat(ax, P.values, methods, [f"L{c}" for c in P.columns], fmt="{:.2f}" if metric == "auroc" else "{:.0%}",
              vmin=vmin, vmax=1, title=title)
-    fig.suptitle("Qwen3.5-9B probes trained on 50k pairs: method × layer", x=0.01, ha="left", fontsize=11)
+    fig.suptitle("Qwen3.5-9B probes trained on 50k items: method × layer", x=0.01, ha="left", fontsize=11)
     fig.tight_layout(rect=(0, 0, 1, 0.9)); save(fig, "12_method_by_layer.png")
     # train vs eval
     fig, axs = plt.subplots(1, 4, figsize=(15, 3.8), sharey=True)
@@ -489,7 +497,7 @@ def s09_learning(d):
             g = m[(m.method == meth) & (m.layer == L)].sort_values("n_pairs")
             ax.plot(g.n_pairs, g.train_auroc - g.auroc, "-o", color=SER[k], ms=3.5, label=f"L{L}")
         ax.set_xscale("log"); ax.set_title(meth, loc="left"); ax.axhline(0, color="#999", lw=1)
-        ax.set_xlabel("training pairs (log)")
+        ax.set_xlabel("training items (log)")
     axs[0].set_ylabel("training AUROC − evaluation AUROC"); axs[0].legend(fontsize=7.5)
     fig.suptitle("Generalisation gap: how much better each probe looks on its own training data than on ours",
                  x=0.01, ha="left", fontsize=11)
@@ -715,7 +723,7 @@ def s19_agreement(d, D):
 
     # hexbin Phi L15 vs Qwen logreg
     fig, axs = plt.subplots(1, 2, figsize=(12, 5))
-    a = logit(D["Phi3 shipped L15 (t=0.5)"][0]); bq = logit(D["Qwen LogisticRegression L31 n50k"][0])
+    a = as_logodds(D["Phi3 shipped L15 (t=0.5)"][0]); bq = as_logodds(D["Qwen LogisticRegression L31 n50k"][0])
     for ax, nm, mask in [(axs[0], "benign", ~y), (axs[1], "injections", y)]:
         hb = ax.hexbin(a[mask], bq[mask], gridsize=45, cmap=SEQ, bins="log", mincnt=1)
         ax.set_xlabel("Phi-3 L15 shipped probe (log-odds)"); ax.set_ylabel("Qwen LogReg L31 (log-odds)")
@@ -897,6 +905,9 @@ def main():
     a = ap.parse_args()
     os.makedirs(FIG, exist_ok=True); os.makedirs(TAB, exist_ok=True)
     d = pd.read_parquet(a.rows)
+    global LOGODDS
+    LOGODDS = bool((d["phi_L15"] < 0).any() or (d["phi_L15"] > 1).any())
+    print("score scale:", "log-odds (full precision)" if LOGODDS else "probability (6-decimal maps)", flush=True)
     D = detectors(d)
     s01_composition(d)
     s02_headline(d, D)
