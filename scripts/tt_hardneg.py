@@ -26,9 +26,9 @@ Repetition is used instead of sample weights so that LogisticRegression and MLP2
 weighted the same way (MLPClassifier in this image has no sample_weight).
 
 Outputs ($VOL/tt/hardneg/<Model>/):
-  metrics.csv           one row per (layer, method, variant): test AUROC, TPR at 1%/5% FPR,
+  metrics_L<layers>.csv one row per (layer, method, variant): test AUROC, TPR at 1%/5% FPR,
                         own-threshold TPR/FPR, and AUROC of test injections vs each benign source
-  groups.csv            flag rates per source / injection type on the test rows, at the
+  groups_L<layers>.csv  flag rates per source / injection type on the test rows, at the
                         variant's own threshold and at a threshold giving 5% test-benign FPR
   rows_L<l>.parquet     every eval row: split, row, source, is_test, and each variant's raw score
   models/               fitted probes (pickles)
@@ -100,6 +100,7 @@ def main():
         masks[f"type:{t}"] = test & np.r_[[t in (r.get("type") or []) for r in inj], np.zeros(n_b, bool)]
 
     metrics, groups = [], []
+    tag = "L" + a.layers.replace(",", "_")
     for layer in [int(x) for x in a.layers.split(",")]:
         li = C.LAYERS.index(layer)
         t0 = time.time()
@@ -165,8 +166,8 @@ def main():
                 cols[f"{method}_{variant}_raw"] = s.astype(np.float32)
                 with open(os.path.join(out, "models", f"{a.model}_{method}_L{layer}_{variant}.pkl"), "wb") as f:
                     pickle.dump(m, f)
-                pd.DataFrame(metrics).to_csv(os.path.join(out, "metrics.csv"), index=False)
-                pd.DataFrame(groups).to_csv(os.path.join(out, "groups.csv"), index=False)
+                pd.DataFrame(metrics).to_csv(os.path.join(out, f"metrics_{tag}.csv"), index=False)
+                pd.DataFrame(groups).to_csv(os.path.join(out, f"groups_{tag}.csv"), index=False)
         pd.DataFrame({"split": split, "row": row, "source": src, "label": y_ev, "is_test": test,
                       "in_train_hardneg": hard_tr, "in_train_inj": inj_tr, **cols}).to_parquet(
             os.path.join(out, f"rows_L{layer}.parquet"), index=False)
